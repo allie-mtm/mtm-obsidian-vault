@@ -73,7 +73,7 @@ All other part numbers, payloads, GVWRs, trailer weights, axle ratings, hitch lo
 | Gray areas in photos | Black ink only. Can't shift tan on press. |
 | RGB near-black (phone icon, 3-axle table lines) | Switched to 100% K |
 | RGB remaining | None |
-| Bleed | None. Pages are exactly 8.5×11 and the dark header and red footer run to the edge. Ask the printer how they'll handle it. |
+| Bleed | Added 2026-12-21 per B&B Printing (prepress: 1/8" minimum bleed + crop marks on anything printing to the edge). Files in `~/Desktop/4D Spec Sheets - PRINT READY (bleed + crop marks)/`: 9.75×12.25 page, 8.5×11 trim, 1/8" bleed made by extending the edge colors/photos outward, crop marks in registration, TrimBox/BleedBox set. |
 
 ## HubSpot Documents Updated (2026-12-14)
 

@@ -2,7 +2,7 @@
 type: system
 area: Sales / HubSpot
 updated: 2026-12-21
-status: 12/21 run awaiting approval
+status: applied
 tags: [hubspot, sql, lead-status, audit]
 ---
 
@@ -18,7 +18,7 @@ tags: [hubspot, sql, lead-status, audit]
 |---|---|---|
 | 2026-10-29 | Rep-owned, all years | 515 rows on the **Review** tab. 11/5: 50 of the 2026 rows applied; 2024/2025 rows are on hold until 2/15/2027. |
 | 2026-12-08 | All contacts created 1/1/2026 to 12/8/2026 with a blank / New / Attempting / Unable status (1,822), all owners | **Dec 2026 Re-check** tab: 24 rows. **Dec 2026 Unowned Calls** tab: 84 reference-only rows. |
-| 2026-12-21 | Same scope through 12/21, about 1,850 contacts. Focused on activity since 12/7 | 3 clear misses, 2 judgment calls, 5 duplicates. Nothing changed in HubSpot yet. |
+| 2026-12-21 | Same scope through 12/21, about 1,850 contacts. Focused on activity since 12/7 | 3 clear misses, 2 judgment calls, 5 duplicates. Allie updated 4 leads to Connected \| Qualified the same day. |
 
 ## 2026-12-08 findings
 
@@ -57,6 +57,11 @@ tags: [hubspot, sql, lead-status, audit]
 | Mills Lewis (269514198019) | Lewis Mills (269497745195) | Qualified |
 | Sublett Zach (269623594763) | Zack Sublett (269741572176) | Qualified |
 | John Larue (193526554503) | John Larue (269482323519) | Unqualified |
+
+### Applied 2026-12-21
+- Allie set Josh Siemers, Mitchell Street, Cliff Cooper and Michael Shutt to **Connected | Qualified**. Confirmed in HubSpot.
+- **Still open:** Jared at Betcher Trucking has no owner or lead status.
+- **Still open:** the 5 duplicate records above are not merged.
 
 ### Likely cause for Cliff Cooper
 - "Assign NE leads to Bob" set his status to New seconds after Bob added him.
