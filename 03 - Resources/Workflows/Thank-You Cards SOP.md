@@ -1,36 +1,32 @@
 ---
 type: workflow
-status: draft for sign-off (MJ, Myca)
+status: active
 created: 2026-12-21
 tags: [sop, thank-you-cards, return-to-work, sales-performance]
 ---
 
-# Thank-You Cards SOP (Draft for Sign-Off: MJ, Myca)
+# Thank-You Cards SOP
 
-- Branded PDF (2 pages): ![[Thank-You Cards SOP (Draft).pdf]]
-- Drive PDF: https://drive.google.com/file/d/1_r-fS3XMtyhOvbzXqfeSQsTQJDZ9WPj9/view
-- Allie's edited Google Doc (text source): https://docs.google.com/document/d/1QjU3zAaRFHqLTU3x8b2QwhXeTpDJfFrx7PxKdOoeRow/edit
+- Branded PDF (2 pages): ![[Thank-You Cards SOP.pdf]]
+- Drive PDF: https://drive.google.com/file/d/1vQqU-0LLkoOyq66cOehxzNnVEe8-DLAK/view
 
-## The Plan
-- **Who gets a card:** new customers only, after their trailer order is closed
-- **Source of truth:** the 2026 Sales Performance sheet, not HubSpot
-    - Column W (NEW) tells us it's a new customer
-    - A new "Thank You Sent" column tracks who already got a card
-- **HubSpot:** used only to look up mailing addresses
-    - Access given as needed if the employee doesn't already have it; ask Allie in Marketing
+## Purpose
+- Send a hand-written thank-you card to every new customer once their trailer order is closed.
+- The Sales Performance Sheet tells you who gets a card and who already got one.
+- HubSpot gives you the mailing address.
 
 ## What You Need
 
 | Item | Notes |
 |---|---|
-| 2026 Sales Performance sheet | Only mark the Thank You Sent column. Never change anything else |
-| HubSpot login | For mailing addresses only |
-| Cards, envelopes, stamps | From Myca |
+| Sales Performance Sheet | Only mark the Thank You Sent column. Never change anything else |
+| HubSpot login | For mailing addresses only. Ask Marketing for access |
+| Cards, envelopes, stamps | From HR |
 
 ## Step 1: Find Who Gets a Card
 1. Start where the last card left off: find the last row marked in Thank You Sent, even if it's on an earlier quarter's tab, and work forward through every tab to the current one. Skip any tab named BACKUP.
 2. Write a card for each row where CLOSED (column D) is Y, NEW (column W) is Y, and Thank You Sent is blank.
-3. Skip the row if PROMOTION says Dealer or Reseller.
+3. Skip the row if PROMOTION says Dealer or Reseller. Dealers don't get cards.
 4. One card per customer, even with several rows.
 - Used trailers: same steps on the USED EQUIPMENT tabs (CLOSED is column B, NEW is a checkbox in column W); use the used script.
 
@@ -44,7 +40,6 @@ tags: [sop, thank-you-cards, return-to-work, sales-performance]
 | Four Degree LR | Lo Riser |
 | Four Degree LAL | Lift-a-Load |
 | Four Degree WJ | Wing Jack |
-| Other, or anything not listed | Ask Myca before writing |
 
 - Same type, more than one: plural ("steel end dumps"). Different types: "trailers".
 
@@ -52,10 +47,10 @@ tags: [sop, thank-you-cards, return-to-work, sales-performance]
 1. In HubSpot, search the CUSTOMER name (column H).
 2. Contact's mailing address; if blank, the company's.
 3. Contact's name for [Customer Name]; company name if no contact person.
-4. No address: leave Thank You Sent blank and tell Myca.
+4. No address: leave Thank You Sent blank and tell HR.
 
 ## Step 4: Write the Card
-Copy the script exactly; only fill in the blanks. Return address: MTM Trailers, 2000 Kentville Rd, Kewanee, IL 61443
+Copy the script exactly; only fill in the blanks. Envelopes already have the return address.
 
 ### New Trailers (NTS tabs)
 > [Customer Name],
@@ -84,7 +79,7 @@ Copy the script exactly; only fill in the blanks. Return address: MTM Trailers, 
 > MTM Trailers
 
 ## Step 5: Mark It Sent
-- Mark every row for that customer in Thank You Sent. That's the only cell changed on the sheet.
+- In the Sales Performance Sheet, mark the Thank You Sent column on every row for that customer. That's the only cell changed on the Sales Performance Sheet.
 
 ## Related
 - [[Thank-You Card Program]]

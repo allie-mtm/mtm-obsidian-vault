@@ -1,6 +1,6 @@
 ---
 type: project
-status: draft for sign-off (MJ, Myca)
+status: draft for sign-off (MJ, HR)
 created: 2026-12-21
 tags: [thank-you-cards, return-to-work, customers, copy]
 ---
@@ -23,6 +23,6 @@ tags: [thank-you-cards, return-to-work, customers, copy]
 - Rentals not included
 
 ## Status
-- Plan and SOP drafted for MJ and Myca to sign off: [[Thank-You Cards SOP]] / [PDF](https://drive.google.com/file/d/1_r-fS3XMtyhOvbzXqfeSQsTQJDZ9WPj9/view)
+- Plan and SOP drafted for MJ and HR to sign off: [[Thank-You Cards SOP]] / [PDF](https://drive.google.com/file/d/1vQqU-0LLkoOyq66cOehxzNnVEe8-DLAK/view)
 - New and used trailer scripts final (in the SOP)
 - Retired 12/21: HubSpot list 1510 (deleted) and the Thank-You Card Log sheet (trashed)

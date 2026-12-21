@@ -87,7 +87,8 @@ tags: [hubspot, sales-pro-seat, parts, drake, sequences, trademark, brand, uptim
 - Plan: the card writer pulls new customers from the Sales Performance sheet (CLOSED = Y, column W NEW = Y) and looks up addresses in HubSpot
 - MJ to add a "Thank You Sent" column to the NTS and USED EQUIPMENT tabs (replaces a separate log)
 - Sheet and HubSpot access given when an employee returns for this task
-- Plan and SOP for MJ and Myca to sign off: [Thank-You Cards: Plan and SOP](https://drive.google.com/file/d/1_r-fS3XMtyhOvbzXqfeSQsTQJDZ9WPj9/view) ([[Thank-You Card Program]])
+- To discuss: logic for recent trailers. The Sales Performance Sheet has no consistently maintained ship or delivered date, unless the writer cross-references the trailers shipped reports with the sales dashboard
+- Plan and SOP for MJ and HR to sign off: [Thank-You Cards: Plan and SOP](https://drive.google.com/file/d/1vQqU-0LLkoOyq66cOehxzNnVEe8-DLAK/view) ([[Thank-You Card Program]])
 
 ## Returned Mail from the Direct Mail Campaign
 - Returned letters are still coming in (stamped received as late as 12/18); 273 as of 10/29
