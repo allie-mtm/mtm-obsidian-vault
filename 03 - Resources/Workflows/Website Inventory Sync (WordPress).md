@@ -163,3 +163,14 @@ Aluminum units can include `Polished Bulkhead, Galvanized Suspension`, `No Liner
 - **Drafts created 12-07 (status Draft; Allie reviews and publishes):** V218 → post 5082 (3 photos), V280 → 5086 (5), V285 → 5092 (6), V269 → 5099 (4), V286 → 5104 (6), V299 → 5111 (4), V305 → 5116 (7), V306 → 5124 (5), V307 → 5130 (5), V308 → 5136 (6). Specs came from the stock list's Detailed Specs column. Width 96 and year 2027 were checked against V285's shop order only.
 - **Not drafted:** V290 (photos look pink, none tagged), V278 and V283 (need photos).
 - **Open flags:** V218 is listed as 28′ but the VIN plate reads 26 ft, so check before publishing. The V299, V305, V307 and V308 photos may predate the paint touch-up (QA showed Rework - Paint).
+
+### 2026-12-21 (gap check only, nothing changed on the site)
+- **Stock list:** `New Stock Trailers Available 20261221.xlsx` (48 units). It now has a **Signed SO Date Reserved** column (Excel date serials, e.g. 46371 = Dec 15).
+- **Live check:** used the REST API plus the public `/trailers-for-sale/` page. Archived posts still come back from the API, so the public page is the real test of what is live.
+- **Not on site, ready to add:** T482 and V296 (both Ready to Ship, Drive folders found, no customer name in the folder title).
+- **Not on site, still in QA or rework:** V261, V322, V330, V331 (In QA 1), V293 (Rework - Paint), V323 (Rework - Weld).
+- **Not on site, reserved:** V190 (signed SO 12-15).
+- **Still parked from 12-07:** V278, V283, V290 (photos). Kept off: V030, V070, V091, V226 (customer units), V202 (Lo Riser), DB0016 (dump body).
+- **Live but not on the list (sold):** V063 (post 4977).
+- **Live, on the list, signed SO date:** V100, V175, V184, V209, V219, V251. Allie to decide whether these come down.
+- **T340:** both posts (4663 and 4108) still come back from the API. Only one shows publicly, so 4108 looks archived.

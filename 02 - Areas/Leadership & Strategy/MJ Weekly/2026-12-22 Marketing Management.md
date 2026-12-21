@@ -31,20 +31,16 @@ tags: [hubspot, sales-pro-seat, parts, drake, sequences, trademark, brand, uptim
 
 ### What ® will cover
 
-| Covered for | MTM word | MTM logo | Let's Pull Together |
-| --- | --- | --- | --- |
-| Dump / bulk hauling trailers | Yes | Yes | Yes |
-| Trailer repair and maintenance | Yes | Yes | Yes |
-| Trailer rental | No | No | Yes |
+| Covered for                    | MTM word | MTM logo | Let's Pull Together |
+| ------------------------------ | -------- | -------- | ------------------- |
+| Dump / bulk hauling trailers   | Yes      | Yes      | Yes                 |
+| Trailer repair and maintenance | Yes      | Yes      | Yes                 |
+| Trailer rental                 | No       | No       | Yes                 |
 
 - No color claimed on the logo, so ® applies in any color
 - ® goes above and to the right of the mark, at least on its first or most prominent use on each item
 - ® decals can be ordered now but not applied until the certificates arrive
 
-### Open items
-
-- Confirm with Josh McIntyre (Lane & Waterman) before ordering decals: 4D models that aren't dump or bulk hauling trailers aren't covered
-- Uptime Club is already registered (11/10/26), so Uptime Club® can be used now
 
 ## Website SEO Issues Sent to Cultivate
 
@@ -54,31 +50,28 @@ tags: [hubspot, sales-pro-seat, parts, drake, sequences, trademark, brand, uptim
 - Q1, with the GEO partner: search titles/descriptions and overlapping pages; Cultivate asked to keep an eye on Search Console as part of monthly hours
 - Explainer for all 24 issues: [Website SEO issues explained](https://claude.ai/artifact/HF36wFozLh6JSZdDnaR4ib) · full list: [[01 - Projects/Active/Website GA4 & CRO/2026-12-17 Website SEO Issues for Cultivate — Compiled from Partner Audits|SEO Issues for Cultivate]]
 
-### AI Crawler Block Update
-- Mark (12/17): the 403s came from the hosting server, not Cloudflare; Cultivate removed two old .htaccess bot rules from July, and all four flagged URLs passed retests
-- Some ChatGPT and Bing requests were still blocked at the host, so Mark opened a support case with Nexcess (our host)
-- Nexcess (12/18): an Apache rule from July was still blocking ChatGPT's crawlers (GPTBot, ChatGPT-User); now turned off. Cultivate to retest
-- 12/18 recheck: ChatGPT, Bing, Perplexity and Claude crawlers now load the site
-- Still blocked at the host: OAI-SearchBot (the crawler ChatGPT uses for search results) and an older-browser rule from July; sent to Mark 12/18 to pass to Nexcess
-- Mark is replying separately on the indexing and site setup items
+### AI Crawler Block Update (Mark, 12/21)
+- The blocks were July bot rules at Nexcess (our host), not Cloudflare. Cultivate removed two; Nexcess turned off the rest
+- ChatGPT, Perplexity and Claude crawlers now load the site. OpenAI's search crawler (OAI-SearchBot) was cleared 12/21 and passed Mark's retests of the homepage, robots.txt and sitemap
+- Still blocked at the host: some Bing requests, older Chrome versions and Meta's crawler. Mark followed up on the Nexcess ticket
+- 12/18 site slowdown: bots hit the inventory filters about 81,000 times in 39 minutes and maxed out the server. Cultivate added a Cloudflare rule that checks those requests before they reach the server; verified search and AI crawlers are exempt
+
+### Indexing Fixes Done (12/18 to 12/21)
+- One homepage: old http and non-www addresses now redirect to https://www.mtmtrailers.com/ in one step
+- Sales sitemap lists only trailers for sale (219 listings down to 48). Sold pages stay up with a Sold badge and links to available trailers and a quote request
+- Inventory filters: no extra redirects, one address per search, and filtered pages point Google to the main inventory page
+- Next from Cultivate: schema (organization info, Product fields sent for review first), Spanish homepage language fix, 4D page plan, model names as steel page headings, mobile speed, and descriptions for 9 pages missing them (including the steel, aluminum and equipment overview pages)
+
+### Open Items with Mark
+- Approve submitting the new sitemap in Search Console
+- Send him the 21 broken URLs and the two pages splitting "end dump trailer"
+- Spot-check recent paid inquiries in HubSpot for the right source and campaign after the filter changes (or reactivate his HubSpot login)
 
 ## Evergreen Leasing Creative for After the Promo
 - New leasing ads to replace the July 2026 leasing videos and carousel, which are worn out
-- Final set approved 12/17 after 19 rounds of revisions
 - Goes live after the holidays, once Christmas Came Early ends
-- Every ad is ready in 1:1, 4:5 and 9:16
 
-### Final set
-| Ad | Format |
-|---|---|
-| Lease the Trailer, Keep Your Cash | Static |
-| Your Next End Dump Could Be a Lease | Static |
-| Keep Cash in Your Hauling Business | Static |
-| Lease Your Next End Dump | Static with bullets |
-| Lease an MTM | 4-card carousel: bidding a bigger job, adding another truck, more payload, replacing an old trailer |
 
-### Next
-- Meta copy, upload to the shared Drive, brief to Yeddah
 
 ## Thank-You Cards for Return to Work
 - MJ (12/21): a non-physical task for injured employees under the return-to-work policy, writing handwritten thank-you cards to new customers like Christine does for MTM Capital
