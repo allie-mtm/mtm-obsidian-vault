@@ -61,6 +61,12 @@ HR-type context (a deliberate policy line — business-relevant, not idle chatte
 > were dry-run, reviewed by Allie, and the reviewed removals applied exactly
 > (319 remarks across 87 notes; nothing re-judged). Two notes had no summary or
 > transcript to scrub: 2026-04-07 Meeting request follow-up, 2026-11-16 Solo reflection thoughts.
+>
+> **Second pass 2026-12-21:** 49 transcripts the scrub can't reach (45 whose note was
+> deleted or merged, 4 whose note uses the older format) and 14 older-format notes
+> (no `type: note`) were scrubbed directly: 190 remarks removed across 34 files.
+> These files carry `scrubbed_on` themselves; the vault backup accepts a transcript
+> that has its own `scrubbed_on`.
 
 ## Schedule & auth
 

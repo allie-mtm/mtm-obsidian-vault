@@ -13,10 +13,10 @@ tags: [sop, thank-you-cards, return-to-work, hubspot, sales-performance]
 
 | Item | Where |
 |---|---|
-| HubSpot login | List: Thank-You Cards: Customers Last 90 Days (https://app.hubspot.com/contacts/44009009/objectLists/1510) |
+| HubSpot login | Set up when you return to the office, if you don't already have one. List: Thank-You Cards: Customers Last 90 Days (https://app.hubspot.com/contacts/44009009/objectLists/1510) |
 | View access to the 2026 Sales Performance sheet | Ask Myca if you can't open it |
 | Thank-You Card Log | https://docs.google.com/spreadsheets/d/1M6eX6VBL8zaoE4J9pY0vQVXZtOw5PTLt2zxF4bmRxB0/edit |
-| The card script | The approved script handed out with the cards |
+| The card script | Scripts tab in the Card Log |
 | Cards, envelopes, stamps | From Myca |
 
 Do not change anything in HubSpot or in the Sales Performance sheet. You only read them. All your notes go in the Card Log.
@@ -29,22 +29,14 @@ Do not change anything in HubSpot or in the Sales Performance sheet. You only re
 
 ## Step 2: Skip Anyone Already Done
 
-1. Search the Card Log for the person's last name and their company name.
-2. If a card already went to that person or that company, skip them. One card per customer.
+1. Search the Card Log for the person's last name.
+2. If a card already went to them, or to someone else at the same company, skip them. One card per customer.
 
 ## Step 3: Check the Deal in HubSpot
 
 1. Click the contact's name to open their record.
 2. On the right side, find the **Deals** box and open the deal.
-3. Check the **Pipeline**:
-
-| Pipeline | What to do |
-|---|---|
-| New Trailer Sales | Keep going |
-| 4D New Trailer | Keep going |
-| Used Trailer | Keep going |
-| Rentals | Skip for now. Rental cards are on hold. |
-
+3. Check that the deal stage is **Closed Won** and note the **Pipeline**: New Trailer Sales, 4D New Trailer or Used Trailer.
 4. Write down the **Close Date**, the **Deal owner** (the sales rep) and the **Company** name.
 
 ## Step 4: Confirm the Sale in the Sales Performance Sheet
@@ -56,12 +48,12 @@ Do not change anything in HubSpot or in the Sales Performance sheet. You only re
 3. Press Ctrl+F (Cmd+F on a Mac) and search the company name. If nothing comes up, search the person's last name.
 4. Find the row in the **CUSTOMER** column and read the **CLOSED** column on that row:
 
-| What you find | Result | What to do |
-|---|---|---|
-| Customer found, CLOSED = Y | **Confirmed** | Go to Step 5 |
-| Customer found, CLOSED = N | **Hold** | Don't write it yet. Log it and check again next time. |
-| PROMOTION column says Reseller, or the company is a trailer dealer or trailer sales lot | **Skip (dealer)** | Log it. No card. |
-| Customer not in the sheet at all | **Not found** | Log it. No card. Myca passes these to Allie. |
+| What you find | What to do |
+|---|---|
+| Customer found, CLOSED = Y | Confirmed. Go to Step 5. |
+| Customer found, CLOSED = N | Not yet. Skip for now; they'll come up again next time. |
+| PROMOTION column says Reseller, or the company is a trailer dealer or trailer sales lot | No card. Nothing to log. |
+| Customer not in the sheet at all | No card. Log the name with "Not found" in Notes. Myca passes these to Allie. |
 
 If the name in the sheet is close but not exact (for example "J&S Construction" vs "J & S Construction LLC"), it counts as a match when the sales rep matches too.
 
@@ -69,12 +61,12 @@ If the name in the sheet is close but not exact (for example "J&S Construction" 
 
 1. On the HubSpot contact record, use the **Street Address, City, State, Postal Code**.
 2. If those are blank, open the **Company** record and use its address.
-3. If both are blank, log the result as **Needs address** and skip. Don't guess an address.
+3. If both are blank, skip the card and log the name with "Needs address" in Notes. Don't guess an address.
 4. Two people from the same company at the same address get one card. Address it to the person on the most recent deal.
 
 ## Step 6: Write the Card
 
-1. Copy the approved script by hand. Change only the first name.
+1. Copy a script from the Scripts tab in the Card Log by hand. Change only the first name.
 2. Sign it **MTM Trailers**. Don't add your own name.
 3. Envelope:
    - To: First and last name, company name on the next line, then the mailing address
@@ -83,26 +75,23 @@ If the name in the sheet is close but not exact (for example "J&S Construction" 
 
 ## Step 7: Log It
 
-Add one row to the Card Log for every contact you checked, written or not:
+Add one row to the Card Log for each card you write:
 
 | Column | What to enter |
 |---|---|
 | Date Written | Today's date |
-| Name on Card | First and last name |
-| Company | Company name |
-| Mailing Address | Full address used |
+| Customer Name | First and last name |
 | Purchase | New, 4D or Used |
-| Sales Rep | Deal owner from HubSpot |
-| Script Used | Which script option |
-| Result | Written, Hold, Skip (dealer), Not found, Needs address |
 | Written By | Your name |
-| Notes | Anything odd, like a misspelled name in HubSpot |
+| Notes | Leave blank, unless something was odd |
+
+If you couldn't write a card because the customer was "Not found" or "Needs address," add a row with their name and put the reason in Notes.
 
 ## When Something Doesn't Fit
 
-Stop on that contact, log it with a note, and move to the next one. Myca collects the questions.
+Stop on that contact, add their name with a note in the Card Log, and move to the next one. Myca collects the questions.
 
 ## Related
 - Program, list and scripts: [[Thank-You Card Program]]
-- Google Doc copy for Myca: https://docs.google.com/document/d/1-67iUjmIo0WCWqMI5AFq2o-slBnUIOY5kNO5wzreg64/edit
+- Google Doc copy for Myca: https://docs.google.com/document/d/1tZT2X42PqPldBOgVWeVPpzafCfpi6UISVHWTeL4Knnw/edit
 - Card Log: https://docs.google.com/spreadsheets/d/1M6eX6VBL8zaoE4J9pY0vQVXZtOw5PTLt2zxF4bmRxB0/edit

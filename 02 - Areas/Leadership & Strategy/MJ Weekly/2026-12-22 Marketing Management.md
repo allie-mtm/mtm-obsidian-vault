@@ -84,8 +84,9 @@ tags: [hubspot, sales-pro-seat, parts, drake, sequences, trademark, brand, uptim
 - MJ (12/21): a non-physical task for injured employees under the return-to-work policy, writing handwritten thank-you cards to new customers like Christine does for MTM Capital
 - Needs a short script, a list of new customers with mailing addresses, and cards and envelopes
 - Myca coordinates the details
-- List: rolling last 90 days of new, 4D and used trailer buyers from HubSpot, each checked against the Sales Performance sheet before a card is written (rentals on hold); 6 script options drafted
+- List: rolling last 90 days of new, 4D and used trailer buyers from HubSpot, each checked against the Sales Performance sheet before a card is written (rentals left out for now); scripts in progress
 - Details, list and scripts: [[Thank-You Card Program]]
+- Card Log: [Thank-You Card Log](https://docs.google.com/spreadsheets/d/1M6eX6VBL8zaoE4J9pY0vQVXZtOw5PTLt2zxF4bmRxB0/edit)
 
 ## Returned Mail from the Direct Mail Campaign
 - Returned letters are still coming in (stamped received as late as 12/18); 273 as of 10/29
