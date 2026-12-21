@@ -3,6 +3,8 @@ tags: [meeting, rentals, partnerships, marketing]
 date: 2026-04-28
 attendees: []
 granola_id: 163409da-5f1d-4d4b-ae3d-e943eda5d89f
+scrubbed_on: 2026-12-21
+scrubbed_removed: 0
 ---
 
 # 2026-04-28 Rental Partnerships

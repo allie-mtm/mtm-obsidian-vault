@@ -5,6 +5,8 @@ attendees: [jim.m, james, mjleman, jim, dalton, daniel, brian.a, brad.l, jill.m,
 granola_id: f262779d-3053-493c-a42f-d5f647fdc5ff
 folders: 
   - Four Degree Q1 | Business + Production Weekly
+scrubbed_on: 2026-12-21
+scrubbed_removed: 0
 ---
 
 # 2026-04-01 Four Degree Q1 | Business + Production Weekly

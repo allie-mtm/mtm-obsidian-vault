@@ -2,6 +2,8 @@
 tags: [conference, digital-summit-2026, ai, cx, brand]
 date: 2026-04-08
 granola_id: b4716c10-f193-4b6a-8764-0a32050868aa
+scrubbed_on: 2026-12-21
+scrubbed_removed: 0
 ---
 
 # Human Led, AI Powered: A Panel Discussion on Designing Digital Journeys People Trust

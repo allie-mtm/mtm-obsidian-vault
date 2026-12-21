@@ -2,6 +2,8 @@
 tags: [conference, digital-summit-2026, seo, youtube, ai]
 date: 2026-04-07
 granola_id: bd8d40a5-e771-4e07-91b1-9f75c4b71290
+scrubbed_on: 2026-12-21
+scrubbed_removed: 0
 ---
 
 # AI, SEO, and Video: A New YouTube Playbook for Marketing Leaders

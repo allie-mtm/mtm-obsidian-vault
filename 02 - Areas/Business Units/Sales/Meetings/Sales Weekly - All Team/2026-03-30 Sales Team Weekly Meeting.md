@@ -5,6 +5,8 @@ attendees: [brian.a, mjleman, bob, bryan, eduardo, ken, carl, drake.s]
 granola_id: 812713df-5e6c-4be3-8bb9-bb76592f8e13
 folders: 
   - Sales Meeting
+scrubbed_on: 2026-12-21
+scrubbed_removed: 0
 ---
 
 # 2026-03-30 Sales Team Weekly Meeting

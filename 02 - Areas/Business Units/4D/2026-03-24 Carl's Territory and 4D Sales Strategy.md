@@ -5,6 +5,8 @@ attendees: []
 granola_id: 37799ddd-9245-4724-900b-958d5a0ecd14
 folders: 
   - 4D
+scrubbed_on: 2026-12-21
+scrubbed_removed: 0
 ---
 
 # 2026-03-24 Carl's Territory and 4D Trailer Sales Strategy

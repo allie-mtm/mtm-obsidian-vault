@@ -5,6 +5,8 @@ attendees: [mjleman]
 granola_id: c3963c39-01d8-40df-9e2b-471b5ef9617a
 folders: 
   - Marketing Management
+scrubbed_on: 2026-12-21
+scrubbed_removed: 0
 ---
 
 # 2026-03-31 Marketing Management

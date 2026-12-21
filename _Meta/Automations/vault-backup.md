@@ -17,8 +17,12 @@ created: 2026-11-24
 | launchd job | `~/Library/LaunchAgents/com.mtm.vaultbackup.plist` (every 30 min + at login) |
 | Interpreter | `~/mtm-granola-verify/venv/bin/python` (has Full Disk Access, needed to read the Desktop vault) |
 | Log | `~/mtm-vault-backup/backup.log` (`ok` every run; `ERROR` on failure) |
-| GitHub key | `~/.ssh/mtm_vault_deploy`, a **deploy key on this one repo only** (write access); `~/.ssh/config` host alias `github-vault` |
+| GitHub key | `~/.ssh/mtm_vault_deploy_2026-12`, a **deploy key on this one repo only** (write access, titled "Office Mac vault backup"); `~/.ssh/config` host alias `github-vault` |
 | Git folder | `~/Desktop/MTM Trailers/.git` (Obsidian Sync doesn't sync dot-folders) |
+
+## History reset (2026-12-21)
+
+The repo's history was cleared to remove old unscrubbed Granola notes. The GitHub repo was deleted and recreated, and history restarts from a single snapshot of the cleaned vault on 2026-12-21. Nothing before that date can be rolled back from GitHub. The old deploy key stayed tied to the deleted repo, so a new one was made.
 
 ## What's in and out
 

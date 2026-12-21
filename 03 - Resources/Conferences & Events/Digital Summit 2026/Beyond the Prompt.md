@@ -2,6 +2,8 @@
 tags: [conference, digital-summit-2026, ai, creativity]
 date: 2026-04-08
 granola_id: db0bbdba-0946-4eff-9370-b7aa4979e3e8
+scrubbed_on: 2026-12-21
+scrubbed_removed: 0
 ---
 
 # Beyond the Prompt

@@ -2,6 +2,8 @@
 tags: [conference, digital-summit-2026, seo, ai, visibility]
 date: 2026-04-08
 granola_id: ce289619-526a-4fe0-81b9-20c5af992907
+scrubbed_on: 2026-12-21
+scrubbed_removed: 0
 ---
 
 # Building a Visibility Strategy: How Search, Social, and AI Answers Shape Modern Discovery

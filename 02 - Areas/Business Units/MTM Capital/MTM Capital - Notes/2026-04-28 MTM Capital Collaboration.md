@@ -3,6 +3,8 @@ tags: [meeting, mtm-capital, finance]
 date: 2026-04-28
 attendees: [mjleman, patty, steve.w, patricia.f]
 granola_id: a69b61e7-77dd-4ef8-a730-05ea608a96a7
+scrubbed_on: 2026-12-21
+scrubbed_removed: 0
 ---
 
 # 2026-04-28 MTM Capital Collaboration

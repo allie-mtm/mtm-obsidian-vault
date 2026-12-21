@@ -5,6 +5,8 @@ attendees: [carl, brian.a, jill.m]
 granola_id: 9becda1e-4015-4677-8a5a-6b2bfa344311
 folders: 
   - Four Degree Q1 | Business + Production Weekly
+scrubbed_on: 2026-12-21
+scrubbed_removed: 0
 ---
 
 # 2026-04-06 4D Planning Meeting

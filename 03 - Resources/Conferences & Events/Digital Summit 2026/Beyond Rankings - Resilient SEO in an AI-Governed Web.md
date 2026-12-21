@@ -2,6 +2,8 @@
 tags: [conference, digital-summit-2026, seo, ai]
 date: 2026-04-08
 granola_id: 6cffd085-8702-46b2-a23e-ff77d1641cf8
+scrubbed_on: 2026-12-21
+scrubbed_removed: 0
 ---
 
 # Beyond Rankings: Building Resilient SEO Strategies in an AI-Governed Web

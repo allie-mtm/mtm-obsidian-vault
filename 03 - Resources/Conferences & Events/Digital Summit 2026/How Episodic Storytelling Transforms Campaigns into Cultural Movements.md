@@ -2,6 +2,8 @@
 tags: [conference, digital-summit-2026, storytelling, content]
 date: 2026-04-08
 granola_id: 8974ee1f-9512-4590-98ad-e5fb9c04ca50
+scrubbed_on: 2026-12-21
+scrubbed_removed: 0
 ---
 
 # How Episodic Storytelling Transforms Campaigns into Cultural Movements

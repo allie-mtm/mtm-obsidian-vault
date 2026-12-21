@@ -13,6 +13,8 @@ granola_id: not_7X9RDZnf7DRYTh
 web_url: https://notes.granola.ai/d/f31da42c-2341-495d-91f2-05dd226fedff
 folders: 
   - Marketing Management
+scrubbed_on: 2026-12-21
+scrubbed_removed: 0
 ---
 ## Pick Up Cards
 - Pricing
