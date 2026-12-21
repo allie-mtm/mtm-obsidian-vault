@@ -79,3 +79,16 @@ tags: [hubspot, sales-pro-seat, parts, drake, sequences, trademark, brand, uptim
 
 ### Next
 - Meta copy, upload to the shared Drive, brief to Yeddah
+
+## Thank-You Cards for Return to Work
+- MJ (12/21): a non-physical task for injured employees under the return-to-work policy, writing handwritten thank-you cards to new customers like Christine does for MTM Capital
+- Needs a short script, a list of new customers with mailing addresses, and cards and envelopes
+- Myca coordinates the details
+- List: rolling last 90 days of new, 4D and used trailer buyers from HubSpot, each checked against the Sales Performance sheet before a card is written (rentals on hold); 6 script options drafted
+- Details, list and scripts: [[Thank-You Card Program]]
+
+## Returned Mail from the Direct Mail Campaign
+- Returned letters are still coming in (stamped received as late as 12/18); 273 as of 10/29
+- Next: scan the returned envelopes into Claude to read each name, address and USPS return reason, then update the matching contacts in HubSpot
+
+![[2026-12-21 Returned Direct Mail.jpg]]
