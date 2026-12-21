@@ -1,8 +1,8 @@
 ---
 type: system
 area: Sales / HubSpot
-updated: 2026-12-08
-status: applied
+updated: 2026-12-21
+status: 12/21 run awaiting approval
 tags: [hubspot, sql, lead-status, audit]
 ---
 
@@ -18,11 +18,12 @@ tags: [hubspot, sql, lead-status, audit]
 |---|---|---|
 | 2026-10-29 | Rep-owned, all years | 515 rows on the **Review** tab. 11/5: 50 of the 2026 rows applied; 2024/2025 rows are on hold until 2/15/2027. |
 | 2026-12-08 | All contacts created 1/1/2026 to 12/8/2026 with a blank / New / Attempting / Unable status (1,822), all owners | **Dec 2026 Re-check** tab: 24 rows. **Dec 2026 Unowned Calls** tab: 84 reference-only rows. |
+| 2026-12-21 | Same scope through 12/21, about 1,850 contacts. Focused on activity since 12/7 | 3 clear misses, 2 judgment calls, 5 duplicates. Nothing changed in HubSpot yet. |
 
 ## 2026-12-08 findings
 
 - **Rep-owned (16 rows), each hand-checked against notes, calls, emails, deals and lead-status history.** The strongest:
-  - Michael Shutt (Eduardo) emailed 12/2 asking for an answer. He's waiting on Eduardo.
+  - Michael Shutt (Eduardo) emailed 12/2 asking for an answer. Eduardo replied 12/3 (see 2026-12-21 findings).
   - Manny Delvalle (Bob) said yes to the deferred-payment offer. Bob then marked him Unable to Contact and changed his lifecycle to Other.
   - Cloys Warren and Miles Stratton: Bryan talked to them first, then handed them to Ken.
 - **Suggested Unqualified:** Tim Dorsey (credit score 525), Paul Whitler (4D parts complaint) and Jimmy Joyce (swag request).
@@ -36,6 +37,30 @@ tags: [hubspot, sql, lead-status, audit]
 - **Results:** 18 contacts updated. Shavon Whyte was already Connected | Qualified, so no change was needed. All 19 were re-read from HubSpot afterward to confirm, and every change is logged on the Change Log tab (rows 55–73).
 - **Not changed:** the unticked rows (Shutt, Joyce, Velasco, Robinson, Wrenn) and everything on the Dec 2026 Unowned Calls tab, where nothing was ticked.
 - **Still open:** 8 of the updated contacts have no owner (Benitez Israel, Osoria, Bolton, Trail, Sanders, Ljw Logistics, Pic A Part, Levernier), so they still need a rep assigned.
+
+## 2026-12-21 findings
+
+### Clear misses (suggest Connected | Qualified)
+- [Josh Siemers](https://app.hubspot.com/contacts/44009009/record/0-1/270687165219) (Carl, Attempting): emailed twice on 12/16 asking for a price on a 28' full frame. No reply or quote is logged as of 12/21.
+- [Mitchell Street](https://app.hubspot.com/contacts/44009009/record/0-1/269418254444) (Bob, Attempting): has a quote, replied 12/12, and needs a trailer in a couple of months.
+- [Cliff Cooper](https://app.hubspot.com/contacts/44009009/record/0-1/269277539454) (Bob, New): Bob sent a quote "as we discussed" on 12/10. Cliff is getting a tractor first.
+
+### Judgment calls
+- [Michael Shutt](https://app.hubspot.com/contacts/44009009/record/0-1/263440088696) (Eduardo, Attempting): cash buyer. Eduardo told him 12/3 that MTM can't match his 38' spec and offered 23' or 26' quarter frames. Not ticked on 12/8.
+- [Jared, Betcher Trucking](https://app.hubspot.com/contacts/44009009/record/0-1/268669180483) (no owner, blank): Carl quoted a Lo Riser on 12/9. No conversation is logged.
+
+### Duplicates, not missed SQLs
+| Extra record | Real record | Real record status |
+|---|---|---|
+| Gruben Kenneth (192889656135) | Kenneth Gruben (207135268976) | Qualified |
+| Josh Hanson (267471500197) | Josh Hanson (267131028307) | Qualified |
+| Mills Lewis (269514198019) | Lewis Mills (269497745195) | Qualified |
+| Sublett Zach (269623594763) | Zack Sublett (269741572176) | Qualified |
+| John Larue (193526554503) | John Larue (269482323519) | Unqualified |
+
+### Likely cause for Cliff Cooper
+- "Assign NE leads to Bob" set his status to New seconds after Bob added him.
+- The workflow that marks hand-added contacts Qualified only acts on blank statuses, so it would skip him.
 
 ## Rules used
 - **Connected | Qualified (Allie, 2026-12-08):** sales made contact and the person could buy MTM trailers at some point. Low credit, a credit denial or a Closed Lost deal does not disqualify anyone; they may buy another way or later.
