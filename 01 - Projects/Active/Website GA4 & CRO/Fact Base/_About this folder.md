@@ -1,0 +1,3 @@
+# Fact Base (mirror)
+
+Read-only mirror of `~/mtm-ai-dept/knowledge/`, the AI department's sourced MTM fact base. Every bullet has a source tag. Conflicts between sources are listed in README.md under "Cross-file conflicts" and are never resolved by the department; a writer who touches one uses a `[NEEDS SME]` placeholder. Refresh: `cd ~/mtm-ai-dept && claude` → "refresh the fact base" (after new sales-meeting transcripts or files in `Products/Specs & Weights/Engineering Source Docs/`). Don't edit here; edits get overwritten on refresh. Corrections go to Allie's feedback or the source document.

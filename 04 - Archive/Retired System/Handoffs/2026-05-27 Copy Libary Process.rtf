@@ -1,0 +1,225 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2870
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fnil\fcharset0 Menlo-Regular;\f1\fnil\fcharset0 Menlo-BoldItalic;\f2\fnil\fcharset0 Menlo-Bold;
+}
+{\colortbl;\red255\green255\blue255;\red0\green0\blue0;\red255\green255\blue255;\red237\green237\blue237;
+}
+{\*\expandedcolortbl;;\cssrgb\c0\c0\c0;\cssrgb\c100000\c100000\c100000;\csgenericrgb\c92857\c92857\c92857;
+}
+\margl1440\margr1440\vieww27240\viewh17300\viewkind0
+\pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf2 \cb3 \CocoaLigature0   
+\f1\i\b \ul \ulc4 MTM Copy Library \'97 Google Sheets \uc0\u8594  Obsidian Vault Sync (Handoff)
+\f0\i0\b0 \ulnone \
+\
+  
+\f2\b Goal
+\f0\b0 \
+\
+  Automate the flow of approved marketing copy from Google Sheets into the MTM Obsidian vault. When a row is marked\
+  Approved in one of four Google Sheets, a Make scenario should render it as a markdown block and append it to the\
+  corresponding vault file.\
+\
+  
+\f2\b Vault context
+\f0\b0 \
+\
+  - 
+\f2\b Vault location:
+\f0\b0  ~/Desktop/MTM Trailers (Obsidian, git-tracked)\
+  - 
+\f2\b Vault root has
+\f0\b0  CLAUDE.md with full folder structure and conventions\
+  - 
+\f2\b Target files for sync
+\f0\b0  (all under 03 - Resources/Copy Library/):\
+    - Meta/Social Copy.md\
+    - Meta/Promo Copy.md \
+    - Google/Search Copy.md\
+    - Email Copy/Email Copy.md\
+  - 
+\f2\b Existing block pattern
+\f0\b0  in vault files: H2 per campaign, then ----separated blocks with inline **Label:** value\
+  lines. Frontmatter at top of each file has last_updated: YYYY-MM-DD that should be bumped on every sync.\
+  \
+  
+\f2\b Google Sheets (created, in Allie's Drive)
+\f0\b0 \
+  \
+  
+\f2\b Folder:
+\f0\b0  "MTM Copy Library \'97 Approved" \'97 1jAPDygG1lOOHrO7Fl12RrC36QDcgv0eG\
+  - 
+\f2\b Social Copy
+\f0\b0  \'97 10qqikXA_bQr53cWfv1HQDJE8LvMrJkWdpCn1hqIySII\
+  - 
+\f2\b Promo Copy
+\f0\b0  \'97 1Z68uEtPJQX4DczRK7NY2BPcA91G8b_53AjzcYQg8FrU\
+  - 
+\f2\b Search Copy
+\f0\b0  \'97 1M-y_2mONosZPF1V5seVTsx1H8kCx71cHs5v5G9aq0Sc\
+  - 
+\f2\b Email Copy
+\f0\b0  \'97 1FmfbpDmbZFQN2x3H51HKtNQe_8mCy3RGTO1SOmPeg48\
+\
+  
+\f2\b Final column schemas
+\f0\b0 \
+  \
+  
+\f2\b Social Copy (13 cols)
+\f0\b0 \
+\
+  status \'b7 campaign \'b7 headline \'b7 headline_chars \'b7 body \'b7 body_chars \'b7 description \'b7 description_chars \'b7 landing_page \'b7\
+  creative_ref \'b7 targeting \'b7 notes \'b7 synced_at\
+  \
+  
+\f2\b Promo Copy (13 cols \'97 identical to Social Copy structurally; different vault destination)
+\f0\b0 \
+  \
+  status \'b7 campaign \'b7 headline \'b7 headline_chars \'b7 body \'b7 body_chars \'b7 description \'b7 description_chars \'b7 landing_page \'b7\
+  creative_ref \'b7 targeting \'b7 notes \'b7 synced_at\
+\
+  
+\f2\b Search Copy (11 cols)
+\f0\b0 \
+  \
+  status \'b7 campaign \'b7 headline \'b7 headline_chars \'b7 description \'b7 description_chars \'b7 landing_page \'b7 creative_ref \'b7\
+  targeting \'b7 notes \'b7 synced_at \
+\
+  
+\f2\b Email Copy (13 cols)
+\f0\b0 \
+\
+  status \'b7 campaign \'b7 block_type \'b7 block_label \'b7 sender_voice \'b7 subject_a \'b7 subject_b \'b7 preview_a \'b7 preview_b \'b7 body \'b7\
+  cta_link \'b7 notes \'b7 synced_at  \
+\
+  
+\f2\b Dropdowns
+\f0\b0 \
+  \
+  \uc0\u9484 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9516 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9516 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9516 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9488 \
+  \uc0\u9474    Sheet    \u9474     Column    \u9474               Values               \u9474             Mode             \u9474 \
+  \uc0\u9500 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9532 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9532 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9532 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9508 \
+  \uc0\u9474  All 4      \u9474  status       \u9474  Draft, Approved, On Hold          \u9474  Strict (reject custom)      \u9474 \
+  \uc0\u9500 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9532 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9532 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9532 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9508 \
+  \uc0\u9474  Email Copy \u9474  block_type   \u9474  Email, SMS                        \u9474  Strict                      \u9474 \
+  \uc0\u9500 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9532 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9532 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9532 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9508 \
+  \uc0\u9474  Email Copy \u9474  block_label  \u9474  Announcement, Last Call, Reminder \u9474  
+\f2\b Warning only
+\f0\b0  (allow custom) \uc0\u9474 \
+  \uc0\u9500 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9532 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9532 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9532 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9508 \
+  \uc0\u9474  Email Copy \u9474  sender_voice \u9474  MJ, Brand                         \u9474  Strict                      \u9474 \
+  \uc0\u9492 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9524 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9524 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9524 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9496 \
+\
+  
+\f2\b Char-count formulas
+\f0\b0 \
+\
+  *_chars columns use =IF(<source_cell>="",0,LEN(<source_cell>)). Row 2 already has them; drag down as new rows are\
+  added.    \
+\
+  
+\f2\b Sync trigger (for Make)
+\f0\b0 \
+  \
+  Row qualifies for sync when:\
+  - status = Approved 
+\f2\b AND
+\f0\b0 \
+  - synced_at is blank\
+  \
+  After Make appends the rendered block to the target vault file, it writes the current ISO timestamp into synced_at.\
+  Updating status to On Hold after-the-fact does NOT remove already-synced blocks from the vault \'97 those need to be\
+  edited in the vault directly. \
+\
+  
+\f2\b Vault file mapping
+\f0\b0 \
+  \
+  \uc0\u9484 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9516 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9488 \
+  \uc0\u9474     Sheet    \u9474                       Vault file                      \u9474 \
+  \uc0\u9500 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9532 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9508 \
+  \uc0\u9474  Social Copy \u9474  03 - Resources/Copy Library/Meta/Social Copy.md      \u9474 \
+  \uc0\u9500 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9532 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9508 \
+  \uc0\u9474  Promo Copy  \u9474  03 - Resources/Copy Library/Meta/Promo Copy.md       \u9474 \
+  \uc0\u9500 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9532 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9508 \
+  \uc0\u9474  Search Copy \u9474  03 - Resources/Copy Library/Google/Search Copy.md    \u9474 \
+  \uc0\u9500 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9532 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9508 \
+  \uc0\u9474  Email Copy  \u9474  03 - Resources/Copy Library/Email Copy/Email Copy.md \u9474 \
+  \uc0\u9492 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9524 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9472 \u9496 \
+\
+  
+\f2\b Workflow
+\f0\b0 \
+\
+  1. Draft a row directly in the appropriate sheet (status blank or Draft)\
+  2. When MJ approves, flip status to Approved\
+  3. Make scenario picks it up, renders to markdown, appends under the matching ## campaign H2 in the vault file\
+  (creates the H2 if it doesn't exist)\
+  4. Make writes timestamp to synced_at\
+  5. Vault file's frontmatter last_updated is bumped to today's date\
+  \
+  
+\f2\b Setup steps Allie still needs to complete
+\f0\b0 \
+  - Drop 2\'963 test rows per sheet (mix of Draft and Approved status) so Make has something to read\
+  - Confirm char-count formulas in row 2 show 0 for blank, real number for filled\
+\
+  
+\f2\b Key decisions made (so the rationale is preserved)
+\f0\b0 \
+\
+  - 
+\f2\b No approved_date column
+\f0\b0  \'97 Make uses the current date when it runs to bump vault frontmatter's last_updated. status =\
+   Approved is the trigger.\
+  - 
+\f2\b No Status column in the vault markdown
+\f0\b0  \'97 presence in the vault = approved by definition (per Allie's directive).\
+  - 
+\f2\b Char counts
+\f0\b0  come from sheet formulas and are trusted as-is; Make doesn't recompute.\
+  - 
+\f2\b landing_page
+\f0\b0  is the standard URL field name across Social, Promo, Search. Email uses cta_link because email CTAs are\
+   buttons, not landing-page references.\
+  - 
+\f2\b SMS rows live only in Email Copy
+\f0\b0  (not in Promo Copy) \'97 earlier vault state had some SMS in Promo Copy.md, but that\
+  was incorrect. Going forward, all SMS routes through Email Copy.\
+  - 
+\f2\b sender_voice blank = Brand voice
+\f0\b0  (no label rendered in vault). Only set to MJ for owner-voice copy.\
+  - 
+\f2\b block_label
+\f0\b0  is the stage of an email campaign (Announcement/Last Call/etc.) \'97 independent of sender_voice. Allows\
+  custom values for one-offs.\
+  - 
+\f2\b Social and Promo schemas are identical
+\f0\b0  \'97 they're kept as separate sheets because they sync to different vault files\
+  (evergreen vs. campaign-specific copy).\
+  \
+  
+\f2\b Next phase: build Make scenarios
+\f0\b0 \
+\
+  - One scenario per sheet (4 total)\
+  - Each polls its sheet for rows matching the trigger condition\
+  - Renders the row using the per-channel template (see Decisions Log + existing vault block patterns for reference)\
+  - Appends under the matching ## campaign H2 in the target vault file (creates new H2 at end of file if not found)\
+  - Bumps frontmatter last_updated to today\
+  - Writes ISO timestamp to row's synced_at column\
+\
+  Per-channel rendering templates haven't been finalized yet \'97 that's the first task in the next session, before\
+  building Make.\
+\
+  
+\f2\b Reference
+\f0\b0 \
+  \
+  - Existing vault block patterns (the markdown shape to replicate) are visible in the current versions of all 4 target\
+  vault files. Read those before designing the row\uc0\u8594 markdown renderers.\
+  - Make scenarios will need access to Allie's Google Sheets and a way to write to the vault. Vault is local to\
+  ~/Desktop/MTM Trailers \'97 Make will need to push changes via GitHub (vault is a git repo) or via a local sync\
+  mechanism. That deployment question hasn't been resolved yet.}

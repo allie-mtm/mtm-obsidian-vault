@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>MS/LA Data Center Trip — One-Pager</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap');
+@page { size: 816px 1056px; margin: 0; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { display: flex; justify-content: center; background: #d9d9dc; font-family: 'Montserrat', sans-serif; }
+
+.onepager {
+  position: relative; width: 816px; height: 1056px; background: #fff;
+  overflow: hidden; color: #2A2B2E; font-family: 'Montserrat', sans-serif;
+}
+
+/* header */
+.hdr { position: relative; background: #2A2B2E; color: #fff; padding: 14px 24px 15px; display: flex; align-items: center; justify-content: space-between; }
+.hdr::before { content:""; position:absolute; top:0; left:0; width:100%; height:5px; background:#ED2F2A; }
+.hdr .left .brand { font-weight: 900; font-size: 13px; letter-spacing: 1px; }
+.hdr .left .brand .a { color:#ED2F2A; }
+.hdr .left h1 { font-weight: 800; font-size: 19px; line-height:1.1; margin-top: 5px; max-width: 480px; }
+.hdr .left h1 .a { color:#ED2F2A; }
+.hdr .right { text-align: right; font-size: 9.5px; line-height: 1.5; color:#c9cacc; font-weight: 600; }
+.hdr .right b { color:#fff; font-weight: 800; }
+
+/* body grid */
+.body { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; padding: 14px 18px 8px; }
+.col { display: flex; flex-direction: column; gap: 11px; }
+
+.block { border: 1px solid #e4e4e7; border-radius: 6px; overflow: hidden; }
+.block > .bt { background:#f4f4f5; padding: 8px 12px; font-weight: 800; font-size: 11.5px; letter-spacing: 0.5px; text-transform: uppercase; color:#2A2B2E; border-left: 4px solid #ED2F2A; }
+.block .bc { padding: 11px 13px; }
+
+/* 5 things */
+.five li { list-style: none; display: flex; gap: 8px; font-size: 11px; line-height: 1.42; margin-bottom: 9px; color:#34353a; }
+.five li:last-child { margin-bottom: 0; }
+.five .n { flex:none; width: 17px; height: 17px; border-radius: 50%; background:#ED2F2A; color:#fff; font-weight: 800; font-size: 10px; display:flex; align-items:center; justify-content:center; }
+.five b { font-weight: 800; color:#2A2B2E; }
+
+/* spec hero */
+.spec { background:#2A2B2E; color:#fff; border-radius: 6px; padding: 14px 15px; }
+.spec .l { font-size: 9px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color:#9a9b9f; margin-bottom: 4px; }
+.spec .v { font-size: 14px; font-weight: 800; line-height: 1.2; }
+.spec .v .g { color:#41c479; }
+.spec .x { margin-top: 9px; font-size: 10px; color:#ffb3ae; font-weight: 600; line-height: 1.3; }
+.spec .x b { color:#fff; }
+
+/* field-note mini banner */
+.mini { background:#ED2F2A; color:#fff; border-radius:6px; padding: 13px 14px; display:flex; align-items:center; gap: 13px; }
+.mini .big { font-weight: 900; font-size: 15px; line-height: 1.0; letter-spacing: 1px; text-transform: uppercase; padding-right: 11px; border-right: 2px solid rgba(255,255,255,0.4); flex:none; }
+.mini .t { font-size: 10.5px; line-height: 1.4; font-weight: 600; }
+.mini .t b { font-weight: 900; }
+
+/* sites */
+.site { display:flex; align-items:flex-start; gap: 8px; padding: 7.5px 0; border-bottom: 1px solid #f0f0f1; }
+.site:last-child { border-bottom: none; }
+.site .dot { flex:none; width: 11px; height: 11px; border-radius:50%; margin-top: 2px; }
+.site .nm { font-weight: 800; font-size: 11px; }
+.site .de { font-size: 9.5px; color:#5a5b60; line-height: 1.34; }
+.dg { background:#1F9D55; } .dy { background:#E8A317; } .dr { background:#C0392B; }
+.tag { font-weight: 800; font-size: 7px; padding: 1px 4px; border-radius: 3px; letter-spacing:0.3px; text-transform: uppercase; margin-left: 4px; vertical-align: middle; }
+.tg { background:#e3f5ea; color:#157a41; } .ty { background:#fbf0d8; color:#9a6b0c; } .tr { background:#f7e1de; color:#a5301f; }
+
+/* plays */
+.play { display:flex; gap: 7px; font-size: 10.5px; line-height: 1.38; margin-bottom: 7.5px; color:#34353a; }
+.play:last-child { margin-bottom: 0; }
+.play .k { flex:none; color:#ED2F2A; font-weight: 900; }
+.play b { font-weight: 800; color:#2A2B2E; }
+
+/* contacts */
+.ct { font-size: 10.5px; line-height: 1.38; margin-bottom: 8.5px; color:#34353a; }
+.ct:last-child { margin-bottom: 0; }
+.ct .cn { font-weight: 800; color:#2A2B2E; font-size: 11px; }
+.ct .cr { color:#ED2F2A; font-weight: 700; font-size: 7px; letter-spacing:0.3px; text-transform: uppercase; }
+
+/* footer steps */
+.foot { padding: 4px 18px 12px; }
+.foot .fbar { border: 1px solid #e4e4e7; border-radius: 6px; overflow: hidden; }
+.foot .ft { background:#2A2B2E; color:#fff; padding: 8px 12px; font-weight: 800; font-size: 11.5px; letter-spacing: 0.5px; text-transform: uppercase; }
+.foot .fc { display:grid; grid-template-columns: 1fr 1fr 1fr; gap: 0 16px; padding: 10px 12px; }
+.foot ul { list-style: none; }
+.foot li { font-size: 9.5px; line-height: 1.36; color:#34353a; padding-left: 12px; position: relative; margin-bottom: 4.5px; }
+.foot li::before { content:"▸"; position:absolute; left:0; color:#ED2F2A; font-weight:900; }
+.foot li b { color:#2A2B2E; font-weight: 800; }
+.foot .who { font-weight: 800; font-size: 9px; letter-spacing: 0.7px; text-transform: uppercase; color:#ED2F2A; margin-bottom: 5px; }
+.openq { font-size: 9px; color:#9a6b0c; margin-top: 8px; padding-left: 2px; }
+.openq b { color:#7a5409; }
+</style>
+</head>
+<body>
+<div class="onepager">
+
+  <!-- HEADER -->
+  <div class="hdr">
+    <div class="left">
+      <div class="brand">MTM<span class="a">.</span> TRAILERS</div>
+      <h1>MS / LA Data Center Scouting Trip <span class="a">— Debrief</span></h1>
+    </div>
+    <div class="right">
+      <b>June 18, 2026</b> · Louisiana &amp; Mississippi<br>
+      MJ Leman · Allie Mikenas · Ken Mecum<br>
+      <span style="color:#7d7e82">Internal — Leadership readout</span>
+    </div>
+  </div>
+
+  <!-- BODY -->
+  <div class="body">
+
+    <!-- LEFT COL -->
+    <div class="col">
+      <div class="block">
+        <div class="bt">The 5 Things That Matter</div>
+        <div class="bc">
+          <ul class="five">
+            <li><span class="n">1</span><span><b>A pleasant surprise — MTM trailers are already out here.</b> Not domination, but more of a foothold than we realized, and one we aren't capitalizing on.</span></li>
+            <li><span class="n">2</span><span><b>It's all about timing.</b> Dump demand peaks before &amp; during dirt work, then disappears. Get in early.</span></li>
+            <li><span class="n">3</span><span><b>RPL (Meta) is the home run;</b> Canton (Exit 118) has the best runway — active through 2027.</span></li>
+            <li><span class="n">4</span><span><b>Liner + tarp is the must-have.</b> No single mandated spec out here — but everything we send south needs liner + tarp.</span></li>
+            <li><span class="n">5</span><span><b>Several plays now in motion</b> — billboards, financing, local rep, consignment.</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="spec">
+        <div class="l">The one must-have spec</div>
+        <div class="v"><span class="g">✓</span> Liner + tarp on everything we send south — rentals + new inventory</div>
+        <div class="x"><b>No single mandated config</b> — we saw a wide mix on site. Inventory play: 2 Ribbe short dumps freeing up (confirm 26 vs 28 ft, add liner+tarp).</div>
+      </div>
+
+      <div class="mini">
+        <div class="big">FIELD<br>NOTE</div>
+        <div class="t">We spotted more MTM trailers than either MJ or Allie expected — <b>not domination, but a real, unanticipated foothold.</b> A rental &amp; used opportunity too, not just new sales.</div>
+      </div>
+
+      <div class="block">
+        <div class="bt">Operators &amp; Leads</div>
+        <div class="bc">
+          <div style="font-size:10.5px; line-height:1.4; color:#34353a;">
+            <b style="color:#2A2B2E">13 spotted · 5 DOT#s verified (SAFER) · 8 photo-only.</b> Local relationship plays:
+            <b>D&amp;J Construction</b> (West Monroe, RPL — largest presence), <b>Big M</b> (Richland MS, Canton), <b>J. Patrick Lee</b> (Canton dirt-work). RAJ (KY) &amp; J&amp;D (TX) are out-of-region.
+            <br><span style="color:#5a5b60">United Rentals dominates every site — no visible competition. Aggregate: Warren Paving (~4M tons/yr).</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT COL -->
+    <div class="col">
+      <div class="block">
+        <div class="bt">Site Landscape — ranked by runway</div>
+        <div class="bc">
+          <div class="site"><div class="dot dg"></div><div><div class="nm">RPL / Meta "Hyperion"<span class="tag tg">Home run</span></div><div class="de">Richland Parish LA · Exits 141/145/148. Massive multi-center buildout; partners Mortenson, Turner, DPR. Name getting known pre-groundbreak.</div></div></div>
+          <div class="site"><div class="dot dg"></div><div><div class="nm">Canton / Madison Co. Mega Site<span class="tag tg">Best runway</span></div><div class="de">Exit 118 · Amazon AWS + fulfillment. 5 of 16 buildings done — construction through 2027. Plan a return visit.</div></div></div>
+          <div class="site"><div class="dot dr"></div><div><div class="nm">Ridgeland AWS<span class="tag tr">Late / done</span></div><div class="de">4 buildings up, pad poured for 5th. Likely past peak demand.</div></div></div>
+          <div class="site"><div class="dot dy"></div><div><div class="nm">Vicksburg AWS · ~$3B<span class="tag ty">Watch</span></div><div class="de">US-61 corridor, Warren County. Permitting / regs stage.</div></div></div>
+          <div class="site"><div class="dot dy"></div><div><div class="nm">Brandon · Meridian-area<span class="tag ty">Early</span></div><div class="de">Trees still standing — watch list.</div></div></div>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="bt">Plays in Motion</div>
+        <div class="bc">
+          <div class="play"><span class="k">▸</span><span><b>Holly Ridge Food Park billboard (RPL) — biggest opportunity.</b> Nakia / Jackson McGee deal: <b>$900 + $600/mo</b> (4×16, both sides), 12-mo term.</span></div>
+          <div class="play"><span class="k">▸</span><span><b>Warren Paving billboard, Rt-61</b> — future play once the current lease expires (if it does).</span></div>
+          <div class="play"><span class="k">▸</span><span><b>Contractor financing / lease-back</b> — pitch GCs before job approval so they expand fleets with MTM.</span></div>
+          <div class="play"><span class="k">▸</span><span><b>Hire a local MS/LA sales rep</b> to run the territory.</span></div>
+          <div class="play"><span class="k">▸</span><span><b>Consignment w/ Johnny</b> — visibility + free storage (not a margin play).</span></div>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="bt">Key Contacts</div>
+        <div class="bc">
+          <div class="ct"><span class="cn">Nakia Jackson — Jackson McGee</span> <span class="cr">Strongest new lead</span><br>318-614-6909 · ~$40M sign/laser-fab co. Also wants overnight laser-cutting work → potential parts vendor.</div>
+          <div class="ct"><span class="cn">Johnny — Dealer</span> <span class="cr">Consignment</span><br>~90% local share; wants stock without risk. Won't commit yet — pursue for the relationship.</div>
+          <div class="ct"><span class="cn">Layrock Twins (Jerral &amp; Terral)</span> <span class="cr">Existing customers</span><br>Want to grow but <b>need more drivers</b> — real pain point &amp; sales angle.</div>
+          <div class="ct"><span class="cn">Rentals:</span> Benji Ragland, Thomas Pulley · <span class="cn">Memphis:</span> Mike Jenkins 901-690-2684.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER STEPS -->
+  <div class="foot">
+    <div class="fbar">
+      <div class="ft">Priority Next Steps</div>
+      <div class="fc">
+        <div>
+          <div class="who">Allie</div>
+          <ul>
+            <li>Design <b>4×16 billboard artwork</b> (descriptor, 2nd trailer, red border) as AI file</li>
+            <li>Call <b>Lamar</b> + billboard cos — give exits 141/145/148 &amp; Rt-61, ask availability</li>
+            <li>Confirm <b>Nakia's email</b>; confirm <b>Ribbe length</b> &amp; arrange liner/tarp</li>
+            <li>Develop <b>contractor financing/lease-back</b> pitch; source a <b>local rep</b></li>
+          </ul>
+        </div>
+        <div>
+          <div class="who">MJ / Team</div>
+          <ul>
+            <li><b>Call Nakia</b> to confirm billboard contract &amp; install</li>
+            <li>Change banner phone to <b>Brian's</b> before hanging canvas signs</li>
+            <li>Contact <b>J. Patrick Lee</b> &amp; <b>Big M</b>; revisit <b>Johnny</b> on consignment</li>
+            <li><b>Plan return visit to Canton</b> (11 buildings, through 2027)</li>
+          </ul>
+        </div>
+        <div>
+          <div class="who">Watch / Next trip</div>
+          <ul>
+            <li>Monitor <b>Richland Parish Data Center</b> Facebook for road closures</li>
+            <li>Get <b>DOT#s for 8 photo-only</b> operators; pull <b>trip video</b> (loaded vs empty)</li>
+            <li>Scout <b>north of Jackson</b>; add <b>Google + SpaceX (Memphis)</b></li>
+          </ul>
+          <div class="openq"><b>Open:</b> confirm Nakia email · Ribbe 26 vs 28 ft · more from Layrock dinner</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,332 @@
+<!--
+  Parts & Service Quote landing page (Drake Stevens, Dec 2026). Custom coded HubSpot template. v2 (Impeccable redesign).
+  Embeds form "Parts & Service Quote - Drake 2026" (42504cca-fdf2-4310-9206-0c7c1d5013db).
+  Copy: ChatGPT (MTM Trailers project), used verbatim; hero headline picked by Allie.
+  Phone = CallRail "MTM Parts & Service" 773-337-8559.
+  Styling matches mtmtrailers.com: Montserrat, #ED2F2A red, #2A2B2E charcoal, square edges everywhere.
+  State radio list -> dropdown uses native r.click() (never r.checked=).
+-->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ content.html_title }}</title>
+  <meta name="description" content="{{ content.meta_description }}">
+  {{ standard_header_includes }}
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  {% set img = "https://44009009.fs1.hubspotusercontent-na1.net/hubfs/44009009/Landing%20Pages/Parts%20and%20Service%202026/" %}
+  <style>
+    body{ margin:0; background:#fff; }
+    .mtmps{ --red:#ED2F2A; --red-dk:#c8221e; --ink:#2A2B2E; --ink-2:#1d1e20; --line:#d4d7db; --soft:#f3f4f5; --muted:#5d6168; --on-dark:#c9ccd1;
+            font-family:'Montserrat',Arial,sans-serif; color:var(--ink); font-size:16px; line-height:1.6; -webkit-font-smoothing:antialiased; }
+    .mtmps *, .mtmps *::before, .mtmps *::after{ box-sizing:border-box; border-radius:0; }
+    .mtmps ::selection{ background:var(--red); color:#fff; }
+    .mtmps img{ display:block; max-width:100%; }
+    .mtmps a{ color:inherit; }
+    .mtmps :focus-visible{ outline:3px solid var(--red); outline-offset:3px; }
+    .mtmps .in{ max-width:1140px; margin:0 auto; padding:0 20px; }
+    .mtmps .cap{ text-transform:uppercase; letter-spacing:.08em; font-weight:600; line-height:1.12; text-wrap:balance; margin:0; }
+    .mtmps h2.cap{ font-size:clamp(24px,4.4vw,34px); margin-bottom:18px; }
+    .mtmps p{ margin:0 0 16px; max-width:68ch; }
+
+    /* buttons: site spec, square, 14px/700 caps, 1.4px tracking */
+    .mtmps .btn{ display:inline-flex; align-items:center; justify-content:center; gap:10px; min-height:56px; padding:18px 26px; font-family:inherit;
+                 font-size:14px; font-weight:700; letter-spacing:1.4px; text-transform:uppercase; text-decoration:none; cursor:pointer;
+                 border:2px solid transparent; transition:background-color .18s ease-out, color .18s ease-out, border-color .18s ease-out; }
+    .mtmps .btn-red{ background:var(--red); color:#fff; border-color:var(--red); }
+    .mtmps .btn-red:hover{ background:var(--red-dk); border-color:var(--red-dk); }
+    .mtmps .btn-line{ background:transparent; color:var(--ink); border-color:var(--ink); }
+    .mtmps .btn-line:hover{ background:var(--ink); color:#fff; }
+    .mtmps .btn-white{ background:#fff; color:var(--ink); border-color:#fff; }
+    .mtmps .btn-white:hover{ background:transparent; color:#fff; }
+    .mtmps .btn svg{ width:16px; height:16px; flex:none; }
+
+    /* top bar */
+    .mtmps .bar{ position:sticky; top:0; z-index:20; background:#fff; border-bottom:1px solid var(--line); }
+    .mtmps .bar .in{ display:flex; align-items:center; justify-content:space-between; height:64px; }
+    .mtmps .bar img{ height:34px; width:auto; }
+    .mtmps .bar .tel{ display:inline-flex; align-items:center; gap:10px; font-size:13px; font-weight:700; letter-spacing:1.4px; color:var(--ink); text-decoration:none; }
+    .mtmps .bar .tel span.sq{ display:inline-flex; width:34px; height:34px; align-items:center; justify-content:center; background:var(--red); }
+    .mtmps .bar .tel svg{ width:16px; height:16px; }
+    .mtmps .bar .tel:hover .num{ color:var(--red); }
+
+    /* hero */
+    .mtmps .hero{ position:relative; min-height:min(62vh,560px); height:440px; background:var(--ink-2) url('{{ img }}parts-service-rebuild-1.jpg') 50% 40%/cover no-repeat; display:flex; align-items:flex-end; }
+    .mtmps .hero::after{ content:""; position:absolute; inset:0; background:linear-gradient(180deg,rgba(20,20,22,0) 30%,rgba(20,20,22,.9) 100%); }
+    .mtmps .hero .in{ position:relative; z-index:1; width:100%; padding-bottom:26px; }
+    .mtmps .hero h1{ color:#fff; font-size:clamp(32px,6.4vw,64px); max-width:15ch; }
+    .mtmps .lead{ padding:24px 0 8px; }
+    .mtmps .lead p{ font-size:17px; color:#3a3d42; }
+    .mtmps .ctas{ display:grid; gap:10px; margin:22px 0 0; }
+    .mtmps .pair{ display:grid; grid-template-columns:1fr 1fr; gap:6px; margin:26px 0 8px; }
+    .mtmps .pair figure{ position:relative; margin:0; aspect-ratio:4/3; overflow:hidden; }
+    .mtmps .pair img{ width:100%; height:100%; object-fit:cover; }
+    .mtmps .tag{ position:absolute; left:0; bottom:0; color:#fff; font-size:11px; font-weight:700; letter-spacing:.16em; padding:6px 10px; background:var(--ink); }
+    .mtmps .tag.red{ background:var(--red); }
+
+    /* rebuild */
+    .mtmps .rebuild{ padding:56px 0 60px; }
+    .mtmps .frames{ list-style:none; margin:30px 0 0; padding:0; display:grid; gap:28px; }
+    .mtmps .frames li{ margin:0; }
+    .mtmps .frames .ph{ aspect-ratio:4/3; overflow:hidden; background:var(--soft); }
+    .mtmps .frames img{ width:100%; height:100%; object-fit:cover; }
+    .mtmps .frames .lbl{ display:flex; align-items:baseline; gap:12px; margin:14px 0 6px; font-size:13px; font-weight:700; letter-spacing:.14em; text-transform:uppercase; }
+    .mtmps .frames .lbl b{ color:var(--red); font-weight:800; }
+    .mtmps .frames p{ font-size:15px; margin:0; color:#3a3d42; }
+
+    /* services */
+    .mtmps .svc{ background:var(--ink); color:#fff; padding:60px 0 64px; }
+    .mtmps .svc h2{ color:#fff; }
+    .mtmps .rows{ border-top:2px solid var(--red); margin-top:28px; }
+    .mtmps .row{ display:grid; gap:8px; padding:24px 0; border-bottom:1px solid #4a4c51; }
+    .mtmps .row h3{ font-size:18px; color:#fff; }
+    .mtmps .row p{ color:var(--on-dark); font-size:15px; margin:0; }
+    .mtmps .parts{ display:grid; gap:18px; align-items:center; margin-top:30px; padding:26px 24px; border:2px solid #fff; }
+    .mtmps .parts h3{ font-size:20px; color:#fff; margin-bottom:8px; }
+    .mtmps .parts p{ color:var(--on-dark); margin:0; font-size:15px; }
+
+    /* why our shop */
+    .mtmps .why{ display:grid; }
+    .mtmps .why .ph{ min-height:280px; background:url('{{ img }}parts-service-shop-tire.jpg') 30% 50%/cover no-repeat; }
+    .mtmps .why .txt{ padding:52px 20px 56px; }
+    .mtmps .why p{ font-size:16px; color:#3a3d42; }
+
+    /* form */
+    .mtmps .quote{ background:var(--soft); padding:60px 0 64px; border-top:1px solid var(--line); }
+    .mtmps .quote .box{ background:#fff; border:1px solid var(--line); padding:28px 20px 26px; max-width:720px; margin:24px 0 0; }
+    .mtmps .below{ font-size:14px; font-weight:600; color:var(--ink); margin:0 0 22px; padding:12px 14px; background:var(--soft); border:1px solid var(--line); }
+    .mtmps .box:has(.submitted-message) .below, .mtmps .box.is-sent .below{ display:none; }
+
+    /* HubSpot form restyle (legacy + new class names) */
+    .mtmps .hs-form fieldset{ max-width:none !important; }
+    .mtmps .hs-form-field{ margin:0 0 18px; }
+    .mtmps .hs-form-field > label{ display:block; font-size:13px; font-weight:600; letter-spacing:.02em; margin:0 0 7px; color:var(--ink); }
+    .mtmps .hs-form-required{ color:var(--red); }
+    .mtmps .hs-input:not([type=checkbox]):not([type=radio]){ width:100% !important; font-family:inherit; font-size:16px; color:var(--ink);
+            background:#fff; border:1px solid #9a9ea5; border-radius:0; padding:14px 14px; min-height:52px; -webkit-appearance:none; appearance:none; outline:none; caret-color:var(--red); }
+    .mtmps .hs-form .input{ margin-right:0 !important; }
+    .mtmps .hs-form input.hs-input:not([type=checkbox]):not([type=radio]), .mtmps .hs-form select.hs-input{ height:52px !important; min-height:52px !important; padding:12px 14px !important; line-height:1.4 !important; font-size:16px !important; border-radius:0 !important; }
+    .mtmps textarea.hs-input{ min-height:120px !important; padding:12px 14px !important; font-size:16px !important; resize:vertical; }
+    .mtmps .hs-form .hs-button{ width:100% !important; }
+    .mtmps .hs-input:not([type=checkbox]):not([type=radio]):focus{ border-color:var(--ink); box-shadow:inset 0 0 0 1px var(--ink); }
+    .mtmps .hs-input.invalid.error{ border-color:var(--red) !important; }
+    .mtmps .hs-error-msgs{ list-style:none; margin:6px 0 0; padding:0; }
+    .mtmps .hs-error-msg, .mtmps .hs-error-msgs label{ color:var(--red-dk); font-size:13px; font-weight:600; }
+    .mtmps .mtm-state-select{ width:100%; font-family:inherit; font-size:16px; color:var(--ink); background-color:#fff; border:1px solid #9a9ea5; border-radius:0; padding:14px 38px 14px 14px; min-height:52px; -webkit-appearance:none; appearance:none; margin:0; }
+    .mtmps .legal-consent-container{ font-size:12px; line-height:1.55; color:var(--muted); }
+    .mtmps .legal-consent-container p{ max-width:none; margin:0 0 10px; }
+    .mtmps ul.inputs-list{ list-style:none; margin:0; padding:0; }
+    .mtmps .legal-consent-container ul.inputs-list label{ display:flex; gap:10px; align-items:flex-start; }
+    .mtmps .hs-form-booleancheckbox-display input{ accent-color:var(--red); margin-top:3px; flex:none; width:18px; height:18px; }
+    .mtmps .hs_parts_service_request_type ul.inputs-list{ display:grid; grid-template-columns:repeat(3,1fr); border:1px solid #9a9ea5; }
+    .mtmps .hs_parts_service_request_type li{ margin:0; }
+    .mtmps .hs_parts_service_request_type li + li label{ border-left:1px solid #9a9ea5; }
+    .mtmps .hs_parts_service_request_type li label{ display:flex; align-items:center; justify-content:center; min-height:52px; padding:10px 6px; font-size:14px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; cursor:pointer; margin:0; background:#fff; transition:background-color .15s ease-out, color .15s ease-out; }
+    .mtmps .hs_parts_service_request_type li label:hover{ background:var(--soft); }
+    .mtmps .hs_parts_service_request_type li label:has(input:checked){ background:var(--red); color:#fff; }
+    .mtmps .hs_parts_service_request_type li label:has(input:focus-visible){ outline:3px solid var(--ink); outline-offset:-3px; }
+    .mtmps .hs_parts_service_request_type input{ position:absolute; opacity:0; width:1px; height:1px; }
+    .mtmps .hs-button{ width:100%; min-height:58px; background:var(--red); color:#fff; border:2px solid var(--red); border-radius:0; padding:18px 26px;
+            font-family:inherit; font-size:14px; font-weight:700; letter-spacing:1.4px; text-transform:uppercase; cursor:pointer; -webkit-appearance:none; transition:background-color .18s ease-out; }
+    .mtmps .hs-button:hover{ background:var(--red-dk); border-color:var(--red-dk); }
+    .mtmps .submitted-message{ font-size:17px; font-weight:600; padding:8px 0; }
+
+    /* call band */
+    .mtmps .callband{ background:var(--red); color:#fff; padding:44px 0 48px; }
+    .mtmps .callband .in{ display:grid; gap:22px; align-items:center; }
+    .mtmps .callband p{ font-size:clamp(18px,2.4vw,22px); font-weight:600; line-height:1.45; margin:0; color:#fff; }
+    .mtmps .callband a.num{ white-space:nowrap; text-decoration:underline; text-underline-offset:4px; }
+
+    /* footer */
+    .mtmps footer{ background:var(--ink-2); color:var(--on-dark); padding:30px 0 34px; font-size:13px; }
+    .mtmps footer .in{ display:flex; flex-wrap:wrap; gap:14px 28px; align-items:center; justify-content:space-between; }
+    .mtmps footer p{ margin:0; }
+    .mtmps footer strong{ color:#fff; }
+    .mtmps footer a{ color:#fff; font-weight:700; letter-spacing:1.4px; text-transform:uppercase; font-size:12px; text-underline-offset:4px; }
+
+    @media (min-width:640px){
+      .mtmps .ctas{ grid-template-columns:auto auto; justify-content:start; }
+      .mtmps .frames{ grid-template-columns:1fr 1fr; gap:34px 22px; }
+      .mtmps .quote .box{ padding:36px 34px 32px; }
+      .mtmps .hs-form .form-columns-2{ display:grid; grid-template-columns:1fr 1fr; gap:0 16px; }
+      .mtmps .hs-form .form-columns-2 .hs-form-field{ width:auto !important; float:none !important; }
+      .mtmps .hs-form .form-columns-2 .input{ margin-right:0 !important; }
+    }
+    @media (min-width:960px){
+      .mtmps .in{ padding:0 40px; }
+      .mtmps .hero{ height:600px; }
+      .mtmps .hero .in{ padding-bottom:44px; }
+      .mtmps .lead .in{ display:grid; grid-template-columns:1.05fr 1fr; gap:48px; align-items:start; }
+      .mtmps .lead{ padding:36px 0 30px; }
+      .mtmps .pair{ margin:0; }
+      .mtmps .rebuild{ padding:84px 0 88px; }
+      .mtmps .frames{ grid-template-columns:repeat(4,1fr); }
+      .mtmps .svc{ padding:84px 0 88px; }
+      .mtmps .row{ grid-template-columns:minmax(260px,1fr) 2fr; gap:40px; padding:30px 0; }
+      .mtmps .parts{ grid-template-columns:1fr auto; padding:30px 34px; }
+      .mtmps .why{ grid-template-columns:1fr 1fr; }
+      .mtmps .why .ph{ min-height:480px; }
+      .mtmps .why .txt{ padding:84px 64px; align-self:center; }
+      .mtmps .quote{ padding:84px 0 88px; }
+      .mtmps .quote .in{ display:grid; grid-template-columns:1fr 1.35fr; gap:56px; align-items:start; }
+      .mtmps .quote .box{ margin:0; }
+      .mtmps .callband .in{ grid-template-columns:1fr auto; gap:40px; }
+    }
+    @media (prefers-reduced-motion:reduce){ .mtmps *{ transition:none !important; } }
+  </style>
+</head>
+<body>
+<div class="mtmps">
+
+  <header class="bar">
+    <div class="in">
+      <a href="https://mtmtrailers.com" aria-label="MTM Trailers home"><img src="https://www.mtmtrailers.com/wp-content/themes/mtm-theme/dist/images/mtm-logo.svg" alt="MTM Trailers"></a>
+      <a class="tel" href="tel:+17733378559"><span class="num">773-337-8559</span><span class="sq"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></span></a>
+    </div>
+  </header>
+
+  <section class="hero" role="img" aria-label="Holes torn through the insulated side panel of an end dump trailer before the repair">
+    <div class="in"><h1 class="cap">Let's Get Your End Dump Back to Work</h1></div>
+  </section>
+
+  <section class="lead">
+    <div class="in">
+      <div>
+        <p>A beat-up trailer isn't necessarily a trailer you need to replace. We repair and recondition end dumps and supply parts for them, no matter whose name is on the side.</p>
+        <div class="ctas">
+          <a class="btn btn-red" href="#quote">Request a Quote</a>
+          <a class="btn btn-line" href="tel:+17733378559"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call Drake</a>
+        </div>
+      </div>
+      <div class="pair">
+        <figure><img src="{{ img }}parts-service-rebuild-2.jpg" alt="Damaged insulated side and tailgate before repair" loading="lazy"><span class="tag">Before</span></figure>
+        <figure><img src="{{ img }}parts-service-rebuild-5.jpg" alt="The same end dump with its new insulation kit, nearly finished in the Kewanee shop" loading="lazy"><span class="tag red">After</span></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="rebuild" id="rebuild">
+    <div class="in">
+      <h2 class="cap">Giving This End Dump a Fresh Start</h2>
+      <p>This end dump came into our Kewanee shop with holes torn through the insulated panels on both sides and the tailgate. There was enough damage to warrant replacing the insulation kit, so we stripped off the damaged panels and installed a new kit. Take a look at how it came together in our shop.</p>
+      <ol class="frames">
+        <li><div class="ph"><img src="{{ img }}parts-service-rebuild-1.jpg" alt="Large hole torn through the insulated side panel of the end dump" loading="lazy"></div>
+          <div class="lbl"><b>1</b>Before</div><p>With holes this big torn through the insulated panels, we had quite a job ahead of us.</p></li>
+        <li><div class="ph"><img src="{{ img }}parts-service-rebuild-3.jpg" alt="End dump with the damaged insulation panels removed" loading="lazy"></div>
+          <div class="lbl"><b>2</b>Damaged Panels Removed</div><p>Before we could start putting anything back together, the damaged insulation kit had to come off.</p></li>
+        <li><div class="ph"><img src="{{ img }}parts-service-rebuild-4.jpg" alt="New insulation kit going on the end dump" loading="lazy"></div>
+          <div class="lbl"><b>3</b>New Insulation Kit Going On</div><p>With the new insulation kit going on, this trailer is already looking a whole lot better.</p></li>
+        <li><div class="ph"><img src="{{ img }}parts-service-rebuild-5.jpg" alt="Rebuilt end dump nearly finished" loading="lazy"></div>
+          <div class="lbl"><b>4</b>Nearly Finished</div><p>It's hard to believe this is the same trailer that came through our shop doors.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="svc">
+    <div class="in">
+      <h2 class="cap">You Don't Always Need a New Trailer</h2>
+      <div class="rows">
+        <div class="row"><h3 class="cap">Accident &amp; Insurance Repairs</h3>
+          <p>If you've got a damaged trailer and an insurance claim to deal with, we can help with the repair side of things. We work with a broad range of insurance companies to repair trailers damaged in accidents.</p></div>
+        <div class="row"><h3 class="cap">Repair &amp; Reconditioning</h3>
+          <p>If your trailer is showing its age but you'd rather keep it than replace it, let's see what we can do with it. We have dedicated bays at our Kewanee plant for repairing and reconditioning any make or model of trailer and dump body.</p></div>
+        <div class="row"><h3 class="cap">Upfits &amp; Fabrication</h3>
+          <p>Sometimes there's nothing wrong with your equipment, but you need it set up differently for the work you're hauling. We handle PTO wet kit installations, frame modifications, axle installations, body mounting and fabrication.</p></div>
+      </div>
+      <div class="parts">
+        <div><h3 class="cap">Parts for Your End Dump</h3>
+          <p>If you prefer to do your own repairs, you can count on us for parts for any make or model of end dump trailer.</p></div>
+        <a class="btn btn-white" href="#quote">Request a Quote</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="why">
+    <div class="ph" role="img" aria-label="MTM Trailers technician working on trailer wheels in the Kewanee shop"></div>
+    <div class="txt">
+      <h2 class="cap">We Don't Just Repair End Dumps, We Build Them</h2>
+      <p>We manufacture steel and aluminum end dump trailers right here in Kewanee, Illinois, at the same plant where we do our repair work. Cutting, fitting, welding and assembling trailers is what our crew does every day. When you bring your trailer to MTM Trailers, you're bringing it to people who know how these trailers go together from the ground up.</p>
+    </div>
+  </section>
+
+  <section class="quote" id="quote">
+    <div class="in">
+      <div>
+        <h2 class="cap">Let's Talk About What Your Trailer Needs</h2>
+        <p>Tell us a little about your trailer and the parts or service you're looking for, and Drake will be in touch to discuss your quote.</p>
+      </div>
+      <div class="box">
+        <p class="below">Have your trailer's year, make, model and VIN handy so we can prepare your quote without a bunch of back-and-forth calls.</p>
+        {% form "parts_service_quote_drake" form_to_use="42504cca-fdf2-4310-9206-0c7c1d5013db" title="" %}
+      </div>
+    </div>
+  </section>
+
+  <section class="callband">
+    <div class="in">
+      <p>Not sure whether your trailer is worth repairing or what it would take to modify it? Talk it through with Drake at <a class="num" href="tel:+17733378559">773-337-8559</a>.</p>
+      <a class="btn btn-white" href="tel:+17733378559"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call Drake</a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="in">
+      <p><strong>MTM Trailers</strong> &nbsp;2000 Kentville Rd, Kewanee, IL 61443</p>
+      <a href="https://mtmtrailers.com">Visit mtmtrailers.com</a>
+    </div>
+  </footer>
+
+</div>
+
+<script>
+(function(){
+  function fixState(){
+    var groups = {};
+    document.querySelectorAll('.mtmps input[type=radio]').forEach(function(r){
+      if(!/state/i.test(r.name||"")) return;
+      (groups[r.name] = groups[r.name] || []).push(r);
+    });
+    Object.keys(groups).forEach(function(n){
+      var radios = groups[n];
+      if(radios.length < 9) return;
+      var box = radios[0].parentElement;
+      while(box && !radios.every(function(r){ return box.contains(r); })) box = box.parentElement;
+      if(!box || box.dataset.statefixed) return;
+      box.dataset.statefixed = "1";
+      var sel = document.createElement("select");
+      sel.className = "hs-input mtm-state-select";
+      var ph = document.createElement("option"); ph.value=""; ph.textContent="Please Select"; sel.appendChild(ph);
+      radios.forEach(function(r){
+        var rl = r.closest("label") || (r.id && document.querySelector('label[for="'+r.id+'"]'));
+        var o = document.createElement("option"); o.value=r.value; o.textContent=(rl ? rl.textContent.trim() : r.value) || r.value;
+        if(r.checked){ o.selected=true; ph.selected=false; }
+        sel.appendChild(o);
+      });
+      sel.addEventListener("change", function(){
+        radios.forEach(function(r){ if(r.value===sel.value && !r.checked){ r.click(); } });
+      });
+      box.style.display="none";
+      box.parentNode.insertBefore(sel, box.nextSibling);
+      matchLook(sel);
+    });
+  }
+  function matchLook(sel){
+    sel.style.backgroundImage="url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='%232A2B2E' d='M1 1l5 5 5-5'/%3E%3C/svg%3E\")";
+    sel.style.backgroundRepeat='no-repeat'; sel.style.backgroundPosition='right 14px center';
+  }
+  window.addEventListener("message", function(e){
+    if(e && e.data && e.data.type==="hsFormCallback" && e.data.eventName==="onFormReady"){ setTimeout(fixState,0); }
+    if(e && e.data && e.data.type==="hsFormCallback" && (e.data.eventName==="onFormSubmit" || e.data.eventName==="onFormSubmitted")){ var bx=document.querySelector(".mtmps .quote .box"); if(bx && e.data.eventName==="onFormSubmitted") bx.classList.add("is-sent"); }
+  });
+  document.addEventListener("DOMContentLoaded", function(){
+    [300,900,1800,3500].forEach(function(t){ setTimeout(fixState,t); });
+    var t; new MutationObserver(function(){ clearTimeout(t); t=setTimeout(fixState,60); }).observe(document.body,{childList:true,subtree:true});
+  });
+})();
+</script>
+
+{{ standard_footer_includes }}
+</body>
+</html>

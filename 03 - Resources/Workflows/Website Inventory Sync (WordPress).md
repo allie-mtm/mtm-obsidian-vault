@@ -1,0 +1,165 @@
+---
+type: workflow
+status: active
+tags: [website, wordpress, inventory, workflow]
+created: 2026-11-20
+---
+
+# Workflow: Website Inventory Sync (WordPress)
+
+Compare the current stock list to what's on mtmtrailers.com, then add the missing trailers as **drafts** in WordPress with photos and specs, and flag anything that should come down.
+
+**To repeat it, tell Claude:** "Run the website inventory sync. The new stock list is in my Downloads." Claude should follow this note without asking you to re-explain.
+
+---
+
+## Inputs
+
+| Input | Where |
+|---|---|
+| Current stock list | Screenshot or export from the inventory system, dropped in `~/Downloads`. Columns: Model name, ID (model code), Nbr (stock #), VIN, description. |
+| Live website inventory | https://www.mtmtrailers.com/trailers-for-sale/ (each listing's stock # is in its title, e.g. `28′ Box \| Aluminum Full Frame \| V100`) |
+| Photos + build sheets | Shared Drive "Production Photos" folder `1WSFuVGDs2MAC0WSr8zEhKBeldPnTxhdr` → range folders (`T200-T299`, `V000-V199`, `V200-V299`…) → one folder per stock #. 4D units live in the separate `4-DEGREE` folder. |
+| WordPress | https://www.mtmtrailers.com/wp-admin/edit.php?post_type=trailer-inventory → **Add New Trailer** |
+| Tracking sheet (Nov 2026 run) | [Website Inventory Gap – Trailers to Add to WordPress (2026-11-20)](https://docs.google.com/spreadsheets/d/1km3kZ_uLxUUwF5r-5D4IOAlJ3dPV_6JSSdMUpjU4mU4/edit). Use it as the template for the next run. |
+
+---
+
+## Steps
+
+### 1. Compare the list to the site
+- Read every listing page on the site, not just the URL slug, because slugs get reused and don't always match. Pull status (Available/Sold), title and stock #.
+- **On the list but not on the site** → add.
+- **On the site but marked Sold, and on the list** → flip the existing post to Available. Don't create a duplicate.
+- **On the site as Available (new inventory) but not on the list** → it's sold. Mark it Sold (Allie's rule: anything not on the list is sold). Used inventory is tracked separately and isn't part of this comparison.
+- Watch for duplicate posts with the same stock # (for example, T340 was posted twice). Archive the older duplicate.
+- **Sold cleanup:** After marking this run's units Sold, archive every *previously* Sold listing (Visibility → Archived, not Trash), including used units. Then keep only about the **15 most recent** Sold listings live and archive the older ones (by publish date). **Never archive T119; it stays live.** Confirm the count with Allie if unsure.
+
+### 2. Build the tracking sheet
+Tabs:
+- **Add to WordPress:** stock #, model, VIN, specs, website status, Drive folder link, Retake Photos (Allie fills this in), photo count, notes.
+- **Mark as Sold:** stock # and listing URL.
+- **Already on Website.**
+
+### 3. Allie tags photos
+In each Drive folder, Allie adds `-web` before `.jpg` on the photos that should go on the site. **Only `-web` photos get uploaded.**
+
+### 4. Gather specs and photos for each unit
+- **Build sheet:** Find the **"CONFIGURED TRAILER SPECS"** page (Steel or Aluminum Trailer Shop Order). It's usually inside a PDF named `weld inspections`, `qc inspection`, `qc paperwork`, `FINISH INSPECTION` or similar. Some are scans and have to be read visually.
+- **VIN worksheet** (same PDFs): model code (e.g. `30EL-FF-AR`), tire size, VIN, and Stock vs. customer name.
+- **Lead photo:** The clearest **angled (¾) shot of the whole trailer** goes first, because it becomes the featured image.
+- **Photo order after that:** other full-trailer angles → straight front/rear → close-ups last. Shots with heavy glare or people in them go late.
+
+### 5. Enter the trailers in WordPress as drafts
+- **Always click Save Draft. Never publish.** Allie reviews and publishes manually.
+- Field mapping is below.
+
+### 6. Report back
+List each draft (stock, title, photo count, post ID), what was skipped and why, and anything to double-check. Update the website status column in the tracking sheet.
+
+---
+
+## Skip / Ask Rules
+
+| Situation | Action |
+|---|---|
+| Sheet says Retake Photos = Yes | Skip |
+| Drive folder, shop order or VIN sheet names a **customer/company** | **Skip. Never add**, even when it is on the stock list (Allie, confirmed 2026-12-07). Skipped so far: V030 (Superior Asphalt), V226 (Torres Material Transport), V070, V091. |
+| Folder has **no CONFIGURED TRAILER SPECS page** | Skip, don't guess specs (V218, V269 this run) |
+| No `-web` photos in the folder | Skip and flag |
+| 4D equipment trailer (Lo Riser / Lift-a-Load / Wing Jack) | Belongs in **Equipment Trailer Inventory**, not Dump Trailer Inventory. Ask first. |
+| Dump bodies (DB####) | Not trailers. Leave off. |
+| Inventory-list VIN differs from the paperwork | Trust the **VIN plate photo + paperwork**. The list is often stale. |
+
+---
+
+## Field Mapping (build sheet → WordPress)
+
+| WordPress field | Value / rule |
+|---|---|
+| **Title** (no stock #) | `{Length}′ {Tub} \| {Frame}`. Steel: `28′ Flat Floor \| Full Frame`, `23′ Half Round \| Quarter Frame`, `45′ Half Round \| Frameless`. Aluminum: `34′ Box \| Aluminum Full Frame`, `24′ Box \| Aluminum Frameless`. Steel tub on aluminum chassis: `30′ Flat Floor \| Aluminum Full Frame` (plain "Full Frame" is also OK). Pintle hitch chassis: `28′ Flat Floor \| Full Frame with Pintle Hitch`. |
+| Visibility | Active |
+| Status | Available |
+| Inventory Type | **New** |
+| Stock Number | e.g. `V209` |
+| Display pricing | Off (no price) |
+| Contact Phone | 708.831.2090 |
+| Trailer Images | `-web` photos in the order from step 4 |
+| Trailer Material | Body material: Steel / Aluminum |
+| Frame Type | Full Frame / Quarter Frame / Frameless |
+| Exact Length | ft |
+| Length Range | 22-25′ · 26-29′ · 30-33′ · 34-37′ · 38′+ |
+| Width | in (96 or 102). Leave blank if not on the build sheet. |
+| Color | Paint name without the code, e.g. `Black Gloss`. Aluminum units with no paint: leave blank (older posts say "Polished Aluminum"). |
+| Model | Short code, e.g. `30EL`, `23RB`, `34AL` |
+| Year | MODEL YEAR on the shop order |
+| Geo Spec / Use | Leave blank unless known (Michigan Series, Chicago Series, Asphalt & Paving, Scrap & Demo) |
+| Tub Shape | Flat Floor → **Flat Bottom** · Half Round · Box |
+| Sidewall Height | in |
+| Sidewall Thickness | `3/16"`, `1/4"`, or for aluminum `Smooth Side Double Walled Panels` |
+| Floor Thickness | `3/16”`, `1/4”`, `5/16"` |
+| Fenders | "Full Length Aluminum Mill" → `Full Mill Aluminum`. Blank if "Not applicable". |
+| Rear End | Sloped / Straight |
+| Gate Hinge | Top / Side |
+| Gate Type | "High Lift/Swing Air Powered" → `High Lift/Swing` · Swing · High Lift (Air) · High Lift Hydraulic |
+| Gate Material | Steel / Aluminum |
+| Suspension | Air Ride / Single Point Spring |
+| Number of Axles | Tandem / Tri-Axle (an Axle C entry counts, including a lift axle) / Quad-Axle |
+| Tire Size | From the VIN worksheet, e.g. `11R22.5`, `11R24.5` |
+| Tire Type | Chip/Cut Resistant / Shallow Tread Road / Low Profile |
+| Outside Wheels | Aluminum / Dura-Bright® (Alcoa Durabrite) / Steel |
+| **Landing Gear** | Crank 2-Speed → `2-Speed`. **"Drop Legs Steel" → `Stiff Legs`.** Aluminum drop legs → `Drop Legs Aluminum`. |
+| Additional Details | Accessories + lighting + tarp + customer-facing custom requests, comma-separated. e.g. `Trailer Mounted Gate Latch / Bag Dump Control, Midturn Lights, Flip Tarp Support Structure Only, Lift Axle`. |
+
+**Additional Details: leave these out:**
+- **Leg material** (no "Steel Drop Legs").
+- Internal shop instructions (e.g. "Plumb Axle C like 13.2…").
+- Cylinder part numbers.
+- Rework or QC notes.
+
+Aluminum units can include `Polished Bulkhead, Galvanized Suspension`, `No Liner`, `Mudflaps in Front of Tandems`, `HD Top Rail`.
+
+---
+
+## WordPress Reference (for Claude)
+
+- Fields are ACF. The taxonomy dropdowns use select2/AJAX, so set them with term IDs:
+  - Status: Available `75`
+  - Inventory Type: New `72`
+  - Material: Steel `115`, Aluminum `114`
+  - Frame Type: Full `77`, Quarter `78`, Frameless `79`
+  - Length Range: 22-25′ `70`, 26-29′ `69`, 30-33′ `68`, 34-37′ `67`, 38′+ `66`
+- Suspension select values are `air` / `single`.
+- Gallery upload: **Add to gallery** → Upload files. Upload in order, check that every photo landed (one upload silently dropped on V063 and had to be re-added), then **Select** → **Save Draft**.
+- The public site is cached. After changing a live post, use **Clear Site Cache** in the admin bar.
+
+---
+
+## Run Log
+
+### 2026-11-20 (first run)
+- **Stock list:** `image (2).png` in Downloads (31 units).
+- **Site at the time:** 82 listings.
+- **Drafted (14):** V063, V101, V173, V176, V184, V192, V205, V208, V211, V217, V219, V246, V247, V251.
+- **V209:** used as the trial; published by Allie.
+- **V045:** flipped from Sold → Available.
+- **Skipped:**
+  - T285 (retake photos)
+  - V091 and V070 (customer units)
+  - V218 and V269 (no build sheet)
+  - V202 (4D equipment trailer)
+- **Mark as Sold:** 25 listings that weren't on the list were marked Sold. The duplicate T340 post (4108, `-4-` slug) was archived.
+- **Old Sold cleanup:** every listing that was already Sold before this run was archived (Visibility → Archived), **except T119, which always stays live**. That included 7 used Sold listings. After that, Allie had the 10 oldest of the newly Sold listings archived too (T163, T193, T248, T298, T355, T364, T369, T376, T377, T388). **About 15 Sold listings plus T119 stay live.**
+- **VIN check:** VIN plates and paperwork were correct for V091 (`…V1017091`) and V218 (`4M9DS2828V1017218`, a 28′). The inventory list was stale for both.
+
+### 2026-12-07 (gap check, photo review, 10 drafts created)
+- **Stock list:** `New Stock Trailers Available 20261207.xlsx` in Downloads (41 rows). It now has a **Detailed Specs** column (full build spec string), plus QA Status and Rework Notes. Parse the raw XML because openpyxl fails on its stylesheet.
+- **Live site check:** the public REST API `/wp-json/wp/v2/trailer-inventory?per_page=100&page=N` returns every post. The stock # is in the link slug (`…-V246-for-sale`) and the status is in `class_list`.
+- **Not on site (19):** T285, V030, V070, V091, V202, V218, V226, V269, V278, V280, V283, V285, V286, V290, V299, V305, V306, V307, V308. Not counted: DB0016 (dump body).
+- **Photo resolution:** every new Drive folder holds photos at **683×911** (the same as live listings, so this is normal). Check the size from a Drive tab by loading an `<img>` from `drive.usercontent.google.com/download?id=…&export=view`, or look at the page title of that URL.
+- **Photo flags:** V283 has no photos. V278 photos are poor (taken before sunrise, blurry, wet lot, unit in weld rework). V218 is thin. V306 and V290 have sun glare and shadows. **No folder has `-web` tags** except V218 (3) and V269 (4).
+- **Allie decisions 12-07:** customer/company-named units stay OFF (V030, V226, V070, V091). Ignore V202 (Lo Riser), DB0016, and T285 for now. 13 units remain on the tracking sheet.
+- **Tracking sheet (Dec run):** [Website Inventory Gap – Trailers to Add to WordPress (2026-12-07)](https://docs.google.com/spreadsheets/d/1osH2807XdE5tQfK-q6xy-XufM_UarZjlsWYqmvaKUIw/edit): 13 units with clickable photo-folder links and a "What You Need To Do" column.
+- **Drafts created 12-07 (status Draft; Allie reviews and publishes):** V218 → post 5082 (3 photos), V280 → 5086 (5), V285 → 5092 (6), V269 → 5099 (4), V286 → 5104 (6), V299 → 5111 (4), V305 → 5116 (7), V306 → 5124 (5), V307 → 5130 (5), V308 → 5136 (6). Specs came from the stock list's Detailed Specs column. Width 96 and year 2027 were checked against V285's shop order only.
+- **Not drafted:** V290 (photos look pink, none tagged), V278 and V283 (need photos).
+- **Open flags:** V218 is listed as 28′ but the VIN plate reads 26 ft, so check before publishing. The V299, V305, V307 and V308 photos may predate the paint touch-up (QA showed Rework - Paint).

@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>MS/LA Data Center Scouting Trip — Debrief</title>
+<meta name="hz:slide-selector" content=".infographic" />
+<meta name="hz:canvas-width" content="1300" />
+<meta name="hz:canvas-height" content="7370" />
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap');
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  display: flex;
+  justify-content: center;
+  background: #e9e9eb;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.infographic {
+  position: relative;
+  width: 1300px;
+  height: 7370px;
+  background: #ffffff;
+  overflow: hidden;
+  color: #2A2B2E;
+}
+
+/* ---------- shared type roles ---------- */
+.eyebrow { font-weight: 700; font-size: 13px; letter-spacing: 3px; text-transform: uppercase; }
+.body { font-weight: 400; font-size: 15px; line-height: 1.55; color: #3a3b3f; }
+.muted { color: #6B6C70; }
+.accent { color: #ED2F2A; }
+
+/* ---------- header ---------- */
+.header {
+  position: relative;
+  background: #2A2B2E;
+  color: #ffffff;
+  padding: 56px 70px 60px;
+}
+.header::before {
+  content: "";
+  position: absolute; top: 0; left: 0;
+  width: 100%; height: 8px; background: #ED2F2A;
+}
+.brand-row { display: flex; align-items: center; justify-content: space-between; margin-bottom: 38px; }
+.brand { font-weight: 900; font-size: 22px; letter-spacing: 1px; }
+.brand .accent { color: #ED2F2A; }
+.tagline { font-weight: 700; font-size: 12px; letter-spacing: 3px; color: #9a9b9f; }
+.header h1 {
+  font-weight: 900; font-size: 52px; line-height: 1.04; letter-spacing: -0.5px;
+  max-width: 980px; margin-bottom: 22px;
+}
+.header h1 .accent { color: #ED2F2A; }
+.meta-row { display: flex; gap: 14px; flex-wrap: wrap; }
+.meta-chip {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.15);
+  border-radius: 6px; padding: 9px 16px;
+  font-weight: 600; font-size: 14px; color: #e7e7e8;
+}
+.meta-chip .dot { color: #ED2F2A; font-weight: 900; }
+.intro {
+  margin-top: 30px; max-width: 1000px;
+  font-weight: 500; font-size: 16px; line-height: 1.6; color: #c9cacc;
+}
+
+/* ---------- section scaffolding ---------- */
+.section { padding: 50px 70px; }
+.section-head { display: flex; align-items: center; gap: 16px; margin-bottom: 26px; }
+.num {
+  flex: none;
+  width: 42px; height: 42px; border-radius: 8px;
+  background: #ED2F2A; color: #fff;
+  font-weight: 800; font-size: 20px;
+  display: flex; align-items: center; justify-content: center;
+}
+.section-head h2 { font-weight: 800; font-size: 28px; letter-spacing: -0.3px; }
+.section-head .sub { font-weight: 600; font-size: 14px; color: #6B6C70; margin-top: 3px; }
+
+.alt { background: #f6f6f7; }
+
+/* ---------- TL;DR ---------- */
+.tldr-grid { display: flex; flex-direction: column; gap: 14px; }
+.tldr-item {
+  display: flex; gap: 20px; align-items: flex-start;
+  background: #fff; border: 1px solid #e6e6e8; border-left: 5px solid #ED2F2A;
+  border-radius: 8px; padding: 22px 26px;
+}
+.tldr-num { flex: none; font-weight: 900; font-size: 34px; color: #ED2F2A; line-height: 1; width: 46px; }
+.tldr-text { font-weight: 500; font-size: 17px; line-height: 1.5; color: #2A2B2E; }
+.tldr-text b { font-weight: 800; }
+
+/* ---------- site cards ---------- */
+.sites { display: flex; flex-direction: column; gap: 14px; }
+.site {
+  display: grid; grid-template-columns: 14px 1fr 150px; gap: 0;
+  background: #fff; border: 1px solid #e6e6e8; border-radius: 8px; overflow: hidden;
+}
+.site .bar { width: 14px; }
+.site .body-cell { padding: 20px 24px; }
+.site h3 { font-weight: 800; font-size: 20px; margin-bottom: 4px; }
+.site .loc { font-weight: 600; font-size: 13px; color: #6B6C70; margin-bottom: 10px; }
+.site .desc { font-weight: 400; font-size: 14px; line-height: 1.5; color: #3a3b3f; }
+.site .status-cell {
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: 8px; padding: 16px; border-left: 1px solid #eee; text-align: center;
+}
+.status-dot { width: 18px; height: 18px; border-radius: 50%; }
+.status-label { font-weight: 800; font-size: 12px; letter-spacing: 1px; text-transform: uppercase; }
+.g .bar, .g .status-dot { background: #1F9D55; } .g .status-label { color: #1F9D55; }
+.y .bar, .y .status-dot { background: #E8A317; } .y .status-label { color: #B9810F; }
+.r .bar, .r .status-dot { background: #C0392B; } .r .status-label { color: #C0392B; }
+
+.scout-note {
+  margin-top: 18px; background: #2A2B2E; color: #e7e7e8;
+  border-radius: 8px; padding: 18px 24px; font-weight: 500; font-size: 14px; line-height: 1.55;
+}
+.scout-note b { color: #fff; }
+
+.naming {
+  margin-top: 14px; border: 1px dashed #cfcfd2; border-radius: 8px;
+  padding: 16px 22px; font-size: 13px; line-height: 1.55; color: #4a4b4f;
+  background: #fbfbfc;
+}
+.naming b { color: #2A2B2E; }
+
+/* ---------- big stat banner ---------- */
+.banner {
+  background: #ED2F2A; color: #fff; border-radius: 10px;
+  padding: 36px 40px; display: flex; align-items: center; gap: 34px;
+}
+.banner .big { font-weight: 900; font-size: 24px; line-height: 1.0; flex: none; letter-spacing: 1.5px; text-transform: uppercase; padding-right: 26px; border-right: 3px solid rgba(255,255,255,0.35); }
+.banner .btext { font-weight: 600; font-size: 18px; line-height: 1.5; }
+.banner .btext b { font-weight: 900; }
+.imp-list { margin-top: 20px; display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.imp {
+  background: #fff; border: 1px solid #e6e6e8; border-radius: 8px; padding: 18px 22px;
+  font-size: 15px; line-height: 1.5; font-weight: 500;
+}
+.imp .tag { display:block; font-weight: 800; font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase; color: #ED2F2A; margin-bottom: 6px; }
+
+/* ---------- spec ---------- */
+.spec-hero {
+  background: #2A2B2E; color: #fff; border-radius: 10px; padding: 30px 34px;
+  display: flex; gap: 30px; align-items: center; margin-bottom: 16px;
+}
+.spec-hero .chk { font-size: 46px; line-height: 1; flex: none; color: #1F9D55; font-weight: 900; }
+.spec-hero .lbl { font-weight: 700; font-size: 12px; letter-spacing: 2px; color: #9a9b9f; text-transform: uppercase; margin-bottom: 6px; }
+.spec-hero .val { font-weight: 800; font-size: 26px; line-height: 1.25; }
+.spec-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.spec-card { border: 1px solid #e6e6e8; border-radius: 8px; padding: 20px 24px; background:#fff; }
+.spec-card.warn { border-left: 5px solid #C0392B; }
+.spec-card.note { border-left: 5px solid #E8A317; }
+.spec-card .h { font-weight: 800; font-size: 15px; margin-bottom: 8px; }
+.spec-card .h.warn { color: #C0392B; }
+.spec-card p { font-size: 14px; line-height: 1.55; color: #3a3b3f; }
+
+/* ---------- operators ---------- */
+.op-stats { display: flex; gap: 14px; margin-bottom: 20px; }
+.op-stat { flex: 1; background: #fff; border: 1px solid #e6e6e8; border-radius: 8px; padding: 20px; text-align: center; }
+.op-stat .n { font-weight: 900; font-size: 40px; color: #ED2F2A; line-height: 1; }
+.op-stat .l { font-weight: 600; font-size: 13px; color: #6B6C70; margin-top: 8px; }
+table.tbl { width: 100%; border-collapse: collapse; background: #fff; border-radius: 8px; overflow: hidden; border: 1px solid #e6e6e8; }
+table.tbl th {
+  background: #2A2B2E; color: #fff; text-align: left; padding: 13px 18px;
+  font-weight: 700; font-size: 12px; letter-spacing: 1px; text-transform: uppercase;
+}
+table.tbl td { padding: 13px 18px; font-size: 14px; border-top: 1px solid #eee; color: #3a3b3f; }
+table.tbl td b { color: #2A2B2E; font-weight: 700; }
+table.tbl tr:nth-child(even) td { background: #fafafa; }
+.dotnote { font-size: 13px; color: #6B6C70; margin-top: 14px; line-height: 1.55; }
+
+/* ---------- billboards ---------- */
+.bb-grid { display: flex; flex-direction: column; gap: 12px; }
+.bb {
+  display: flex; gap: 18px; align-items: flex-start;
+  background: #fff; border: 1px solid #e6e6e8; border-radius: 8px; padding: 20px 24px;
+}
+.bb .pin { flex: none; width: 38px; height: 38px; border-radius: 8px; background:#ED2F2A22; color:#ED2F2A; font-weight:900; font-size:18px; display:flex;align-items:center;justify-content:center;}
+.bb .t { font-weight: 800; font-size: 16px; margin-bottom: 5px; }
+.bb .d { font-size: 14px; line-height: 1.5; color: #3a3b3f; }
+.bb .prio { font-weight: 800; font-size: 11px; letter-spacing: 1px; color: #ED2F2A; text-transform: uppercase; }
+.art-box { margin-top: 16px; background:#f6f6f7; border:1px solid #e6e6e8; border-radius: 8px; padding: 22px 26px; }
+.art-box .h { font-weight: 800; font-size: 15px; margin-bottom: 12px; }
+.art-box ul { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 8px 28px; }
+.art-box li { font-size: 13.5px; line-height: 1.45; color: #3a3b3f; padding-left: 18px; position: relative; }
+.art-box li::before { content: "▸"; color: #ED2F2A; position: absolute; left: 0; font-weight: 900; }
+
+/* ---------- contacts ---------- */
+.contacts { display: flex; flex-direction: column; gap: 14px; }
+.contact { background: #fff; border: 1px solid #e6e6e8; border-radius: 8px; padding: 22px 26px; border-top: 4px solid #ED2F2A; }
+.contact .cname { font-weight: 800; font-size: 19px; }
+.contact .crole { font-weight: 700; font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: #ED2F2A; margin: 4px 0 12px; }
+.contact .cbody { font-size: 14px; line-height: 1.55; color: #3a3b3f; }
+.contact .cbody b { color: #2A2B2E; }
+.deal { display:inline-block; margin-top:10px; background:#2A2B2E; color:#fff; border-radius:6px; padding:8px 14px; font-size:13px; font-weight:600;}
+
+/* ---------- commercial ---------- */
+.comm-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.comm { background:#fff; border:1px solid #e6e6e8; border-radius:8px; padding:20px 24px; border-left: 5px solid #1F9D55; }
+.comm .h { font-weight: 800; font-size: 15px; margin-bottom: 7px; }
+.comm p { font-size: 13.5px; line-height: 1.5; color: #3a3b3f; }
+
+/* ---------- action items ---------- */
+.act-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.act-col { background:#fff; border:1px solid #e6e6e8; border-radius: 8px; overflow: hidden; }
+.act-col .head { padding: 16px 22px; font-weight: 800; font-size: 17px; color:#fff; }
+.act-col.allie .head { background:#ED2F2A; }
+.act-col.team .head { background:#2A2B2E; }
+.act-col ul { list-style: none; padding: 14px 22px 20px; }
+.act-col li { font-size: 13.5px; line-height: 1.45; color:#3a3b3f; padding: 9px 0 9px 26px; position: relative; border-bottom: 1px solid #f0f0f1; }
+.act-col li:last-child { border-bottom: none; }
+.act-col li::before { content:"☐"; position:absolute; left:0; top:8px; color:#b9b9bc; font-size:15px; }
+.act-col li b { color:#2A2B2E; }
+
+/* ---------- open questions ---------- */
+.open { background:#fffaf0; border:1px solid #f0dca8; border-left:5px solid #E8A317; border-radius:8px; padding:20px 26px; }
+.open .h { font-weight: 800; font-size: 15px; color:#B9810F; margin-bottom: 10px; }
+.open ul { list-style: none; }
+.open li { font-size: 14px; line-height: 1.5; color:#4a4b4f; padding-left: 20px; position: relative; margin-bottom: 6px; }
+.open li::before { content:"?"; position:absolute; left:0; color:#E8A317; font-weight:900; }
+
+/* ---------- footer ---------- */
+.footer { background:#2A2B2E; color:#9a9b9f; padding: 28px 70px; display:flex; justify-content: space-between; align-items:center; font-size: 13px; }
+.footer .brand { font-size: 16px; color:#fff; }
+</style>
+</head>
+<body>
+<div class="infographic" data-canvas-width="1300" data-canvas-height="7370">
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="brand-row">
+      <div class="brand">MTM<span class="accent">.</span> TRAILERS</div>
+      <div class="tagline">LET'S PULL TOGETHER</div>
+    </div>
+    <h1>MS / LA Data Center<br>Scouting Trip <span class="accent">— Debrief</span></h1>
+    <div class="meta-row">
+      <span class="meta-chip"><span class="dot">●</span> June 18, 2026</span>
+      <span class="meta-chip"><span class="dot">●</span> Louisiana &amp; Mississippi</span>
+      <span class="meta-chip"><span class="dot">●</span> MJ Leman · Allie Mikenas · Ken Mecum</span>
+    </div>
+    <p class="intro">A one-day scouting run across the data-center construction boom in Louisiana and Mississippi — to understand the end-dump opportunity: which sites are active, what specs they run, who's hauling, and how MTM can plant a flag with billboards, a local rep, contractor financing, and a dealer relationship.</p>
+  </header>
+
+  <!-- TL;DR -->
+  <section class="section">
+    <div class="section-head">
+      <div class="num">★</div>
+      <div><h2>TL;DR — The Five Things That Matter</h2></div>
+    </div>
+    <div class="tldr-grid">
+      <div class="tldr-item"><div class="tldr-num">1</div><div class="tldr-text"><b>A pleasant surprise — MTM trailers are already out here.</b> We spotted a number of our trailers across these routes; unexpected, and never flagged internally. We don't dominate the region, but we have more of a foothold than we realized — and aren't capitalizing on it.</div></div>
+      <div class="tldr-item"><div class="tldr-num">2</div><div class="tldr-text"><b>It's all about timing.</b> Dump-truck demand peaks <i>before and during</i> dirt work, then disappears once buildings go up. The play is to get in early at the right sites.</div></div>
+      <div class="tldr-item"><div class="tldr-num">3</div><div class="tldr-text"><b>RPL (Meta, Richland Parish LA) is the home run</b> — massive, multi-data-center, early. <b>Canton (Exit 118)</b> is the best site with real runway, active through 2027.</div></div>
+      <div class="tldr-item"><div class="tldr-num">4</div><div class="tldr-text"><b>Liner + tarp is the must-have.</b> Specs out here vary widely — there's no single mandated configuration — but every rental and new unit we send south needs to be lined and tarped.</div></div>
+      <div class="tldr-item"><div class="tldr-num">5</div><div class="tldr-text"><b>Several concrete plays are now in motion:</b> a billboard deal (Nakia / Jackson McGee), a Warren Paving billboard target, a contractor financing / lease-back program, hiring a local rep, and a possible consignment stock with dealer Johnny.</div></div>
+    </div>
+  </section>
+
+  <!-- LANDSCAPE -->
+  <section class="section alt">
+    <div class="section-head">
+      <div class="num">1</div>
+      <div><h2>The Data Center Landscape</h2><div class="sub">Sites ranked by how much opportunity is left</div></div>
+    </div>
+    <div class="sites">
+      <div class="site g">
+        <div class="bar"></div>
+        <div class="body-cell">
+          <h3>RPL / Meta "Hyperion"</h3>
+          <div class="loc">Richland Parish, LA · Exits 141/145/148, off LA-183</div>
+          <div class="desc">🟢 <b>Home run.</b> Massive, multi-center buildout. Construction partners: "Mortise" (likely <b>Mortenson</b> — verify), <b>Turner Construction</b>, <b>DPR</b>. Our name is getting known <i>before</i> they break ground on the next phases.</div>
+        </div>
+        <div class="status-cell"><div class="status-dot"></div><div class="status-label">Active<br>Peak</div></div>
+      </div>
+      <div class="site g">
+        <div class="bar"></div>
+        <div class="body-cell">
+          <h3>Canton / Madison County Mega Site</h3>
+          <div class="loc">Exit 118, Nissan Pkwy</div>
+          <div class="desc">🟢 <b>Best runway.</b> Amazon AWS data center + fulfillment center on one site. 5 of 16 buildings done (~11 to go), <b>construction through 2027.</b> Plan a return visit.</div>
+        </div>
+        <div class="status-cell"><div class="status-dot"></div><div class="status-label">Active</div></div>
+      </div>
+      <div class="site r">
+        <div class="bar"></div>
+        <div class="body-cell">
+          <h3>Ridgeland AWS</h3>
+          <div class="loc">Highland Colony Pkwy &amp; W. County Line Rd</div>
+          <div class="desc">🔴 4 buildings up, pad poured for the 5th. Probably past peak demand.</div>
+        </div>
+        <div class="status-cell"><div class="status-dot"></div><div class="status-label">Late /<br>Done</div></div>
+      </div>
+      <div class="site y">
+        <div class="bar"></div>
+        <div class="body-cell">
+          <h3>Vicksburg AWS · ~$3B campus</h3>
+          <div class="loc">US-61 corridor, Warren County</div>
+          <div class="desc">🟡 <b>Watch.</b> Earlier stage — permitting / regs.</div>
+        </div>
+        <div class="status-cell"><div class="status-dot"></div><div class="status-label">Permitting</div></div>
+      </div>
+      <div class="site y">
+        <div class="bar"></div>
+        <div class="body-cell">
+          <h3>Brandon</h3>
+          <div class="loc">East of Jackson</div>
+          <div class="desc">🟡 Trees still standing. Watch list.</div>
+        </div>
+        <div class="status-cell"><div class="status-dot"></div><div class="status-label">Early</div></div>
+      </div>
+      <div class="site y">
+        <div class="bar"></div>
+        <div class="body-cell">
+          <h3>Meridian-area</h3>
+          <div class="loc">Near AL border (still in MS)</div>
+          <div class="desc">🟡 Watch list.</div>
+        </div>
+        <div class="status-cell"><div class="status-dot"></div><div class="status-label">Early</div></div>
+      </div>
+    </div>
+    <div class="scout-note"><b>Future scouting targets:</b> another site north of Jackson (on the Memphis route), plus <b>Google and SpaceX data centers in Memphis, TN.</b></div>
+    <div class="naming"><b>Naming note:</b> "Hyperion" = Meta's specific data center. <b>"RPL" (Richland Parish, LA)</b> = the broader branded project. On-site operators don't say "Hyperion" — <b>use "RPL" or "Richland Parish."</b> Road closures are managed at the parish level with sheriff presence depending on construction phase.</div>
+  </section>
+
+  <!-- MARKET INTEL -->
+  <section class="section">
+    <div class="section-head">
+      <div class="num">2</div>
+      <div><h2>Market Intelligence: An Unexpected MTM Presence</h2></div>
+    </div>
+    <div class="banner">
+      <div class="big">FIELD<br>NOTE</div>
+      <div class="btext">A pleasant surprise of the trip — we spotted more MTM trailers on these routes than either MJ or Allie expected. <b>Not domination, but a real, unanticipated foothold.</b></div>
+    </div>
+    <div class="imp-list">
+      <div class="imp"><span class="tag">Implication</span>However we position MTM here, it won't feel out of place — there are already MTM trailers on the ground to build on.</div>
+      <div class="imp"><span class="tag">Implication</span>This is a <b>rental and used opportunity too</b>, not just new-trailer sales.</div>
+    </div>
+  </section>
+
+  <!-- FIELD SPEC -->
+  <section class="section alt">
+    <div class="section-head">
+      <div class="num">3</div>
+      <div><h2>Field Spec Intelligence</h2><div class="sub">What sites actually run — and the one rule that matters</div></div>
+    </div>
+    <div class="spec-hero">
+      <div class="chk">✓</div>
+      <div>
+        <div class="lbl">The one must-have</div>
+        <div class="val">Liner + tarp on everything we send south — rentals + new inventory</div>
+      </div>
+    </div>
+    <div class="spec-cols">
+      <div class="spec-card note">
+        <div class="h">No single mandated spec</div>
+        <p>We saw a <b>wide mix</b> working these sites — 23-ft steel quarter frame, 26-ft aluminum body / steel frame, belly dumps, standard dumps, aluminum tri-axles (dual bolster, not the shiny kind). No one configuration dominates.</p>
+      </div>
+      <div class="spec-card">
+        <div class="h">Workforce</div>
+        <p>National — workers from TX, GA, MO, OR, OK, TN, SC, NE, AK, IN, and Nicaragua.</p>
+      </div>
+      <div class="spec-card note">
+        <div class="h">Inventory play</div>
+        <p>Two Ribbe aluminum quarter-frame <i>short</i> dump trailers freeing up (Ruby backing out). <b>Length needs confirming (26 vs 28 ft)</b> — may be too short for some sites, but worth bringing at least one to the MS market. Both need liner + tarp fitted before deploying.</p>
+      </div>
+      <div class="spec-card note">
+        <div class="h">Independence trailer</div>
+        <p>Decision pending on the Independence trailer (see action items).</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- OPERATORS -->
+  <section class="section">
+    <div class="section-head">
+      <div class="num">4</div>
+      <div><h2>Operators &amp; Leads</h2></div>
+    </div>
+    <div class="op-stats">
+      <div class="op-stat"><div class="n">13</div><div class="l">Operators spotted</div></div>
+      <div class="op-stat"><div class="n">5</div><div class="l">DOT#s verified via FMCSA SAFER</div></div>
+      <div class="op-stat"><div class="n">8</div><div class="l">Photo-only · DOT# still needed</div></div>
+      <div class="op-stat"><div class="n">3</div><div class="l">Realistic local relationship plays</div></div>
+    </div>
+    <table class="tbl">
+      <thead><tr><th>Business (verified)</th><th>DOT #</th><th>Location</th><th>Site / Notes</th></tr></thead>
+      <tbody>
+        <tr><td><b>D &amp; J Construction Company LLC</b></td><td>199277</td><td>West Monroe, LA</td><td>RPL — largest presence observed</td></tr>
+        <tr><td><b>J&amp;D Truck LLC</b></td><td>4561737</td><td>Sealy, TX</td><td>Distinct company from D&amp;J</td></tr>
+        <tr><td><b>RAJ Hauling Inc</b></td><td>3128901</td><td>Lexington, KY</td><td>Out-of-region</td></tr>
+        <tr><td><b>Big M LLC</b></td><td>3479421</td><td>Richland, MS</td><td>Canton (a.k.a. "Big Game")</td></tr>
+        <tr><td><b>J Patrick Lee Construction LLC</b></td><td>2864872</td><td>Picayune, MS</td><td>Canton — dirt-work contractor</td></tr>
+      </tbody>
+    </table>
+    <div class="dotnote">The <b>MS/LA-based</b> carriers (D&amp;J, Big M, J. Patrick Lee) are the realistic local relationship plays. RAJ (KY) and J&amp;D (TX) are out-of-region. <b>Photo-only (DOT# needed):</b> CM of LA, CNR Trucking, Andre G Trucking, Leah Trucking, Deuces Wild Trucking, Parish Aggregates, Mate (Houston), Ben Yates.<br><br><b>Other businesses noted:</b> Aggregate suppliers on the Rt-61 / Vicksburg corridor — Warren Paving (primary, ~4M tons/yr), APAC MS Vicksburg, MM/See Materials, Miller Materials. GC referenced: Haskell (Canton). Equipment rental: United Rentals dominates every site, no visible competition.</div>
+  </section>
+
+  <!-- BILLBOARDS -->
+  <section class="section alt">
+    <div class="section-head">
+      <div class="num">5</div>
+      <div><h2>Billboard &amp; Signage Strategy</h2></div>
+    </div>
+    <div class="bb-grid">
+      <div class="bb"><div class="pin">1</div><div><div class="prio">Biggest opportunity · in motion</div><div class="t">Holly Ridge Food Park (RPL)</div><div class="d">The Nakia / Jackson McGee deal — <b>the one to lock down.</b> 400 ft from the main site entrance, across from the 4,000-vehicle lot.</div></div></div>
+      <div class="bb"><div class="pin">2</div><div><div class="prio">Future play · check lease</div><div class="t">Warren Paving billboard · Route 61 (Vicksburg)</div><div class="d">A fantastic spot <i>once the current lease expires (if it does)</i>. On a curve, high visibility — <i>every</i> data-center truck on this corridor passes it. Keep it on the radar.</div></div></div>
+      <div class="bb"><div class="pin">3</div><div><div class="prio">Not finalized</div><div class="t">Possible 2nd billboard · Burns Rd entrance</div><div class="d">Nakia has property access; landowner wants a check.</div></div></div>
+    </div>
+    <div class="art-box">
+      <div class="h">Billboard artwork direction (4×16)</div>
+      <ul>
+        <li>Clear manufacturer descriptor — e.g. "dump trailer manufacturer" / "#1 construction dump trailer"</li>
+        <li>Second trailer image at a different angle (use the horizontal space)</li>
+        <li>Red border for contrast (the sign above is also white)</li>
+        <li>MTM URL large; phone stacked underneath — <b>use Brian's number on canvas signs</b></li>
+        <li>Keep the benefits list from the current design; provide artwork as an AI file</li>
+        <li><b>Positioning:</b> don't tie to "Hyperion." Go broader — "data center <i>and</i> warehouse." Needs a memorable line.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CONTACTS -->
+  <section class="section">
+    <div class="section-head">
+      <div class="num">6</div>
+      <div><h2>Key Contacts</h2></div>
+    </div>
+    <div class="contacts">
+      <div class="contact">
+        <div class="cname">Nakia Jackson — Jackson McGee (Monroe, LA)</div>
+        <div class="crole">Strongest new lead</div>
+        <div class="cbody">📞 318-614-6909 · ✉ nakiadj@gmail.com <i>(⚠ confirm)</i>. Serious operator — founded <b>Outlaw Ordnance</b> (firearm customization), sold Aug 2023; Jackson McGee runs sign + laser/CNC fab, a <b>~$40M company</b>. Also explicitly wants <b>repetitious overnight laser-cutting work</b> — a potential parts vendor for MTM.
+          <span class="deal">💰 Billboard agreed in principle: $900 one-time + $600/mo (4×16, both sides), 12-month term</span>
+        </div>
+      </div>
+      <div class="contact">
+        <div class="cname">Johnny — Dealer</div>
+        <div class="crole">Consignment opportunity</div>
+        <div class="cbody"><b>~90% market share</b> in his territory, no real local competition. Wants a <b>consignment / stock arrangement</b> (trailers on hand without purchase risk) but <b>won't commit</b> — "wants to make money without the risk." Was burned by a previous manufacturer. His expertise is farming, not dump/construction. <b>MTM's angle:</b> value is visibility + free storage, not margin — worth pursuing given the relationship.</div>
+      </div>
+      <div class="contact">
+        <div class="cname">The Layrock Twins — Jerral &amp; Terral</div>
+        <div class="crole">Existing customers · dinner intel</div>
+        <div class="cbody">Both <b>existing MTM customers.</b> <b>Key takeaway: they need more drivers.</b> Positioned to grow but constrained by driver availability — a real pain point and a relationship/sales angle worth leaning into. (Granola mis-transcribed them as "Jerome &amp; Terrell" — same people.)</div>
+      </div>
+      <div class="contact">
+        <div class="cname">Other contacts &amp; intel</div>
+        <div class="crole">Follow-ups</div>
+        <div class="cbody"><b>Benji Ragland</b> (Yank City) &amp; <b>Thomas Pulley</b> (Gaston Rd, LA) — <b>rental</b> contacts. <b>Memphis:</b> Mike Jenkins — 901-690-2684. We need an "information-rich" local who knows everyone (MJ's archetype: Mike Austin in Wichita) — Nakia is the strongest first candidate. <b>Mike Sulfaro call (resolved):</b> Tony wants to buy Sulfaro's existing trailer — keep the trade-in as-is and sell Tony a new 30-ft quarter frame instead.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMMERCIAL -->
+  <section class="section alt">
+    <div class="section-head">
+      <div class="num">7</div>
+      <div><h2>Commercial Strategy &amp; Opportunities</h2></div>
+    </div>
+    <div class="comm-grid">
+      <div class="comm"><div class="h">Contractor financing / lease-back</div><p>Approach GCs &amp; construction partners <i>before job approval</i> with favorable financing + a lease-back structure, so they expand fleets with MTM trailers. The window: right after they land contracts and start expanding with owner-operators.</p></div>
+      <div class="comm"><div class="h">Hire a local MS/LA sales rep</div><p>Someone who knows the area — to develop leads, follow up, and run the territory. A repeated need.</p></div>
+      <div class="comm"><div class="h">Consignment with Johnny</div><p>Free storage + market visibility (not a margin play).</p></div>
+      <div class="comm"><div class="h">Rental ambassador</div><p>A rental customer volunteered that MTM cylinders move faster than competitors' and offered to be a salesman for us — a warm advocate to activate.</p></div>
+      <div class="comm"><div class="h">Driver availability constraint</div><p>The Layrock brothers want to expand but need more drivers — factor into the financing/lease-back pitch and rental positioning.</p></div>
+      <div class="comm"><div class="h">Marketing ops &amp; intelligence</div><p>Monitor the "Richland Parish Data Center" Facebook page for road-closures &amp; contractor activity. Pull trip video footage to confirm loaded vs. empty inbound trucks. Reddit alerts already set for MTM / dump-trailer terms.</p></div>
+    </div>
+  </section>
+
+  <!-- ACTION ITEMS -->
+  <section class="section">
+    <div class="section-head">
+      <div class="num">8</div>
+      <div><h2>Action Items</h2></div>
+    </div>
+    <div class="act-grid">
+      <div class="act-col allie">
+        <div class="head">Allie</div>
+        <ul>
+          <li>Confirm <b>Nakia's email</b> before relying on the intro sent during the call</li>
+          <li>Design the <b>4×16 billboard artwork</b> (descriptor, second trailer, red border, URL + phone) as an AI file</li>
+          <li>Call <b>Lamar</b> &amp; other billboard cos — give exits 141/145/148 + Rt-61; ask for availability + map visuals</li>
+          <li>Decide on the <b>Independence trailer</b></li>
+          <li>Confirm <b>Ribbe trailer spec (26 vs 28 ft)</b> &amp; arrange liner/tarp fit-out</li>
+          <li>Develop the <b>contractor outreach</b> pitch (financing + lease-back)</li>
+          <li>Source a <b>local MS/LA sales rep</b></li>
+          <li>Get <b>DOT#s for the 8 photo-only operators</b> &amp; verify via SAFER</li>
+          <li>Follow up with the <b>rental customer</b> who said he'd call back</li>
+          <li>Pull <b>trip video footage</b> (loaded vs. empty inbound)</li>
+          <li>Confirm <b>one-pager reprints</b> are correct before next shipment</li>
+        </ul>
+      </div>
+      <div class="act-col team">
+        <div class="head">MJ / Team</div>
+        <ul>
+          <li><b>Call Nakia</b> to confirm the billboard contract &amp; install next steps</li>
+          <li>Follow up on the <b>Burns Rd billboard</b> when Nakia finalizes access</li>
+          <li>Explore <b>laser-cutting / parts work</b> with Jackson McGee</li>
+          <li><b>Change banner phone to Brian's</b> before hanging canvas signs</li>
+          <li><b>Call Ken's customers</b> with structured referral questions while in region</li>
+          <li>Reach out to <b>Benji Ragland</b> &amp; <b>Thomas Pulley</b> (rentals)</li>
+          <li>Build the <b>yard sign kit</b> as a standard scouting toolkit</li>
+          <li>Contact <b>J. Patrick Lee</b> &amp; <b>Big M</b> from Canton</li>
+          <li><b>Revisit Johnny</b> — clarify consignment / stock terms</li>
+          <li><b>Plan a return visit to Canton</b> (11 buildings to go, through 2027)</li>
+          <li>Monitor the <b>Richland Parish Data Center Facebook</b> page</li>
+          <li>Scout the <b>site north of Jackson</b>; add <b>Google + SpaceX (Memphis)</b></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- OPEN QUESTIONS -->
+  <section class="section alt">
+    <div class="section-head">
+      <div class="num">9</div>
+      <div><h2>To Confirm / Open Questions</h2></div>
+    </div>
+    <div class="open">
+      <div class="h">⚠ Still open</div>
+      <ul>
+        <li>Confirm <b>Nakia's email address</b> (likely nakiadj@gmail.com — garbled on the call)</li>
+        <li>Confirm the <b>Ribbe trailer length</b> (26 vs 28 ft)</li>
+        <li>Anything else from the <b>Layrock dinner</b> worth adding while it's fresh (uptime / owner-operator answers, big players named)?</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="brand">MTM<span class="accent" style="color:#ED2F2A">.</span> TRAILERS</div>
+    <div>MS/LA Data Center Scouting Trip · Debrief · June 18, 2026 · Internal — Leadership</div>
+  </footer>
+
+</div>
+</body>
+</html>

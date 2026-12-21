@@ -1,0 +1,391 @@
+/* ============================================================
+   MTM Trailers — Brand Visual Layer
+   Adds color + depth to the vault on top of the Minimal theme.
+   Brand: red #ED2F2A · charcoal #2A2B2E · Montserrat
+   ------------------------------------------------------------
+   Toggle: Settings → Appearance → CSS snippets → "mtm-brand"
+   Safe to edit — the tokens in section 1 drive most of the look.
+   Tweak --mtm-red or the surface colors and everything follows.
+   ============================================================ */
+
+/* ---------- 1. Brand tokens ---------- */
+:root {
+  --mtm-red:        #ED2F2A;
+  --mtm-red-hover:  #ff4a45;
+  --mtm-red-soft:   rgba(237, 47, 42, 0.14);
+  --mtm-red-line:   rgba(237, 47, 42, 0.32);
+
+  --mtm-amber:      #F5A623;
+  --mtm-amber-soft: rgba(245, 166, 35, 0.15);
+  --mtm-green:      #2FBF71;
+  --mtm-green-soft: rgba(47, 191, 113, 0.15);
+  --mtm-blue:       #4C9AFF;
+  --mtm-blue-soft:  rgba(76, 154, 255, 0.15);
+  --mtm-purple:     #b06cff;
+  --mtm-purple-soft:rgba(176, 108, 255, 0.15);
+  --mtm-teal:       #2bb8c4;
+  --mtm-teal-soft:  rgba(43, 184, 196, 0.15);
+
+  --mtm-radius:     10px;
+  --mtm-radius-sm:  6px;
+}
+
+/* ---------- 2. Dark-mode palette (your current mode) ---------- */
+.theme-dark {
+  --background-primary:        #1b1c1e;   /* page */
+  --background-primary-alt:    #202123;   /* row hover */
+  --background-secondary:      #242528;   /* sidebars / cards */
+  --background-secondary-alt:  #1f2022;
+  --background-modifier-border:        #34363b;
+  --background-modifier-border-hover:  #45474d;
+  --background-modifier-border-focus:  var(--mtm-red);
+
+  --text-normal: #e7e8ea;
+  --text-muted:  #9a9ca1;
+  --text-faint:  #6c6e73;
+
+  --shadow-s: 0 1px 3px rgba(0,0,0,.45), 0 0 0 1px rgba(255,255,255,.02);
+  --shadow-l: 0 8px 28px rgba(0,0,0,.55);
+}
+
+/* ---------- 3. Light-mode palette (fallback) ---------- */
+.theme-light {
+  --background-primary:        #ffffff;
+  --background-primary-alt:    #f6f6f7;
+  --background-secondary:      #f3f3f4;
+  --background-modifier-border: #e3e3e6;
+  --shadow-s: 0 1px 3px rgba(0,0,0,.10);
+  --shadow-l: 0 8px 28px rgba(0,0,0,.16);
+}
+
+/* ---------- 4. Map brand red onto Obsidian's accent system ----------
+   This one block recolors links, active states, buttons, the cursor,
+   selection, toggles, and more across the whole app. */
+body {
+  --interactive-accent:        var(--mtm-red);
+  --interactive-accent-hover:  var(--mtm-red-hover);
+  --text-accent:               var(--mtm-red);
+  --text-accent-hover:         var(--mtm-red-hover);
+  --text-on-accent:            #ffffff;
+  --link-color:                var(--mtm-red);
+  --link-color-hover:          var(--mtm-red-hover);
+  --tag-color:                 var(--mtm-red);
+  --checkbox-color:            var(--mtm-red);
+  --checkbox-color-hover:      var(--mtm-red-hover);
+  --text-selection:            var(--mtm-red-soft);
+  --caret-color:               var(--mtm-red);
+}
+
+/* ---------- 5. Headings — weight + red accents ---------- */
+.markdown-rendered h1,
+.markdown-source-view.mod-cm6 .HyperMD-header-1,
+.inline-title {
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+.markdown-rendered h1 {
+  border-bottom: 3px solid var(--mtm-red);
+  padding-bottom: 0.22em;
+}
+.markdown-rendered h2,
+.markdown-rendered h3 {
+  border-left: 4px solid var(--mtm-red);
+  padding-left: 0.55em;
+  font-weight: 700;
+}
+.markdown-rendered h3 { border-left-color: var(--mtm-red-line); }
+.markdown-source-view.mod-cm6 .HyperMD-header-2,
+.markdown-source-view.mod-cm6 .HyperMD-header-3 { font-weight: 700; }
+
+/* ---------- 6. Callouts — depth + the aging palette ---------- */
+.callout {
+  border-radius: var(--mtm-radius);
+  border: 1px solid var(--background-modifier-border);
+  border-left-width: 4px;
+  box-shadow: var(--shadow-s);
+}
+/* Custom types ready for the action-item digest */
+.callout[data-callout="fresh"] { --callout-color: 47, 191, 113;  --callout-icon: sprout; }
+.callout[data-callout="aging"] { --callout-color: 245, 166, 35;  --callout-icon: clock; }
+.callout[data-callout="stale"] { --callout-color: 237, 47, 42;   --callout-icon: alarm-clock; }
+.callout[data-callout="mtm"]   { --callout-color: 237, 47, 42;   --callout-icon: truck; }
+
+/* ---------- 7. Tags — branded pills ---------- */
+.markdown-rendered a.tag,
+.tag {
+  background: var(--mtm-red-soft);
+  color: var(--mtm-red);
+  border: 1px solid var(--mtm-red-line);
+  border-radius: 999px;
+  padding: 1px 9px;
+  font-size: 0.78em;
+  font-weight: 600;
+  text-decoration: none;
+}
+/* A few category accents */
+a.tag[href="#4D"], a.tag[href="#sales"], a.tag[href="#marketing"] {
+  background: var(--mtm-blue-soft); color: var(--mtm-blue); border-color: rgba(76,154,255,.3);
+}
+a.tag[href="#uptime-club"], a.tag[href="#warranty"], a.tag[href="#uptime-protection"] {
+  background: var(--mtm-amber-soft); color: var(--mtm-amber); border-color: rgba(245,166,35,.3);
+}
+
+/* ---------- 8. Links ---------- */
+.markdown-rendered a.internal-link,
+.markdown-rendered a.external-link {
+  text-decoration: none;
+  border-bottom: 1px solid var(--mtm-red-line);
+}
+.markdown-rendered a.internal-link:hover,
+.markdown-rendered a.external-link:hover { border-bottom-color: var(--mtm-red); }
+
+/* ---------- 9. Tables — card + tinted header ---------- */
+.markdown-rendered table {
+  border-radius: var(--mtm-radius);
+  overflow: hidden;
+  border: 1px solid var(--background-modifier-border);
+  box-shadow: var(--shadow-s);
+  border-collapse: separate;
+  border-spacing: 0;
+}
+.markdown-rendered thead tr { background: var(--mtm-red-soft); }
+/* Indent tables under their section heading (reading view + live preview) */
+.markdown-rendered table,
+.cm-table-widget table { margin-left: 1.5em; }
+.markdown-rendered th { color: var(--mtm-red); font-weight: 700; }
+.markdown-rendered tbody tr:hover { background: var(--background-primary-alt); }
+/* ==highlighted== table cells: shade the whole cell (used for current-year columns) */
+.markdown-rendered :is(td, th):has(mark),
+.cm-table-widget :is(td, th):has(mark, .cm-highlight) { background-color: rgba(76, 154, 255, 0.22) !important; }
+.markdown-rendered :is(td, th) mark,
+.cm-table-widget :is(td, th) :is(mark, .cm-highlight) { background: transparent !important; color: inherit; font-weight: 600; }
+
+/* ---------- 10. Blockquotes & code ---------- */
+.markdown-rendered blockquote {
+  border-left: 3px solid var(--mtm-red);
+  background: var(--background-secondary);
+  border-radius: 0 var(--mtm-radius-sm) var(--mtm-radius-sm) 0;
+  padding: 0.4em 0.9em;
+}
+.markdown-rendered :not(pre) > code {
+  color: var(--mtm-amber);
+  background: var(--mtm-amber-soft);
+  border-radius: 5px;
+  padding: 1px 5px;
+}
+
+/* ---------- 11. Embeds / linked notes — depth cards ---------- */
+.markdown-rendered .internal-embed.markdown-embed {
+  background: var(--background-secondary);
+  border: 1px solid var(--background-modifier-border);
+  border-left: 3px solid var(--mtm-red);
+  border-radius: var(--mtm-radius);
+  box-shadow: var(--shadow-s);
+  padding: 0.2em 1em;
+}
+
+/* ---------- 12. Task checkboxes ---------- */
+.markdown-rendered input[type="checkbox"]:checked,
+.task-list-item-checkbox:checked {
+  background-color: var(--mtm-red);
+  border-color: var(--mtm-red);
+}
+.markdown-rendered li.task-list-item.is-checked {
+  color: var(--text-muted);
+  text-decoration: line-through;
+  opacity: 0.7;
+}
+
+/* ---------- 13. Properties / frontmatter — boxed ---------- */
+.metadata-container {
+  background: var(--background-secondary);
+  border: 1px solid var(--background-modifier-border);
+  border-radius: var(--mtm-radius);
+  box-shadow: var(--shadow-s);
+  padding: 6px 10px;
+}
+.metadata-property-key-input { color: var(--mtm-red); font-weight: 600; }
+
+/* ---------- 14. File explorer + tabs — red accents & depth ---------- */
+.nav-file-title.is-active {
+  background: var(--mtm-red-soft) !important;
+  box-shadow: inset 3px 0 0 var(--mtm-red);
+}
+.nav-folder-title { font-weight: 600; }
+.workspace-tab-header.is-active { box-shadow: inset 0 -2px 0 var(--mtm-red); }
+.workspace-tab-header.is-active .workspace-tab-header-inner-title { color: var(--text-normal); }
+
+/* ---------- 15. Misc polish ---------- */
+.markdown-rendered hr { border-top: 2px solid var(--background-modifier-border); }
+::-webkit-scrollbar-thumb { background: var(--background-modifier-border); border-radius: 999px; }
+::-webkit-scrollbar-thumb:hover { background: var(--mtm-red-line); }
+
+/* ============================================================
+   16. WRITING SURFACE OVERHAUL — floating card on a darker desk
+   The note content sits on a raised panel; the area around it is
+   darker, creating real depth. Applies to live preview + reading.
+   Tune --mtm-card / --mtm-desk / the radius / the shadow to taste.
+   ============================================================ */
+.theme-dark {
+  --mtm-desk: #141517;   /* darker page behind the note */
+  --mtm-card: #1f2124;   /* the raised writing panel */
+}
+.theme-light {
+  --mtm-desk: #e7e7ea;
+  --mtm-card: #ffffff;
+}
+
+/* The "desk" — everything behind the card goes dark */
+.workspace-leaf-content[data-type="markdown"] .view-content,
+.markdown-source-view.mod-cm6 .cm-editor,
+.markdown-source-view.mod-cm6 .cm-scroller,
+.markdown-reading-view,
+.markdown-preview-view {
+  background: var(--mtm-desk) !important;
+}
+
+/* The floating card — the content column itself */
+.markdown-source-view.mod-cm6 .cm-sizer,
+.markdown-reading-view .markdown-preview-sizer {
+  background: var(--mtm-card);
+  border: 1px solid var(--background-modifier-border);
+  border-top: 3px solid var(--mtm-red);   /* subtle brand cap; delete this line to drop it */
+  border-radius: 12px;
+  box-shadow: var(--shadow-l);
+  padding: 44px 58px 72px !important;
+  max-width: 860px;
+  margin: 28px auto 64px !important;
+}
+
+/* Keep the card from butting against the top toolbar */
+.markdown-source-view.mod-cm6 .cm-contentContainer { background: transparent; }
+
+/* ============================================================
+   17. CHROME — sidebars, ribbon, tabs, status bar get color+depth
+   ============================================================ */
+.theme-dark {
+  --mtm-chrome-top: #2a2c30;
+  --mtm-chrome-bot: #1a1b1d;
+}
+.workspace-split.mod-left-split,
+.workspace-split.mod-right-split {
+  background: linear-gradient(180deg, var(--mtm-chrome-top) 0%, var(--mtm-chrome-bot) 100%);
+}
+.workspace-ribbon,
+.status-bar {
+  background: var(--mtm-chrome-bot);
+  border-color: var(--background-modifier-border);
+}
+.workspace-ribbon .side-dock-ribbon-action:hover { color: var(--mtm-red); }
+.status-bar .status-bar-item { color: var(--text-muted); }
+.workspace-tab-header-container { background: transparent; }
+
+/* ============================================================
+   18. FILE TREE — color-coded folders (no icons; color is the cue)
+   Each area gets a colored spine, a tinted row highlight, and a
+   colored label. Copy a block + change the data-path + color var
+   to add more. Helper sets spine+tint+text in one shot per color.
+   ============================================================ */
+.nav-folder-title { border-radius: 6px; font-weight: 600; }
+
+.nav-folder-title[data-path="00 - Daily"] {
+  box-shadow: inset 3px 0 0 var(--mtm-blue); background: var(--mtm-blue-soft); color: var(--mtm-blue);
+}
+.nav-folder-title[data-path="01 - Projects"] {
+  box-shadow: inset 3px 0 0 var(--mtm-red); background: var(--mtm-red-soft); color: var(--mtm-red);
+}
+.nav-folder-title[data-path="02 - Areas"] {
+  box-shadow: inset 3px 0 0 var(--mtm-amber); background: var(--mtm-amber-soft); color: var(--mtm-amber);
+}
+.nav-folder-title[data-path="03 - Resources"] {
+  box-shadow: inset 3px 0 0 var(--mtm-green); background: var(--mtm-green-soft); color: var(--mtm-green);
+}
+.nav-folder-title[data-path="_Granola Inbox"] {
+  box-shadow: inset 3px 0 0 var(--mtm-purple); background: var(--mtm-purple-soft); color: var(--mtm-purple);
+}
+.nav-folder-title[data-path="04 - Archive"] { box-shadow: inset 3px 0 0 #6c6e73; color: var(--text-muted); }
+
+/* Key Business Unit subfolders — colored label + spine */
+.nav-folder-title[data-path$="Business Units/Sales"]       { box-shadow: inset 3px 0 0 var(--mtm-blue);   color: var(--mtm-blue); }
+.nav-folder-title[data-path$="Business Units/4D"]          { box-shadow: inset 3px 0 0 var(--mtm-teal);   color: var(--mtm-teal); }
+.nav-folder-title[data-path$="Business Units/MTM Capital"] { box-shadow: inset 3px 0 0 var(--mtm-green);  color: var(--mtm-green); }
+.nav-folder-title[data-path$="Business Units/MTM Rentals"] { box-shadow: inset 3px 0 0 var(--mtm-amber);  color: var(--mtm-amber); }
+.nav-folder-title[data-path$="Paid Media"]                 { box-shadow: inset 3px 0 0 var(--mtm-purple); color: var(--mtm-purple); }
+.nav-folder-title[data-path$="Leadership & Strategy"]      { box-shadow: inset 3px 0 0 var(--mtm-red);    color: var(--mtm-red); }
+.nav-folder-title[data-path$="Uptime Club"]                { box-shadow: inset 3px 0 0 var(--mtm-red);    color: var(--mtm-red); }
+
+/* ============================================================
+   19. HEADINGS — colored by level for a vibrant note outline
+   ============================================================ */
+/* Red section headings (##) sized up from 1.05em so they stand out; # raised to stay the largest */
+body { --h1-size: 1.5em; --h2-size: 1.3em; }
+.markdown-rendered h2, .markdown-source-view.mod-cm6 .HyperMD-header-2 { color: var(--mtm-red); }
+.markdown-rendered h3, .markdown-source-view.mod-cm6 .HyperMD-header-3 { color: var(--mtm-amber); }
+.markdown-rendered h4, .markdown-source-view.mod-cm6 .HyperMD-header-4 { color: var(--mtm-green); }
+
+/* ============================================================
+   20. EDITOR — gentle active-line highlight
+   ============================================================ */
+.markdown-source-view.mod-cm6 .cm-active-line { background: rgba(237, 47, 42, 0.06); }
+.markdown-source-view.mod-cm6 .cm-active-line.cm-line { border-radius: 4px; }
+
+/* ============================================================
+   21. SUB-SECTIONS — a ### (gold) heading and everything under
+   it is indented beneath its ## (red) section, until the next
+   ## or #. Uses a transparent left border, NOT margin: Obsidian
+   centers editor lines with auto margins. Covers up to 24 ##/### switches per note.
+   ============================================================ */
+.markdown-preview-section > div.el-h3,
+.markdown-preview-section > div.el-h3 ~ div:not(.el-h1):not(.el-h2),
+.markdown-preview-section > div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ div:not(.el-h1):not(.el-h2),
+.markdown-preview-section > div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ div:not(.el-h1):not(.el-h2),
+.markdown-preview-section > div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ div:not(.el-h1):not(.el-h2),
+.markdown-preview-section > div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ div:not(.el-h1):not(.el-h2),
+.markdown-preview-section > div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ div:not(.el-h1):not(.el-h2),
+.markdown-preview-section > div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ div:not(.el-h1):not(.el-h2),
+.markdown-preview-section > div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ div:not(.el-h1):not(.el-h2),
+.markdown-preview-section > div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ div:not(.el-h1):not(.el-h2),
+.markdown-preview-section > div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ div:not(.el-h1):not(.el-h2),
+.markdown-preview-section > div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ div:not(.el-h1):not(.el-h2),
+.markdown-preview-section > div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ div:not(.el-h1):not(.el-h2)
+{ border-inline-start: 1.5em solid transparent; box-sizing: border-box; }
+.markdown-preview-section > div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div:not(.el-h1):not(.el-h2):not(.el-h3),
+.markdown-preview-section > div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div:not(.el-h1):not(.el-h2):not(.el-h3),
+.markdown-preview-section > div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div:not(.el-h1):not(.el-h2):not(.el-h3),
+.markdown-preview-section > div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div:not(.el-h1):not(.el-h2):not(.el-h3),
+.markdown-preview-section > div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div:not(.el-h1):not(.el-h2):not(.el-h3),
+.markdown-preview-section > div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div:not(.el-h1):not(.el-h2):not(.el-h3),
+.markdown-preview-section > div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div:not(.el-h1):not(.el-h2):not(.el-h3),
+.markdown-preview-section > div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div:not(.el-h1):not(.el-h2):not(.el-h3),
+.markdown-preview-section > div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div:not(.el-h1):not(.el-h2):not(.el-h3),
+.markdown-preview-section > div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div:not(.el-h1):not(.el-h2):not(.el-h3),
+.markdown-preview-section > div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div:not(.el-h1):not(.el-h2):not(.el-h3),
+.markdown-preview-section > div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div.el-h3 ~ :is(div.el-h1, div.el-h2) ~ div:not(.el-h1):not(.el-h2):not(.el-h3)
+{ border-inline-start: 0 none; }
+.markdown-source-view.mod-cm6 .cm-content > .cm-line.HyperMD-header-3,
+.markdown-source-view.mod-cm6 .cm-content > .cm-line.HyperMD-header-3 ~ *:not(.HyperMD-header-1):not(.HyperMD-header-2),
+.markdown-source-view.mod-cm6 .cm-content > .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ *:not(.HyperMD-header-1):not(.HyperMD-header-2),
+.markdown-source-view.mod-cm6 .cm-content > .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ *:not(.HyperMD-header-1):not(.HyperMD-header-2),
+.markdown-source-view.mod-cm6 .cm-content > .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ *:not(.HyperMD-header-1):not(.HyperMD-header-2),
+.markdown-source-view.mod-cm6 .cm-content > .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ *:not(.HyperMD-header-1):not(.HyperMD-header-2),
+.markdown-source-view.mod-cm6 .cm-content > .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ *:not(.HyperMD-header-1):not(.HyperMD-header-2),
+.markdown-source-view.mod-cm6 .cm-content > .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ *:not(.HyperMD-header-1):not(.HyperMD-header-2),
+.markdown-source-view.mod-cm6 .cm-content > .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ *:not(.HyperMD-header-1):not(.HyperMD-header-2),
+.markdown-source-view.mod-cm6 .cm-content > .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ *:not(.HyperMD-header-1):not(.HyperMD-header-2),
+.markdown-source-view.mod-cm6 .cm-content > .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ *:not(.HyperMD-header-1):not(.HyperMD-header-2),
+.markdown-source-view.mod-cm6 .cm-content > .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ *:not(.HyperMD-header-1):not(.HyperMD-header-2),
+.markdown-source-view.mod-cm6 .cm-content > .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ *:not(.HyperMD-header-1):not(.HyperMD-header-2)
+{ border-inline-start: 1.5em solid transparent !important; box-sizing: border-box !important; background-clip: padding-box; }
+.markdown-source-view.mod-cm6 .cm-content > .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ *:not(.HyperMD-header-1):not(.HyperMD-header-2):not(.HyperMD-header-3),
+.markdown-source-view.mod-cm6 .cm-content > .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ *:not(.HyperMD-header-1):not(.HyperMD-header-2):not(.HyperMD-header-3),
+.markdown-source-view.mod-cm6 .cm-content > .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ *:not(.HyperMD-header-1):not(.HyperMD-header-2):not(.HyperMD-header-3),
+.markdown-source-view.mod-cm6 .cm-content > .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ *:not(.HyperMD-header-1):not(.HyperMD-header-2):not(.HyperMD-header-3),
+.markdown-source-view.mod-cm6 .cm-content > .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ *:not(.HyperMD-header-1):not(.HyperMD-header-2):not(.HyperMD-header-3),
+.markdown-source-view.mod-cm6 .cm-content > .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ *:not(.HyperMD-header-1):not(.HyperMD-header-2):not(.HyperMD-header-3),
+.markdown-source-view.mod-cm6 .cm-content > .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ *:not(.HyperMD-header-1):not(.HyperMD-header-2):not(.HyperMD-header-3),
+.markdown-source-view.mod-cm6 .cm-content > .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ *:not(.HyperMD-header-1):not(.HyperMD-header-2):not(.HyperMD-header-3),
+.markdown-source-view.mod-cm6 .cm-content > .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ *:not(.HyperMD-header-1):not(.HyperMD-header-2):not(.HyperMD-header-3),
+.markdown-source-view.mod-cm6 .cm-content > .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ *:not(.HyperMD-header-1):not(.HyperMD-header-2):not(.HyperMD-header-3),
+.markdown-source-view.mod-cm6 .cm-content > .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ *:not(.HyperMD-header-1):not(.HyperMD-header-2):not(.HyperMD-header-3),
+.markdown-source-view.mod-cm6 .cm-content > .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ .cm-line.HyperMD-header-3 ~ :is(.HyperMD-header-1, .HyperMD-header-2) ~ *:not(.HyperMD-header-1):not(.HyperMD-header-2):not(.HyperMD-header-3)
+{ border-inline-start: 0 none !important; }

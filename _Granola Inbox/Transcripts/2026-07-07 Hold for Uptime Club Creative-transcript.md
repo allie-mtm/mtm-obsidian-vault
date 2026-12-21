@@ -1,0 +1,17 @@
+---
+granola_id: 0230bb43-f400-4158-8d7c-3d261792952a
+title: Hold for Uptime Club Creative - Transcript
+type: transcript
+created: 2026-07-07T16:01:01.559Z
+updated: 2026-07-07T18:23:31.443Z
+attendees:
+  - mjleman@mtmbuilt.com
+note: "[[01 - Projects/Active/Uptime Club/2026-07-07 Hold for Uptime Club Creative.md]]"
+---
+
+# Transcript for: Hold for Uptime Club Creative
+
+### You (2026-07-07T16:01:07.295Z)
+
+I mean, we could put it. In that same phrase. But. We have our. Plan, Texas. Trip right now. Right now? Is it tonight? Right now? No. We have. 15. More minutes. I'll show you this spreadsheet I'm working on once you're done with that. But I just want to make sure, because we'll run this by an attorney probably. But this better? Yeah. And then you want, how do we stack up? Do you want these little tiny headlines? No, it's all fine. I just that just because that font was more subtle. That seeing bits funny. Okay, so those can stay. I think that looks good. Yep. Okay. Yeah, those poppets are in on white. Okay, so. Let's see. Did you do an asterisk up there and then you're gonna. I have the asterisk right here. I'll need to add that foot down here by the form. So I'll need to just put in some spacing for that CSS. Okay. So the landing page is good. My net after I do the little footnote fine print. I was working on the email. I don't have that done yet with the updates. But I should be able to get that in as soon as I'm. Yeah. So me, when you're done done with this, send me the. Preview so I can. Okay. Go through it one more time. So one thing, once we. I'm working on this. Like, spreadsheet that can be the source of truth for this stuff, you know, give it to everybody. But basically it just maps out the. The description and the ad copy in terms of conditions, and then our notes, and then it'll have. I can have a place for. For. Questions. But what we need, we need a source of Truth for, like, the precise way to say things. And then when we're doing ad copy. When we're doing ad copy. We have to, like, not just innovate on that copy, you know, like, however we say the loaner program, like we're saying right here. When you're ready for 2027 trailers down for cover warranty. You know, that's like, okay, that becomes an approved ad copy that goes in here. And then we just need to, like, make sure that everything is precise. And not. Creative without approval. So. So that's that. And then I'm working on I. This I haven't. Done yet. I just said clawed crems and conditions. Project uptime club. So I have terms and conditions I need to review. I just did that based on all this information. And then. I have. Questions for an attorney. I'm going to run this stuff. By it. Actual. Attorney. And our account. Ant. So I have a few things I'm working on. But. I really want to get the precise language. And the document that everyone's on the same page as this is the source of truth. So I think we're almost there. This will be good. I'll add this. To it on the south claw and add this to it. Okay. Which I can give you the URL. This is good. I'm proud of this. I think it'll be really good. Where is. My. Chat? Google chat you the actual URL for that. Okay, that's perfect. Shot when you're done. Okay, let me spend the. What I got? 15, 10 minutes until. Texas. Yeah. Okay. Anything else that you need. Help with? Nope. I just gotta. I need to get the. So the landing page is updated besides the asterisk down by the form.
+

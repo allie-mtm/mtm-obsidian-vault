@@ -1,0 +1,8 @@
+{
+  "cssTheme": "Minimal",
+  "theme": "obsidian",
+  "interfaceFontFamily": "Montserrat",
+  "enabledCssSnippets": [
+    "mtm-brand"
+  ]
+}

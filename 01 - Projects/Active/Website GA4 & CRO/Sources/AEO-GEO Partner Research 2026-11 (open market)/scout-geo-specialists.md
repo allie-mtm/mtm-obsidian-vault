@@ -1,0 +1,100 @@
+# Scout: GEO-first / AI-search-specialist agencies (researched 2026-11-03)
+
+Segment: firms whose main business is AI search visibility (GEO/AEO/LLM SEO), plus established SEO/PR agencies widely recognized for AI-search work. Excludes everything on the BRIEF do-not-include list.
+
+Labels: **V** = VERIFIED (2+ independent sources, or the agency's own page for what it offers) · **SR** = SELF-REPORTED (only the agency or its vendor says so) · **U** = UNVERIFIED / not found.
+Clutch figures were read directly from each Clutch profile on 2026-11-03. Clutch rates and minimums are entered by the agency, so treat them as SR pricing signals.
+
+**Research limit:** the session's shared WebSearch budget ran out partway through. Later checks used direct page fetches only. Gaps this caused are marked "not checked (search budget)".
+
+## Candidate table
+
+| # | Name | URL | HQ / size | Offering (evidence) | B2B proof | Reviews | Pricing signals | Model | Red flags | Deep-dive? |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | **Stratabeat** | stratabeat.com | Burlington, MA · 10–49 (Clutch) [1] | GEO service page lists an LLM visibility audit, prompt research, competitor/content gap analysis, schema, answer-ready FAQ content, thought leadership and digital PR/citation building. Each strategist handles 2–4 accounts (V, own page) [2]. Has a dedicated manufacturing-marketing page (V) [3]. | Clutch reviews with AI numbers: TRCH +17% AI citations in 12 wks (Sep 2025); Company Sage +22% MoM AI sessions (Nov 2025); TrueVault AEO (Nov 2, 2026) (V, Clutch) [1]. Manufacturing: DwyerOmega CMO review (Oct 2025), but that was a 2021–22 SEO re-platform recovery, not GEO [1]. Logos include GE, Intel, Omega and Sika (SR) [2]. A "478.3% AI traffic" claim has no client named (SR) [2]. | Clutch **5.0 / 14 reviews**, newest Nov 2, 2026 [1] | Clutch min **$5,000+**, **$200–300/hr** [1]. No published retainer (the pricing page returned 404). | Full-service GEO + SEO + content + PR | Clutch reviewers note some upselling outside agreed scope (per search summary of Clutch [4]). GEO page copy leans toward B2B tech. | **Y.** Strongest independently reviewed GEO results among small B2B firms. Has a manufacturing page and a manufacturing client reference. Small team fits a mid-market budget. |
+| 2 | **Foundation Marketing** (Ross Simmonds) | foundationinc.co | Dartmouth, NS, Canada + Philadelphia · 10–49 [5] | Manufacturing-specific GEO page with a 5-step method: audit AI answers → map buyer queries and cited sources → SME content → distribute to the sources AI cites (trade pubs, forums, YouTube, Reddit, review sites) → track monthly "Share of Model" (V, own page) [6]. | Profound (an AI-visibility vendor) is a Clutch reviewer and reports gains in AI visibility, citations and sentiment. Paychex reviewer is an "SEO/GEO" title (V, Clutch) [5]. Rockwell logo shown with no results (SR) [6]. No manufacturing case with numbers (U). | Clutch **5.0 / 15** (one duplicate); newest Mar 2026, plus one Oct 2026 date that may be a typo [5] | Clutch min **$25,000+**, **$200–300/hr** [5] | Strategy + content + distribution (citation-building focus) | High minimum. No named manufacturing results. | **Y.** The distribution/citation-first method matches MTM's gaps, it has a manufacturing page, and an AI-search vendor chose it as a client. |
+| 3 | **Walker Sands** | walkersands.com | Chicago, IL · size not checked (Clutch profile 404) | Lists GEO ("Optimized brand visibility in GenAI") and SEO+GEO in its B2B toolkit. Publishes a B2B AI Search Visibility Benchmark (V, own page) [7]. The benchmark is described as Apr 2026, ~45M keywords, 828 B2B companies, 14 industries (SR, per search summary) [8]. | Manufacturing is a named industry. Logos include KUKA, John Deere, AspenTech and ACME (SR) [7]. No AI metrics in its case studies (U) [7]. Ranked #3 in Idea Grove's self-published manufacturers list [9]. | Not found (Clutch slug 404) | Not found | B2B PR + digital + GEO (PR/citation strength) | No public AI-result numbers. Probably enterprise pricing (U). | **Y.** Chicago-based B2B PR firm with real manufacturing logos. Earned-media capability is what AI citation-building needs. |
+| 4 | **Idea Grove** | ideagrove.com | Lewisville/Dallas, TX · 10–49 [10] | "Total Visibility System" combines PR + SEO + AI optimization, aimed at Claude, ChatGPT, Gemini and Perplexity answers. Focus industries include manufacturing, industrial and supply chain (V, own site) [11]. | Clutch manufacturing reviews: **Airedale** (data-center cooling, Jun 10, 2026), **Glass-Media** (May 13, 2026), **ALPLA** (Jun 2022). Reviews mention LLM visibility goals but give no numbers (V, Clutch) [10]. | Clutch **4.8 / 49**, newest Jun 10, 2026 [10] | Clutch min **$10,000+**, **$150–199/hr** [10]. Search summary says Clutch shows ~$25K–$1M+ per project (U) [11]. | PR-led GEO / citation specialist | **Self-ranking:** ranks itself **#1** in "Best PR Firms for Manufacturers in 2026" on its own blog (May 7, 2026) [9]. No AI-citation numbers. | **Y.** Most recent verified manufacturing reviews of any PR-led AI-visibility firm. Discount the self-ranking. |
+| 5 | **Siege Media** | siegemedia.com | Austin, TX · 50–249 [12] | Headline is "Full-service GEO." Analyzes prompt and citation data, then closes gaps with content, digital PR and Reddit. Proprietary tools BlueprintIQ and DataFlywheel (V, own page) [13]. | Case studies: Zendesk 98% LLM visibility, Zapier 96%, Instacart 46.5K LLM citations (SR) [13]. A Clutch review (Aug 2026) reports +400% AI visibility on tracked prompts (V, Clutch) [12]. Clients are mostly B2B SaaS. No industrial reviews [12]. | Clutch **4.9 / 48**, newest Aug 31, 2026 [12] | Clutch min **$5,000+**, **$100–149/hr**. Client spend $60K–$2.5M+ [12][14] | Full-service GEO (content + PR) | SaaS/consumer-heavy. Clutch says 35% of its SEO focus is GEO. No manufacturing proof. | **Y (secondary).** Deep, well-reviewed GEO content and PR engine. Fit with manufacturing is unproven. |
+| 6 | **Stacker** (+ Scrunch research) | stacker.com | Not checked (search budget) | Earned-media **distribution**: brand stories syndicated to 3,000+ news sites with canonical tags back to the brand. GEO reporting on the Growth and Scale tiers (V, own pricing page) [15]. | Stacker + Scrunch study (Dec 2025): 8 stories, ~189 prompts, 5 LLMs. Answers cited some version of a story ~34% of the time vs ~8% brand-only, reported as a "325% citation lift" (SR, small sample, authors call it directional) [16]. Mar 2026 follow-up: 87 stories, 30 clients, 239% median lift (SR, per search summary) [17]. | Not checked | **Published: from $3,000/mo**, annual contract. Core = 1 story/mo, Growth = 2, Scale = 3 [15] | Platform / citation-distribution specialist (add-on, not an agency) | The vendor studies its own product. Story-format content may not suit spec-heavy trailer topics. | **Y (as add-on).** Cheapest documented way to add third-party citations. Pairs with in-house content. |
+| 7 | **Fractl** | frac.tl | Delray Beach, FL · 50–249 [18] | "Data journalism and earned media for AI visibility." Publishes AI-citation research (Jun 2026) built on BuzzStream, AirOps and SearchAtlas data, and says it runs its own AI-citation tracking (V, own page) [18][19]. | No manufacturing reviewers. B2B reviews are not labeled (Clutch) [18]. | Clutch **4.8 / 37**, newest Aug 26, 2026 [18] | Clutch min **$5,000+**, **$100–149/hr** [18] | Digital PR / data-journalism citation specialist | No AI-citation client numbers found. Clutch shows "Generative AI" at only 5% of service lines. | **N (backup PR option).** Strong PR reviews but no B2B industrial proof. |
+| 8 | **Go Fish Digital** | gofishdigital.com | Raleigh, NC · 250–999 [20] | Positions itself as a "GEO and full-service digital marketing agency." Method: prompt mapping, GA4/log-file benchmarking, cornerstone pages, query fan-out pages. Uses Profound (V, own page) [21]. | Flagship GEO case is **its own site**: +43% AI traffic, +83% AI conversions in 3 months, Sep 2025 (SR, self-as-client) [21]. Clutch B2B reviewers are software/services from 2019–2020 [20]. | Clutch **5.0 / 13**, newest **Jul 2025 (stale)** [20] | Clutch min **$5,000+**. Hourly rate not listed [20] | Full-service SEO/GEO | Main GEO proof is self-referential. Reviews are stale. | **N.** Credible SEO shop, but no client GEO proof. |
+| 9 | **Seer Interactive** (Wil Reynolds) | seerinteractive.com | Philadelphia, PA · 50–249 [22] | GEO is a core service built on testing and experiments. Seer has a Chief AI Officer (Alisa Scharf) and claims 130+ enterprise clients and 92% retention (SR, own page) [23]. A third-party directory says engagements can start as an assessment, workshop or experiment (U) [24]. | One B2B tech review (2024). Drexel review mentions AI Overviews. No manufacturing [22]. | Clutch **3.8 / 4**, newest Dec 10, 2025 [22] | Clutch min **$10,000+**, **$200–300/hr**. A reviewer mentions ~$100K spend [22] | Strategy / measurement / experimentation | Low Clutch rating on a small sample. Enterprise orientation. The "GEO Foundations / Advanced Strategy" tiers named in a roundup could not be confirmed on Seer's site (U) [25]. | **N (unless a measurement-only partner is wanted).** Respected for research, but has the weakest independent reviews here. |
+| 10 | **Omniscient Digital** | beomniscient.com | Austin, TX · 10–49 [26] | AEO service ("Get recommended by LLMs") for B2B software (V, own page) [27]. | Clutch reviews are all IT/SaaS and dated Mar 15–23, 2026. One reports organic pipeline recovering after AI Overviews [26]. | Clutch **4.8 / 6**, all within one week of Mar 2026 [26] | Clutch min **$5,000+**, **$100–149/hr**. No pricing on site [26][27] | Strategy + content | **Self-ranking:** lists itself #1 in its own "GEO agencies" guide (Jun 2026, updated Nov 2, 2026) [28]. All 6 reviews landed within ~8 days (likely a review drive). SaaS only. | **N.** SaaS-only focus, and the review pattern looks solicited. |
+| 11 | **Graphite** (Ethan Smith) | graphite.io | Not checked (search budget) | Research-driven AEO/SEO growth agency with an in-house AI research team (Gregory Druck PhD, Chief AI Officer) (V, own page) [29]. | Webflow: 2x LLM sign-ups, +94% LLM share of voice. n8n: 9% of conversions via AEO (SR) [29]. All clients are tech/consumer. | Not found | Not published | Strategy / research + content | Numbers on its own page conflict (MasterClass figures). No industrial clients. Likely premium pricing (U). | **N.** Thought leader, but its client base doesn't resemble MTM's. |
+| 12 | **Avenue Z** | avenuez.com | Miami, FL · 50–249 [30] | "AI-First Agency": hybrid PR + AEO. Technical work (llms.txt, indexation), citable content, PR-driven third-party references, AI Visibility Index reporting. Listed in Profound's partner directory (V, Profound directory page) [31]. | Prometeo +357% AI visibility (SR, Profound partner page) [31]. Its AEO "case study" is **Avenue Z itself**, and the numbers conflict between page body and metadata (SR) [32]. 2020 manufacturing reviews are under the prior Designzillas name [30]. | Clutch **4.7 / 16** (9 from the Designzillas era, 2014–20) [30] | Clutch min **$10,000+**, **$150–199/hr** [30] | PR + AEO hybrid | **Self-ranking:** ranks itself **#1** in "13 Top PR Agencies for AI Search Visibility in 2026" on its own blog [33]. DTC/fintech focus. | **N.** PR+AEO is the right shape, but its proof is consumer/self and its numbers are inconsistent. |
+| 13 | **Xponent21** | xponent21.com | Richmond, VA · 10–49 [34] | AI SEO / "generative AI optimization." Built AI-search authority on its own site via content clusters (SR) [35]. | Its flagship case is **itself** (SR) [35]. Client results (Cullom & Farah, Pool Brokers USA) are organic/SEO metrics (SR) [35]. AirOps vendor case: ~300% impressions (SR, vendor) [36]. | Clutch **4.5 / 1**, Nov 2024 (stale) [34] | Clutch min **$10,000+**, **$200–300/hr** [34] | SEO/GEO content | **Self-ranking:** ranks itself **#1** of 10 "AI SEO agencies" on its own blog (May 2025, mod. Feb 2026) [37]. One review. | **N.** Proof is mostly self-promotion. |
+| 14 | **Kalicube** (Jason Barnard) | kalicube.com | Aubais, France · listed 10–49 (conflicting) [38] | Brand SERP / Knowledge Panel / entity optimization, extended to AI answers ("AI Résumé"). Also sells Kalicube Pro software to agencies (V, own site + software listings) [39]. | No B2B industrial proof found. | Clutch **5.0 / 2**, Jun 2024 (stale) [38] | Clutch min **$10,000+**, **$300+/hr**. Software pricing on request [38][39] | Niche entity/brand-SERP consultant + tool | Thin reviews. EU-based. Narrow scope. | **N.** Possible add-on for entity cleanup only. |
+| 15 | **Search Influence** (Will Scott) | searchinfluence.com | New Orleans, LA · 10–49 [40] | "AI SEO" service. Clutch lists "AI/GEO visibility strategy" (V) [40][41]. Will Scott spoke on GEO at SMX Advanced 2025 and was selected for 2026, and led an SMX GEO master class (SR via press release) [42]. | Clients are higher-ed, healthcare and hospitality. No B2B/manufacturing [40][41]. | Clutch **5.0 / 3** (1 verified), newest Sep 2024 [40] | Clutch min **$5,000+**, **$150–199/hr** [40] | SEO + AI SEO | No B2B fit. Reviews are stale. | **N.** Conference credibility but wrong vertical. |
+
+### Named but not tabled (couldn't verify; search budget ran out)
+- **Amsive**: announced an AEO expansion with Profound (trade press [43]). B2B numbers (+340% ChatGPT mentions, AIO 12%→47%) appear only in Single Grain listicles (U) [44]. Lily Ray's current affiliation was not confirmed. Re-check before citing.
+- **Single Grain**: has a "GEO for B2B Companies" page. Its page fetch failed. The "LS Building Products 400+ AI citations" claim seen in a search snippet couldn't be confirmed on any page (U) [45]. Single Grain publishes many "best AI SEO agency" listicles; whether it ranks itself in them was not checked.
+- **Weidert Group** (Appleton, WI; HubSpot industrial agency): Falcon Structures AI-search rebuild case (Nov 2025) gives **no numbers** [46]. It's an industrial agency, not GEO-first, so it's likely covered by another segment. Flagged here for cross-reference.
+
+## Notes
+1. **No GEO-first firm has a named manufacturing client with published AI-citation numbers.** The closest independent evidence: Stratabeat's Clutch reviews with AI numbers (non-manufacturing) plus a manufacturing client reference; Idea Grove's 2026 Clutch reviews from manufacturers (no AI numbers); Foundation's manufacturing method page (no results).
+2. **Self-ranking lists found:** Idea Grove #1 (manufacturers PR, May 2026) [9]; Avenue Z #1 (PR for AI search) [33]; Xponent21 #1 (AI SEO) [37]; Omniscient #1 (GEO agencies) [28]; The Rank Masters' list includes itself [47]. Siege, Go Fish and Omniscient also show up in vendor-published lists (TripleDart, Rank Masters, Xponent21). That's discovery only.
+3. **Self-as-client case studies** (Go Fish, Avenue Z, Xponent21) show the agency can rank its *own* "best GEO agency" page. They don't show results in a buyer's category.
+4. **Tool partner directories:** Profound has a partner directory, but the listing page renders client-side, so only individual partner pages (e.g., Avenue Z) could be read [31]. Peec's agency program is invite-only, about 20 partners, with no public roster [48]. Scrunch has no public roster (partners seen: Clapping Dog Media, Socius Marketing) [49].
+5. **Price-level spread for MTM:**
+   - Lowest-cost add-on: Stacker from $3K/mo (published).
+   - Mid-market agencies: Stratabeat, Siege, Fractl, Go Fish, Omniscient ($5K+ Clutch minimum).
+   - PR-led: Idea Grove, Avenue Z ($10K+).
+   - Higher minimum: Foundation ($25K+).
+   - Enterprise / unknown: Walker Sands, Seer, Graphite.
+   - Public market context, not agency quotes: GEO add-ons/retainers are often quoted from ~$2K–$20K+/mo, and Percepture lists packages from $3,500/mo [50].
+6. **Pilot options:** none of the deep-dive candidates publish a pilot. Seer's assessment/workshop entry point is third-party reported (U). Ask every candidate for a scoped 90-day pilot built on MTM's 49-prompt baseline.
+7. **Stale flags:** Go Fish (newest review Jul 2025), Xponent21 (Nov 2024), Kalicube (Jun 2024), Search Influence (Sep 2024).
+
+## Sources
+1. https://clutch.co/profile/stratabeat
+2. https://stratabeat.com/services/generative-engine-optimization/
+3. https://stratabeat.com/manufacturing-marketing-agency/
+4. https://clutch.co/go-to-review/stratabeat/360724 (via search summary)
+5. https://clutch.co/profile/foundation-marketing
+6. https://foundationinc.co/industry-solutions/manufacturing-companies/
+7. https://www.walkersands.com/
+8. https://www.weidert.com/blog/industrial-ai-search-strategy and search summary of Walker Sands benchmark (search result set, Nov 2026)
+9. https://www.ideagrove.com/blog/the-best-pr-firms-for-manufacturers-in-2026 (publisher: Idea Grove)
+10. https://clutch.co/profile/idea-grove
+11. https://www.ideagrove.com/industries ; https://ideagrove.com/
+12. https://clutch.co/profile/siege-media
+13. https://www.siegemedia.com/
+14. https://clutch.co/go-to-review/siege-media/471330 (via search summary)
+15. https://stacker.com/pricing
+16. https://stacker.com/blog/how-earned-media-distribution-expands-ai-visibility-first-look-at-citation-lift
+17. https://stacker.com/blog/latest-research-on-expanding-brand-visibility-across-llms (via search summary)
+18. https://clutch.co/profile/fractl
+19. https://frac.tl/ai-citation-research-digital-pr-strategy (via search summary)
+20. https://clutch.co/profile/go-fish-digital
+21. https://gofishdigital.com/blog/generative-engine-optimization-geo-case-study-driving-leads/
+22. https://clutch.co/profile/seer-interactive
+23. https://www.seerinteractive.com/ai-information
+24. https://umbrex.com/resources/generative-engine-optimization-resource-directory/seer-interactive/ (via search summary)
+25. https://www.tripledart.com/ai-seo/best-generative-engine-optimization-agencies (roundup, publisher TripleDart; via search summary)
+26. https://clutch.co/profile/omniscient-digital
+27. https://beomniscient.com/pricing/
+28. https://beomniscient.com/blog/geo-agencies/ (publisher: Omniscient Digital)
+29. https://graphite.io/
+30. https://clutch.co/profile/avenue-z
+31. https://www.tryprofound.com/partners/25aee42d-5304-4130-8bce-b724bc8f373e
+32. https://avenuez.com/case-studies/avenue-z-aeo/
+33. https://avenuez.com/blog/top-pr-agencies-for-ai-search-visibility-in-2026/ (publisher: Avenue Z)
+34. https://clutch.co/profile/xponent21
+35. https://xponent21.com/insights/how-we-engineered-a-top-spot-in-ai-search/ (via search summary)
+36. https://www.airops.com/blog/xponent21-case-study (vendor; via search summary)
+37. https://xponent21.com/?p=18187 (publisher: Xponent21)
+38. https://clutch.co/profile/kalicube
+39. https://www.capterra.com/p/232776/a/reviews/4746977/ ; https://www.softwareadvice.com/reputation-management/kalicube-pro-profile (via search summary)
+40. https://clutch.co/profile/search-influence
+41. https://www.searchinfluence.com/
+42. https://stocks.observer-reporter.com/observerreporter/article/pressadvantage-2026-5-28-search-influences-will-scott-to-speak-on-geo-and-agentic-seo-at-smx-advanced-2026 (press release)
+43. https://martechvibe.com/?p=48862 (via search summary)
+44. https://www.singlegrain.com/seo/find-the-best-agency-for-ai-seo-strategies-in-2025/ (publisher: Single Grain; via search summary)
+45. https://www.singlegrain.com/services/geo-for-b2b-companies/ (fetch failed; snippet only)
+46. https://www.weidert.com/blog/industrial-ai-search-strategy
+47. https://www.therankmasters.com/insights/ai-visibility/best-generative-engine-optimization-agencies-b2b-saas (publisher: The Rank Masters)
+48. https://peec.ai/partnerships/agencies
+49. https://scrunch.com/agencies/ ; https://scrunch.com/case-studies/2025-06-agency-partner-spotlight:-meet-clapping-dog-media (via search summary)
+50. https://percepture.com/ai-search-seo-pricing/ ; https://www.optimising.com.au/blog/geo-cost/index.md (via search summary)
