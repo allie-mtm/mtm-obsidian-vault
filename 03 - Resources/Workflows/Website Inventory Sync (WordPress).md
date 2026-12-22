@@ -175,3 +175,11 @@ Aluminum units can include `Polished Bulkhead, Galvanized Suspension`, `No Liner
 - **Live, on the list, signed SO date:** V100, V175, V184, V209, V219, V251. Allie to decide whether these come down.
 - **T340:** both posts (4663 and 4108) still come back from the API. Only one shows publicly, so 4108 looks archived.
 - **V261 drafted 12-21 (Allie asked for this one only):** post **5169**, titled "28′ Flat Floor | Full Frame Lead Trailer with Pintle Hitch" (Allie wants lead trailers named as lead trailers), 6 photos (Allie's DNGs IMG_6426–6431 from Downloads, converted to 1600px JPG). V261 is the 28′ quad "MI train lead" (model 28EL701-1). Specs came from Nick's customer quote **Q15873 Rev 4**, forwarded by Brian on 12-21. That quote replaces the stock list's suspension line: Reyco tri-spring on A/B/C, air-ride lift on D. **Suspension Type was left blank** because the field only offers Air Ride or Single Point. No price was entered. The stock list still shows V261 as In QA 1.
+
+### 2026-12-22 (rental statuses)
+- **Rental list:** `Rentals Inventory 20261222.xlsx` in Downloads (11 available units). Rentals live in WordPress under **Dump Trailer Rentals** (post type `trailers-for-rent`); status is Available or Rented.
+- **Changed:** T163 (post 4705) from Available to Rented. It is not on the available list.
+- **Already correct (Available):** R329, S099, S338, T067, T158, T357, TR178.
+- **On the list, not on the website:** SR016, BR009, T130, T247. BR009 is a Lo Riser, so it belongs in Equipment Trailer Rentals, which is empty.
+- **Open:** TS191 (post 3864) shows Available but is not on the list. It was also missing from the full 11-24 export, so its absence does not prove it is rented. Left as is until Allie confirms.
+- **Open:** T357 is on the available list, but its notes say out of service for the axle recall. Left Available.

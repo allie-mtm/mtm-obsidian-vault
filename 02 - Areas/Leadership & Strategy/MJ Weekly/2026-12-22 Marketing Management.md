@@ -12,13 +12,13 @@ tags: [hubspot, sales-pro-seat, parts, drake, sequences, trademark, brand, uptim
 
 - Drake should have his own Sales Pro seat; he wants to send more parts emails like the year-end one in 2027
 - All 8 Sales Pro seats are in use. Drake is borrowing Lexie's, and she needs it back in January when she takes on rentals
-- A 9th seat lists at $100/month (our contract rate may differ) and can't be dropped until our HubSpot renewal
+	- $90/mo - I did bake this into hubspot budget for Daniel for 2027
 
 ## Trademark Update: When We Can Switch to ®
 
-- MTM word mark, MTM logo and Let's Pull Together publish 12/22
+
 - Keep ™ on everything until the USPTO registers them; publication isn't registration
-- MJ's suggestion: start using ® with the 2028 model dump trailers
+- Start using ® with the 2028 model dump trailers
 
 ### Timeline
 
@@ -40,6 +40,7 @@ tags: [hubspot, sales-pro-seat, parts, drake, sequences, trademark, brand, uptim
 - No color claimed on the logo, so ® applies in any color
 - ® goes above and to the right of the mark, at least on its first or most prominent use on each item
 - ® decals can be ordered now but not applied until the certificates arrive
+	- Just order a bunch of  ®  decals to manually add and then update our vendor with logo files that include ® ?
 
 
 ## Website SEO Issues Sent to Cultivate
@@ -54,8 +55,7 @@ tags: [hubspot, sales-pro-seat, parts, drake, sequences, trademark, brand, uptim
 ### AI Crawler Block Update (Mark, 12/22)
 - The blocks were July bot rules at Nexcess (our host), not Cloudflare. Cultivate removed two; Nexcess turned off the rest
 - ChatGPT, Perplexity and Claude crawlers now load the site. OpenAI's search crawler (OAI-SearchBot) was cleared 12/21, and Cloudflare logged it visiting rental inventory and several trailer pages overnight
-- Still blocked at the host: Bing (still 403 in Mark's 12/22 checks), older Chrome versions and Meta's crawler. Still open with Nexcess
-- Mark is traveling over the holiday; urgent issues go to him by text or to Chris Pierik at Cultivate
+- Still blocked at the host: Bing (still 403 in Mark's 12/22 checks), older Chrome versions and Meta's crawler. Ticket still open with Nexcess
 - 12/18 site slowdown: bots hit the inventory filters about 81,000 times in 39 minutes and maxed out the server. Cultivate added a Cloudflare rule that checks those requests before they reach the server; verified search and AI crawlers are exempt
 
 ### Indexing Fixes Done (12/18 to 12/21)
@@ -90,3 +90,5 @@ tags: [hubspot, sales-pro-seat, parts, drake, sequences, trademark, brand, uptim
 - Next: scan the returned envelopes into Claude to read each name, address and USPS return reason, then update the matching contacts in HubSpot
 
 ![[2026-12-21 Returned Direct Mail.jpg]]
+
+## New Year's Eve - OOO request

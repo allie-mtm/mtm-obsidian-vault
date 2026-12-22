@@ -1,41 +1,46 @@
 ---
 tags: [hubspot, budget, 2027]
 created: 2026-12-22
-status: draft
+status: sent
 ---
 # HubSpot 2027 Budget
 
 - **Total:** $34,249.50
 - **2026 budget:** $31,380 ($2,615/mo)
 - **Change:** +$2,869.50 (+9.1%)
-- Requested by [[Daniel Klumpp]] on 2026-12-21, by month. HubSpot sits in the IT budget.
+- Requested by [[03 - Resources/People/IT/Daniel Klumpp|Daniel Klumpp]] on 2026-12-21, by month. HubSpot sits in the IT budget.
+- **Sent to Daniel:** 2026-12-22, email subject "2027 Hubspot Budget"
 
 ## By month
 
-| Month | Budget |
-|---|---|
-| January | $2,640.00 |
-| February | $2,640.00 |
-| March | $2,640.00 |
-| April | $2,715.00 |
-| May | $2,715.00 |
-| June | $2,715.00 |
-| July | $2,805.00 |
-| August | $2,805.00 |
-| September | $3,030.00 |
-| October | $3,181.50 |
-| November | $3,181.50 |
-| December | $3,181.50 |
-| **Total** | $34,249.50 |
+| Month | Budget | What changes |
+|---|---|---|
+| January | $2,640.00 | Current plan ($2,460/mo) + 2 Sales Pro seats (+$180/mo) |
+| February | $2,640.00 |  |
+| March | $2,640.00 |  |
+| April | $2,715.00 | SMS increase (+$75/mo) |
+| May | $2,715.00 |  |
+| June | $2,715.00 |  |
+| July | $2,805.00 | 2 Core seats, optional (+$90/mo) |
+| August | $2,805.00 |  |
+| September | $3,030.00 | Marketing contact increase, 17,000 to 22,000 (+$225/mo) |
+| October | $3,181.50 | Annual renewal with 5% allowance (about +$150/mo) |
+| November | $3,181.50 |  |
+| December | $3,181.50 |  |
+| **Total** | **$34,249.50** | |
 
-## What changes and why
+## What the changes are for
 
-- **Current plan:** $2,460/mo, all year
-- **2 Sales Pro seats (January, +$180/mo):** new Southeast sales rep and Drake Stevens
-- **SMS increase (April, +$75/mo):** higher monthly text limit so promotions reach the growing SMS list
-- **2 Core seats, optional (July, +$90/mo):** team growth during the year, only added if needed
-- **Marketing contact increase (September, +$225/mo):** limit goes from 17,000 to 22,000 to make room for growth
-- **5% renewal allowance (October, about +$150/mo):** potential HubSpot price changes
+- **2 Sales Pro seats:** full access to the HubSpot sales tools for the new Southeast sales rep and Drake Stevens
+- **SMS increase:** higher monthly text limit so marketing promotions reach the growing SMS contact list
+- **2 Core seats (only if needed):** team growth during the year
+- **Marketing contact increase:** room for new leads and customers, in line with 2027 goals
+- **5% allowance:** potential HubSpot price changes at renewal
+
+## Billing
+
+- Monthly amounts are spread out. HubSpot bills the full year at renewal on October 2.
+- Anything added before then is billed when added, prorated to the renewal date.
 
 ## Line items
 
@@ -68,6 +73,12 @@ status: draft
 - **SMS:** 6,000 segments a month now, 11,000 after the increase.
 - **Left out:** Service Hub seats (on hold), custom reports upgrade ($200/mo, declined).
 
+## Estimates to confirm
+
+- **Core seat price:** $45/mo each is HubSpot's public annual price. MTM has not been billed for an extra one.
+- **5% allowance:** not a HubSpot quote.
+- **October 2026 invoice:** $28,440 in charges, $27,241.65 due. The $1,198.35 difference is not explained on the invoice. The budget uses full price.
+
 ## Pricing risk
 
 - No announced US price increase found as of 2026-12-22.
@@ -79,3 +90,4 @@ status: draft
 
 - [ ] Ask Lucas Sanchez (HubSpot) if the October 2027 renewal stays on current pricing
 - [ ] Ask Lucas if the 11 free Core seats stay free
+- [ ] Ask Lucas to confirm the Core seat price before July

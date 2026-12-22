@@ -20,6 +20,7 @@ related:
 
 - **Seer:** [Proposal, 12/8](https://drive.google.com/file/d/1zaqGg2qaAn0M6t6RvE7heTWAN5B4EUP7/view)
 - **Straight North:** [SEO & GEO analysis, 11/23](https://drive.google.com/file/d/15cFwK0UHSjD92htJ-OCNwJ89yEk0AYEv/view); no formal proposal yet
+	- Study guide to the deck: [Straight North's deck explained](https://claude.ai/artifact/H5pVYdbPrAp8m2j2h42QjN) (saved copy: `Straight North Deck Explained (2026-12-22).html` in this folder)
 	- Get technical background 
 - **iPullRank:** [Proposal, 11/19](https://drive.google.com/file/d/1ZOezEKyhcL8zT4r_etYO_cl3BLT_K1pO/view)
 - **Stratabeat:** [Proposal, 11/16](https://drive.google.com/file/d/1SZqQEVWGyQXGo5qQgHgL8ZvmkKTpjHDF/view)
