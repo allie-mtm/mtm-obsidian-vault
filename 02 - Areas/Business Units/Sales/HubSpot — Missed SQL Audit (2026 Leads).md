@@ -1,8 +1,8 @@
 ---
 type: system
 area: Sales / HubSpot
-updated: 2026-12-21
-status: applied
+updated: 2026-12-22
+status: awaiting review
 tags: [hubspot, sql, lead-status, audit]
 ---
 
@@ -19,6 +19,7 @@ tags: [hubspot, sql, lead-status, audit]
 | 2026-10-29 | Rep-owned, all years | 515 rows on the **Review** tab. 11/5: 50 of the 2026 rows applied; 2024/2025 rows are on hold until 2/15/2027. |
 | 2026-12-08 | All contacts created 1/1/2026 to 12/8/2026 with a blank / New / Attempting / Unable status (1,822), all owners | **Dec 2026 Re-check** tab: 24 rows. **Dec 2026 Unowned Calls** tab: 84 reference-only rows. |
 | 2026-12-21 | Same scope through 12/21, about 1,850 contacts. Focused on activity since 12/7 | 3 clear misses, 2 judgment calls, 5 duplicates. Allie updated 4 leads to Connected \| Qualified the same day. |
+| 2026-12-22 | Contacts created in 2026 only: 1,823 not Qualified, plus 139 Unqualified. Sales, rentals, parts/service and 4D | 10 rep-owned or Unqualified leads to fix, 95 unowned callers with real conversations, 40 weaker callers. 9 set to Connected \| Qualified the same day. |
 
 ## 2026-12-08 findings
 
@@ -67,7 +68,50 @@ tags: [hubspot, sql, lead-status, audit]
 - "Assign NE leads to Bob" set his status to New seconds after Bob added him.
 - The workflow that marks hand-added contacts Qualified only acts on blank statuses, so it would skip him.
 
+## 2026-12-22 findings
+
+Full list with links: [[HubSpot — Missed SQL Audit 2026-12-22 Full List]]
+
+Review it in the **Dec 22 2026 Audit** tab of the review sheet (114 rows). Allie ticks Approve, then says "apply".
+
+- **Main gap:** inbound phone callers. CallRail creates the contact, a rep talks to the person, and nobody sets an owner or lead status.
+- **Unowned callers with a real conversation:** 56 sales, 10 rental/lease, 29 parts/service.
+- **Weaker callers:** 32 short or handed-off calls and 8 dump body callers.
+- **Marked Unqualified against the credit rule:** Jimmy Crowder, Fidel Consuegra, Simon Yovo.
+- **4D:** no proven missed SQL. Six quoted leads have no conversation logged, so Carl and Jill would need to confirm.
+- **Parts and service deals:** 45 won deals from 2026 (about $360K) show no contact, so those buyers can't be counted as SQLs.
+- **Not covered:** call transcripts end in October. About a dozen long unowned calls from November and December have not been identified.
+
+### Applied 2026-12-22
+- **Set to Connected | Qualified and confirmed in HubSpot (9):** Ross Roye, Hunter N/A, STS Trailer, County Asphalt office, Jimmy Crowder, Fidel Consuegra, Simon Yovo, Leonard Woodard, Elijah Fourniquet. Logged on Change Log rows 74–82.
+- **Left Unqualified:** Ruben Bobkins (not ticked).
+- **Removed from the review tab:** 37 contacts named only "Wireless Caller", a city or a phone carrier. They are still in the full list note.
+- **Still to review:** 104 rows.
+
+### Duplicate check 2026-12-22
+98 callers checked against HubSpot contacts and deals using the call transcripts. Results are in columns Q to U of the review tab. Nothing was merged or changed in HubSpot.
+
+| Caller record | Duplicate? | Matching contact | Match status |
+|---|---|---|---|
+| More For Less T | Yes | [Alfredo Harris](https://app.hubspot.com/contacts/44009009/record/0-1/38213682515) | Qualified |
+| Michael Burgene | Yes | [Steven Komin](https://app.hubspot.com/contacts/44009009/record/0-1/235585396509) | Qualified |
+| Cta Telecom Svc | Yes | [Howard Shore](https://app.hubspot.com/contacts/44009009/record/0-1/18101) | Qualified |
+| Tennison Ronnie | Yes | [Ronnie Tennison](https://app.hubspot.com/contacts/44009009/record/0-1/219656885597) | Blank |
+| Schwigen Randy | Yes | [Randy Schwigen](https://app.hubspot.com/contacts/44009009/record/0-1/203240331357) | Attempting to Contact |
+| Mcmanus Therese | Likely | [Jose Hernandez](https://app.hubspot.com/contacts/44009009/record/0-1/63536) | Qualified |
+| Ochoa Jerman | Likely | [jundochoa1959@gmail.com (JJC Trucking Inc.)](https://app.hubspot.com/contacts/44009009/record/0-1/216258108231) | Qualified |
+| Cullen Wilbur | Same company, different person | [Derek Smith](https://app.hubspot.com/contacts/44009009/record/0-1/412351) | Qualified |
+| Meyers Isaac | Same company, different person | [Ryan Wearmouth](https://app.hubspot.com/contacts/44009009/record/0-1/68106) | Qualified |
+| Brandani Kevin | Same company, different person | [Frank Cozzi](https://app.hubspot.com/contacts/44009009/record/0-1/66528) | Blank |
+| Bryan Ronny | Possible (weak) | [Logan Douglas](https://app.hubspot.com/contacts/44009009/record/0-1/243421902852) | Qualified |
+| Bickett Tyler | Possible (weak) | [Tyler Wood](https://app.hubspot.com/contacts/44009009/record/0-1/241310851623) | Qualified |
+| Mertel Dirk | Possible (weak) | [Mel Mertel](https://app.hubspot.com/contacts/44009009/record/0-1/136320489648) | Qualified |
+| Clay Edward | Possible (weak) | [Eddie Offutt](https://app.hubspot.com/contacts/44009009/record/0-1/215051407524) | Qualified |
+
+- **No match found:** the other 84 callers, including Mccready Trucki, Martin Matthew and Denver Findley.
+
 ## Rules used
+- **Review lists (Allie, 2026-12-22):** only include contacts with a real person or business name in HubSpot. Leave out "Wireless Caller", city/state and phone carrier names, even when the caller gave a name on the call.
 - **Connected | Qualified (Allie, 2026-12-08):** sales made contact and the person could buy MTM trailers at some point. Low credit, a credit denial or a Closed Lost deal does not disqualify anyone; they may buy another way or later.
 
 The evidence rules are the same as on 10/29 (see the memory note *hubspot-missed-connected-check*):

@@ -44,6 +44,12 @@ Tabs:
 ### 3. Allie tags photos
 In each Drive folder, Allie adds `-web` before `.jpg` on the photos that should go on the site. **Only `-web` photos get uploaded.**
 
+**Photo edits (Allie, 2026-12-22):**
+- Never let AI redraw or guess at any part of the trailer.
+- Leave paper tags and folders on the trailer unless Allie asks for them to come off.
+- Factory photos can go on an outdoor lot background. Use AI for the background only, then place the real trailer from the original photo on top. AI edits of the whole photo changed the tag numbers, chain and decals, even when told not to.
+- Compare the result with the original up close before uploading.
+
 ### 4. Gather specs and photos for each unit
 - **Build sheet:** Find the **"CONFIGURED TRAILER SPECS"** page (Steel or Aluminum Trailer Shop Order). It's usually inside a PDF named `weld inspections`, `qc inspection`, `qc paperwork`, `FINISH INSPECTION` or similar. Some are scans and have to be read visually.
 - **VIN worksheet** (same PDFs): model code (e.g. `30EL-FF-AR`), tire size, VIN, and Stock vs. customer name.
@@ -199,6 +205,9 @@ Aluminum units can include `Polished Bulkhead, Galvanized Suspension`, `No Liner
   - TR360: gate changed to High Lift (Air)
   - S264: archived (10/27 rental meeting: remove from inventory)
 - **SR016:** post **5188**, published by Allie 12/22, "23' Half Round | Quarter Frame | 2025 MTM", Illinois, 3 photos. Photos and build sheet are in Drive under `S016` (VIN matches). Width and gate hinge left blank (not on the build sheet).
-- **Still missing:** T263 (rented, photos not tagged `-web`) and BR009 (no photos).
-- **Location mismatches:** TS191 shows Rhode Island, export says Kewanee (fix pending Allie's OK). R055 is at Manfredi's in Wingdale, NY; the site has no New York location.
-- **The full fleet export is the source of truth** for rental status and location, even when the renter name is blank.
+- **T263:** post **5192**, published by Allie 12/22, "23' Half Round | Quarter Frame | 2026 MTM", Rented, Illinois, 2 photos (IMG_7524 and IMG_7534 on an outdoor lot background). Tarp is listed as Manual Cable Tarp: the export and the QC sheet both say so, and the build sheet's "Flip Tarp Support Structure only" is outdated.
+- **Still missing:** BR009 (no photos).
+- **Sidewall thickness bug:** public rental pages show "Array" instead of the value (seen on T263, TR178, VR187). The WordPress entries are correct. Allie flagged it to Cultivate 12/22; recheck those pages once they fix it.
+- **TS191 is in Rhode Island** (Ken confirmed in the 12/22 rental meeting). The site is correct; the export's Kewanee location is wrong. Do not change it.
+- **Location mismatch:** R055 is at Manfredi's in Wingdale, NY; the site has no New York location.
+- **The full fleet export is the source of truth** for rental status and location, even when the renter name is blank. Exception: anything Ken or Allie confirms overrides it (TS191).

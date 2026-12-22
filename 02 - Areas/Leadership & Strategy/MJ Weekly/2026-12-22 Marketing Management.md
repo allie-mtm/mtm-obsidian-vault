@@ -65,7 +65,8 @@ tags: [hubspot, sales-pro-seat, parts, drake, sequences, trademark, brand, uptim
 - Next from Cultivate: schema (organization info, Product fields sent for review first), Spanish homepage language fix, 4D page plan, model names as steel page headings, mobile speed, and descriptions for 9 pages missing them (including the steel, aluminum and equipment overview pages)
 
 ### Open Items with Mark
-- Approve submitting the new sitemap in Search Console
+- Sitemap approved 12/22; Mark is submitting it to Google and Bing
+- Asked Mark 12/22 for the best practice on removing old stock, so the team follows one process. Waiting on his answer
 - Send him the 21 broken URLs and the two pages splitting "end dump trailer"
 - Spot-check recent paid inquiries in HubSpot for the right source and campaign after the filter changes (or reactivate his HubSpot login)
 

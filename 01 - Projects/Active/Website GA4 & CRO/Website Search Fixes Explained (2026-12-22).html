@@ -71,7 +71,10 @@ details.qa{border-bottom:1px solid var(--line)}
 details.qa summary{cursor:pointer;padding:10px 2px;font-weight:600;min-height:44px;display:flex;align-items:center}
 details.qa summary:focus-visible{outline:2px solid var(--red);outline-offset:2px}
 details.qa p{font-size:15px;padding:0 2px 8px}
-.qwrap{grid-column:1/-1}
+.qwrap{grid-column:1/-1;margin-top:14px;max-width:900px}
+.qwrap h4{margin:0 0 4px;font-size:13px;font-weight:700;color:var(--soft);letter-spacing:.04em;text-transform:uppercase}
+.pts{margin:0 0 12px;padding-left:20px;max-width:900px}.pts li{margin-bottom:6px;font-size:16px}
+.topic .steps{margin:4px 0 14px;max-width:900px}
 .tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:16px 0 6px}
 .tools button{font:inherit;font-size:14px;font-weight:600;min-height:44px;padding:0 14px;border-radius:6px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
 .tools button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
@@ -121,12 +124,12 @@ footer .tag{font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#
 <div class="hgrid">
 <div>
 <h1>Website search fixes, explained</h1>
-<p class="lede">ChatGPT, Claude and Perplexity can read mtmtrailers.com again. Google now sees one homepage, a sitemap of only trailers for sale, and far fewer junk filter addresses. Bing and Meta are still blocked at the web host, and Mark is waiting on five quick replies from us.</p>
-<p>Cultivate's work from Dec 17 to Dec 22, 2026, from Mark Wierda's emails and his Dec 21 working notes, plus the industry background behind each fix.</p>
+<p class="lede">ChatGPT, Claude and Perplexity can read mtmtrailers.com again. Google now sees one homepage, a sitemap of only trailers for sale, and far fewer junk filter addresses. Bing and Meta are still blocked at the web host. The sitemap was approved Dec 22, and Mark is waiting on four more replies from us.</p>
+<p>Cultivate's work from Dec 17 to Dec 22, 2026, from Mark Wierda's emails and his Dec 21 working notes.</p>
 <div class="verdict">
 <div><b>6 of 8</b><span>crawler types now get through</span></div>
-<div><b>4</b><span>of 24 audit issues fixed, 9 more under way or next up</span></div>
-<div class="r"><b>5</b><span>asks from Mark waiting on us</span></div>
+<div><b>4</b><span>of 24 audit issues fixed, 10 more under way or next up</span></div>
+<div class="r"><b>4</b><span>asks from Mark waiting on us</span></div>
 </div>
 </div>
 <div class="path" aria-label="Where each crawler gets stopped">
@@ -139,7 +142,7 @@ footer .tag{font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#
 </header>
 
 <nav class="band scroll" aria-label="Sections">
-<a href="#numbers">Before and after</a><a href="#topics">The 8 topics</a><a href="#ours">Ours to fix</a><a href="#asks">Mark's asks</a><a href="#tracker">All 24 issues</a><a href="#glossary">Glossary</a><a href="#quiz">Self-check</a><a href="#sources">Sources</a>
+<a href="#numbers">Before and after</a><a href="#topics">The 8 topics</a><a href="#ours">Ours to fix</a><a href="#asks">Mark's asks</a><a href="#tracker">All 24 issues</a><a href="#glossary">Glossary</a><a href="#sources">Sources</a>
 </nav>
 
 <main>
@@ -154,7 +157,7 @@ footer .tag{font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#
 <section class="band alt" id="topics">
 <div class="wrap">
 <h2>The 8 topics, in meeting order</h2>
-<p>Each topic covers what it is, what was wrong, what Cultivate did, why it matters, the industry background, a one-line way to say it, and the questions MJ is likely to ask.</p>
+<p>Each topic opens with the one-line headline, then the points to walk through.</p>
 <div id="tl"></div>
 </div>
 </section>
@@ -170,6 +173,7 @@ footer .tag{font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#
 <section class="band alt" id="asks">
 <div class="wrap">
 <h2>What Mark is waiting on</h2>
+<p>Sent Dec 22: approved submitting the new sitemap, and asked Mark for the best practice on removing old stock. Waiting on his answer.</p>
 <table class="stack"><thead><tr><th>Ask</th><th>What it unblocks</th><th>Effort</th></tr></thead><tbody id="askt"></tbody></table>
 <p class="src" style="margin-top:12px">Mark is traveling over the holiday. For anything urgent, text him or reply-all on the Cultivate thread, which copies Chris Pierik.</p>
 </div>
@@ -191,15 +195,6 @@ footer .tag{font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#
 <h2>Glossary</h2>
 <p>The words that come up with Cultivate, the audit partners and in Search Console.</p>
 <dl class="gl" id="gl"></dl>
-</div>
-</section>
-
-<section class="band" id="quiz">
-<div class="wrap">
-<h2>Self-check before the meeting</h2>
-<p>Answer out loud, then tap the card to check yourself.</p>
-<div class="tools"><button type="button" id="flipall">Show all answers</button><span class="src" id="qct"></span></div>
-<div class="cards" id="cards"></div>
 </div>
 </section>
 
@@ -246,88 +241,57 @@ $('nums').innerHTML=NUMS.map(([a,b])=>`<div><b>${esc(a)}</b><span>${esc(b)}</spa
 
 const T=[
 {t:'Why this matters: AI tools can only recommend what they can read',st:['p-prog','Mostly fixed'],
-plain:'Before Google, ChatGPT or Bing can show or recommend a page, their software (a "crawler" or "bot") has to visit and read it. If the website turns that crawler away, MTM simply isn\'t in the answer, no matter how good the page is.',
-wrong:'Since July, the web host had been turning away most search and AI crawlers that weren\'t Google. Seer\'s test found Claude named MTM in 0 of 80 answers. Stratabeat\'s audit tool was refused outright.',
-did:'Traced and removed the blocks (topic 2). Six of eight crawler types now get through.',
-why:'Buyers increasingly ask ChatGPT, Copilot or Google\'s AI Overviews "who builds the best aluminum end dump" before they ever visit a site. Google\'s AI features already sent MTM about 400 clicks in 90 days, and that was with the other AI tools locked out.',
-ind:['Each AI company runs its own crawlers and its own index. Getting into Google doesn\'t get you into ChatGPT or Copilot.','Google\'s AI Overviews and AI Mode use the same Googlebot as regular search, which is why Google was never affected here. Search Console now has a separate Generative AI report that pulls out clicks from AI Overviews and AI Mode.','Being readable is step one. Being cited also depends on clear pages, structured data and other sites mentioning MTM, which is the GEO partner\'s Q1 work.'],
-say:'For about five months the site was turning away most AI tools. That\'s fixed for ChatGPT, Claude and Perplexity; Bing is the last big one.',
-qa:[['Did this hurt our Google traffic?','No. Google\'s crawler was never blocked, so regular Google search and Google\'s AI Overviews kept working. The gap was ChatGPT, Claude, Perplexity, Copilot and Bing.'],['Can we measure what we lost?','Not directly. AI tools don\'t report what they would have said. Going forward we can track AI referral visits in GA4 and the AI report in Search Console, and the GEO partner will track how often MTM is named.']]},
+say:'For about five months the site was turning away most AI tools. ChatGPT, Claude and Perplexity are through now; Bing is the last big one.',
+pts:['Search and AI tools send a crawler to read a page before they can show or recommend it. If the site turns the crawler away, MTM isn\'t in the answer.','Since July, the web host had been turning away most crawlers that weren\'t Google. In Seer\'s test, Claude named MTM in 0 of 80 answers.','Google was never blocked, so Google search and AI Overviews kept working: about 400 clicks from Google\'s AI features in 90 days.','Each AI company runs its own crawler and its own index. Being in Google doesn\'t put MTM in ChatGPT or Copilot.'],
+qa:[['Did this hurt our Google traffic?','No. Google\'s crawler was never blocked, so regular Google search and AI Overviews kept working. The gap was ChatGPT, Claude, Perplexity, Copilot and Bing.'],['Can we measure what we lost?','Not directly. AI tools don\'t report what they would have said. Going forward we can track AI referral visits in GA4 and the AI report in Search Console, and the GEO partner will track how often MTM is named.']]},
 
 {t:'The crawler block: it was the web host, not Cloudflare',st:['p-prog','6 of 8 fixed'],
-plain:'Two layers sit between a visitor and our pages. Cloudflare is the front gate: security and speed in front of the site. Nexcess is the web host: the server that actually builds and serves each page. Either one can refuse a visitor with a "403 Forbidden".',
-wrong:'Everyone assumed Cloudflare was blocking crawlers. Your Dec 17 test gave Mark the Ray IDs (Cloudflare\'s receipt numbers for each request), and they showed Cloudflare had let the requests through. Nexcess sent the 403s. The cause was bot-blocking rules added in July, when bot traffic was overloading the site. They sat in two places: the site\'s own settings file (.htaccess) and Nexcess\'s server settings. They blocked visitors by their name tag, which caught good crawlers along with the bad ones.',
-did:[['Dec 17','Cultivate backed up and removed two old rules from .htaccess, and opened a case with Nexcess'],['Dec 18','Nexcess turned off the rule blocking ChatGPT\'s crawlers'],['Dec 21','Nexcess removed the block on OAI-SearchBot, ChatGPT\'s search crawler'],['Dec 22','Cloudflare logged real visits from OAI-SearchBot to rental inventory and trailer pages']],
-why:'OAI-SearchBot is the one that decides whether MTM can appear in ChatGPT search results, so it was the most important one to clear.',
-ind:['OpenAI\'s main crawlers: OAI-SearchBot finds pages for ChatGPT search, ChatGPT-User reads a page live when a person asks about it, and GPTBot collects training data. Blocking GPTBot does not keep a site out of ChatGPT search; blocking OAI-SearchBot does.','Google treats a 403 the same as "page doesn\'t exist" and drops it from its index, so a host-level block is never a safe way to slow crawlers down.','Still blocked: Bing (Cloudflare counted 18 real Bingbot visits turned away in 30 minutes on Dec 21) and Meta\'s AI crawler (704 turned away). Microsoft says Bing\'s index is the foundation for Copilot, DuckDuckGo\'s regular results come largely from Bing, and OpenAI lists Microsoft among ChatGPT search\'s outside search providers. Meta-ExternalAgent gathers content for Meta\'s AI; Facebook link previews use a different crawler, so shared links still show normally.','Old Chrome versions getting 403 isn\'t just an SEO issue: a buyer on an office computer that doesn\'t update could get turned away.','Lesson: blocking by name tag is blunt, because any bot can claim any name. Cloudflare can check that a "Googlebot" or "Bingbot" really comes from Google or Microsoft, so that\'s the better place for bot rules.'],
 say:'The block was old July rules at our web host, not Cloudflare. ChatGPT, Claude and Perplexity are through; Bing and Meta are still open with the host.',
-qa:[['Why did this happen?','In July, bot traffic was slowing the site, and rules were added at the host to block bots broadly. They also caught search and AI crawlers, and nobody re-tested crawler access afterward. Your Dec 17 test is what surfaced it.'],['Whose job is the rest?','Nexcess, on support case 58348281. Mark sent them the Bing, Meta and older-Chrome examples on Dec 21 and is following up.'],['When will Bing be fixed?','No date yet. It depends on Nexcess finding the remaining rule. Worth checking again in the first week of January.']]},
+pts:['Two layers sit in front of the site: Cloudflare (the front gate) and Nexcess (the web host that serves each page). Either can refuse a visitor with a 403 "Forbidden".','The Ray IDs from our Dec 17 test showed Cloudflare let the requests through. Nexcess sent the 403s.','Cause: bot-blocking rules added in July, when bot traffic was overloading the site. They blocked visitors by name tag, which caught good crawlers along with the bad ones.'],
+did:[['Dec 17','Cultivate removed two old rules from the site\'s settings file and opened a case with Nexcess'],['Dec 18','Nexcess cleared ChatGPT\'s crawlers'],['Dec 21','Nexcess cleared OAI-SearchBot, the crawler that decides whether MTM can appear in ChatGPT search'],['Dec 22','Cloudflare logged OAI-SearchBot visiting rental inventory and trailer pages']],
+pts2:['Still blocked: Bing (18 visits turned away in 30 minutes), which feeds Microsoft Copilot and most of DuckDuckGo; Meta\'s AI crawler (704 turned away); and older Chrome browsers, which could be real buyers.','Facebook link previews use a different Meta crawler and are working: the Christmas promo page passed Meta\'s Sharing Debugger on Dec 22.','Going forward, bot rules belong in Cloudflare, which can confirm a "Googlebot" or "Bingbot" is the real thing.'],
+qa:[['Why did this happen?','Rules were added at the host in July to stop bots that were slowing the site. They also caught search and AI crawlers, and nobody re-tested crawler access afterward. Our Dec 17 test is what surfaced it.'],['When will Bing be fixed?','Nexcess owns it on support case 58348281. Mark sent them the Bing, Meta and older-Chrome examples on Dec 21. No date yet; worth checking again the first week of January.']]},
 
 {t:'The Dec 18 slowdown: a bot flood, now stopped at the gate',st:['p-fix','Fixed Dec 19'],
-plain:'Every inventory search makes the server build a page from scratch. The server has a fixed number of "workers" that can build pages at once, like cashiers at a counter. When too many requests arrive, everyone waits in line.',
-wrong:'On Dec 18, something sent about 81,000 filtered inventory requests in under 40 minutes, all using the same six-filter pattern. That\'s a scraper copying inventory, not buyers. The server hit its limit of 25 workers, and pages took about a minute to load for employees and Brian Anderson. Mark\'s read: the July rules had been holding this traffic back, so loosening the host rules let it in.',
-did:'On Dec 19, Cultivate added a Cloudflare rule for that exact pattern: sales inventory requests that combine six filters at once. Cloudflare runs a quick browser check (a "Managed Challenge") before the request reaches the server. Verified crawlers like Googlebot are exempt. Normal filtering and a live Google check passed afterward.',
-why:'This is the balance you asked for on Dec 18: stop junk at Cloudflare and let verified crawlers through, without going back to the broad July rules.',
-ind:['A Managed Challenge lets Cloudflare decide how to test a visitor. Most real people pass automatically or with one click and never notice.','"Verified bots" are crawlers Cloudflare has confirmed really belong to Google, Microsoft and others, so they can be let through safely.','Also from Mark\'s notes: a separate inventory rate limit can return a 429 "too many requests". If a buyer reports that message, that\'s the cause. Nexcess autoscaling (extra capacity in a spike) is on, but who gets its alert emails is unconfirmed.'],
 say:'A bot hammered the inventory pages on the 18th. Cloudflare now screens that pattern before it reaches the server, and real crawlers are exempt.',
-qa:[['Will customers see a "verify you\'re human" screen?','Only someone stacking six filters at once on the sales inventory page, and even then it\'s usually automatic. Normal browsing passed Mark\'s tests.'],['Could it happen again?','A different pattern could. The fix targets this one. Confirming who receives Nexcess\'s autoscaling alerts would give us an early warning.']]},
+pts:['About 81,000 filtered inventory requests hit the site in under 40 minutes, all the same six-filter pattern. That\'s a scraper copying inventory, not buyers.','The server maxed out its 25 workers, and pages took about a minute to load for staff and Brian Anderson.','Mark\'s read: the July host rules had been holding this traffic back, so loosening them let it in.','Dec 19: a Cloudflare rule now runs a quick browser check on that six-filter pattern before it reaches the server. Verified crawlers like Googlebot are exempt, and normal filtering passed.','That\'s the balance asked for on Dec 18: stop junk at Cloudflare, let real crawlers through, no return to the broad July rules.'],
+qa:[['Will customers see a "verify you\'re human" screen?','Only someone stacking six filters at once on the sales inventory page, and even then it\'s usually automatic. Normal browsing passed Mark\'s tests.'],['Could it be one of us using AI tools?','No. About 35 requests a second in one repeated pattern is a scraper. A person, or an AI assistant reading pages for them, makes a handful of requests.'],['Could it happen again?','A different pattern could. The fix targets this one. Confirming who receives Nexcess\'s autoscaling alerts would give us an early warning.']]},
 
 {t:'One homepage instead of four',st:['p-fix','Fixed Dec 21'],
-plain:'The homepage could be reached four ways: with or without "www", and with "http" (old, unsecured) or "https" (secure). Google treated some of these as separate pages, which split the homepage\'s ranking credit.',
-wrong:'The http and https homepages were both indexed (flagged in May by Session Interactive). The bare http address took two redirects to reach the real page.',
-did:'A Cloudflare rule now sends all three alternate addresses to https://www.mtmtrailers.com/ in one permanent 301 redirect. It keeps the rest of the address and the ad tracking tags. Mark tried a temporary 302 first, checked it, then switched to 301. It passed on the homepage, inventory, trailer pages, the Christmas campaign, Get a Quote, robots.txt and the sitemap, and Google Ads, HubSpot and UTM tags reached both campaign forms.',
-why:'One strong homepage instead of split credit, and no extra hops for visitors or crawlers. Google had already picked the secure www version as the main one, so the redirect now agrees with Google.',
-ind:['301 means "moved permanently": Google takes it as a signal the new address is the main one. 302 means "temporary": Google doesn\'t treat it that way, and the old address usually stays in results.','Each extra redirect hop adds load time and is one more place for tracking tags to drop.'],
 say:'Every old version of our homepage now forwards to one secure address in one step, with ad tracking intact.',
-qa:[['Could this break our ads or lead tracking?','Mark tested Google Ads, HubSpot and UTM tags through the redirect. Spot-checking a recent paid lead in HubSpot is the final confirmation, and that\'s one of his asks.']]},
+pts:['The homepage could be reached four ways (with or without "www", http or https). Google had both the http and https versions indexed, splitting the homepage\'s ranking credit. The bare http address took two redirects.','Dec 21: one permanent 301 redirect sends every alternate to https://www.mtmtrailers.com/ and keeps ad tracking tags.','Tested on the homepage, inventory, trailer pages, the Christmas campaign and Get a Quote. Google Ads, HubSpot and UTM tags reached both campaign forms.','A 301 tells Google the move is permanent, so credit moves to the new address. A temporary 302 wouldn\'t.'],
+qa:[['Could this break our ads or lead tracking?','Mark tested Google Ads, HubSpot and UTM tags through the redirect. A spot-check of a recent paid lead in HubSpot is the final confirmation, and that\'s one of his open asks.']]},
 
-{t:'Sitemap and sold listings: point Google at what\'s for sale',st:['p-prog','Fixed; waiting on our OK'],
-plain:'A sitemap is the list of pages we hand to Google and Bing saying "these are the ones that matter". The site\'s plugin (Yoast) builds it automatically.',
-wrong:'The sales sitemap listed 219 trailers, most of them sold, and had never been submitted to Google Search Console or Bing Webmaster Tools. Sold trailers were showing up as "soft 404s" (67 of them): pages that look empty to Google but report "OK".',
-did:'Since Dec 19, the sales sitemap lists only trailers marked Active and Available: 48 at release. A trailer drops off when it sells and comes back if relisted. Sold pages stay live with photos, specs, a Sold badge, and links to available inventory and a quote request. Mark held off submitting the new sitemap until you approve.',
-why:'Google spends a limited amount of time on each site. A sitemap of live, sellable trailers points that time at pages that can turn into quotes.',
-ind:['Google treats a sitemap as a strong suggestion, not a guarantee. It should list only the main version of each page you want in search.','For a product that\'s gone for good, Google supports a 404 (not found) or a 301 to a genuinely similar product or category. Redirecting everything to the homepage gets treated as a soft 404. A page that stays live should have real content, which is why the Sold pages keep photos, specs and links to live inventory.','Bing Webmaster Tools takes the same sitemap. Bing also supports IndexNow, which lets a site announce changes the moment they happen.'],
-say:'The sitemap now lists only trailers for sale, 48 instead of 219, and updates itself when one sells. We just need to submit it to Google and Bing.',
-qa:[['Why is a smaller sitemap better?','It tells Google exactly which pages matter. Sold pages are still live for anyone with an old link, they just aren\'t what we\'re asking Google to prioritize.'],['What\'s left?','Our OK to submit it. Also, nine archived trailers still show "Available" on their pages, and trailer T168 has two listings. Those need a stock check on our side.']]},
+{t:'Sitemap and sold listings: point Google at what\'s for sale',st:['p-prog','Approved Dec 22'],
+say:'The sitemap now lists only trailers for sale, 48 instead of 219, and updates itself when one sells. I approved it Dec 22 and Mark is submitting it to Google and Bing.',
+pts:['A sitemap is the list of pages we hand Google and Bing as the ones that matter.','It listed 219 trailers, mostly sold, and had never been submitted. 67 sold pages showed in Search Console as soft 404s: empty pages that still tell Google "OK".','Since Dec 19 it lists only trailers marked Active and Available: 48 at release. A trailer drops off when it sells and comes back if relisted.','Sold pages stay live with photos, specs, a Sold badge, and links to live inventory and a quote request.','Dec 22: approved the submission and asked Mark for the best practice on removing old stock, so the team follows one consistent process. Waiting on his answer.','On our side: nine archived trailers still show "Available", and trailer T168 has two listings.'],
+qa:[['Why is a smaller sitemap better?','It tells Google exactly which pages matter. Sold pages are still live for anyone with an old link; they just aren\'t what we\'re asking Google to prioritize.'],['Why not just delete sold trailers?','Google accepts a removed page or a redirect to a similar trailer, but sending everything to the homepage counts against us. Mark\'s answer on best practice will set our process.']]},
 
 {t:'Inventory filters: one address per search',st:['p-fix','Fixed Dec 18–19'],
-plain:'Each time someone filters inventory (new, steel, available, 40 ft), the site makes a new web address. Every combination looks like a separate page to Google, so a few filters turn into thousands of near-duplicate "pages".',
-wrong:'Picking New then Available made a different address than Available then New. Filter clicks also bounced through an extra redirect to add a slash. Google had found tens of thousands of these addresses. Nine of the first ten server errors in Search Console were filter pages, and all five soft-404 examples were rental filter pages.',
-did:'On Dec 18–19: filter links go straight to the final address, the same search always makes the same address, duplicate values are removed, and campaign tags carry through. Every filtered page tells Google its main version is /trailers-for-sale/ (or /trailers-for-rent/) using a "canonical" tag. All 24 live checks passed, and GA4 and HubSpot recorded a tagged visit through to a trailer inquiry. A search with no results still shows the page with a reset link, so an ad never lands on an error page.',
-why:'Fewer junk addresses means Google spends its time on trailer pages, and Search Console reports fill with fewer errors. This should show up over the coming weeks as Google re-crawls.',
-ind:['Google\'s own guidance on filtered pages: if they don\'t need to be in search, block them in robots.txt or point them to the main page with a canonical tag. Keep filter order consistent, and return a "not found" for combinations with no results.','Google calls a canonical tag a strong signal, not a guarantee, and says it cuts crawling only "over time" because Google still visits the filtered addresses to read the tag. Google\'s first choice for filters you don\'t need in search is a robots.txt rule, which stops the crawling itself.','Mark kept empty results as normal pages on purpose: inventory changes between an ad click and a visit, and Google Ads disapproves ads that land on error pages.'],
 say:'Inventory filters were creating thousands of duplicate addresses. Now each search has one address, and every filtered page points Google back to the main inventory page.',
-qa:[['Why not block filter pages completely?','That\'s an option (your Dec 17 email asked about robots.txt rules). The canonical approach is safer while we watch results. If Search Console still shows Google wasting time on filters in a month or two, adding robots.txt rules is the next step.']]},
+pts:['Every filter combination made a new web address, and Google had found tens of thousands of them. "New then Available" even made a different address than "Available then New".','Nine of the first ten server errors in Search Console were filter pages.','Dec 18–19: the same search always makes the same address, with no extra redirect, duplicate values removed and campaign tags kept. All 24 live checks passed, and GA4 and HubSpot tracked a tagged visit through to a trailer inquiry.','Every filtered page now tells Google its main version is /trailers-for-sale/ or /trailers-for-rent/ (a "canonical" tag).','A search with no results still shows the page with a reset link, so ads never land on an error page, which Google Ads would disapprove.','Results show up over the coming weeks as Google re-crawls.'],
+qa:[['Why not block filter pages completely?','That\'s an option (robots.txt rules). The canonical approach is safer while we watch results. If Search Console still shows Google wasting time on filters in a month or two, robots.txt rules are the next step.']]},
 
 {t:'Next up: the site setup items',st:['p-next','Plans coming'],
-plain:'Six items Cultivate has agreed to take on next. None is live yet.',
-list:[['Schema (hidden labels in the page code)','Neither an Organization record for MTM nor Product details on any of the 15 trailer line pages checked. Mark will send proposed fields for you to review before publishing.'],['Spanish pages','The Spanish homepage tells browsers it\'s in English, and inventory links drop buyers into English. Mark will fix the language setting.'],['4D pages on two websites','Lo Riser®, Lift-a-Load® and Wing Jack live on both fourdegreetrailer.com and mtmtrailers.com, each claiming to be the main version. Mark will send a mapping plan. The old 4D addresses now return "not found" and Google no longer knows them.'],['Steel page headings','Every steel page\'s main heading in the code is "Steel Trailers". Mark agreed to make the model name the main heading.'],['Mobile speed','New phone tests score 62 and 71 out of 100. The homepage\'s main image appears at 4.8 seconds and the sales inventory\'s at 7.5. Mark will look for fixes.'],['Page descriptions','All 43 pages checked have their own branded titles. Nine have no description, including the steel, aluminum and equipment overview pages. Mark offered to draft those three for your review.']],
-ind:['Schema: Organization markup tells Google who the company is (name, logo, official social profiles). Product markup describes each trailer. Google\'s product rich results need a price, a review or a rating, so without prices MTM would need ratings to get them, but the markup still helps search and AI tools understand each trailer.','Spanish: Google works out a page\'s language on its own and ignores the language setting. It uses "hreflang" tags to pair English and Spanish versions. Fixing the setting helps browsers and screen readers, but hreflang is what Google reads, so ask Mark to include it.','4D: when the same page lives on two domains, a canonical tag on one pointing to the other tells Google which to keep. When fourdegreetrailer.com retires, each old page should get a 301 to its MTM match.','Speed: Google counts a page as fast when its main content appears within 2.5 seconds for at least 75% of real visits. Phone tests are simulations that help find causes; Google ranks on real-visitor data. Search Console\'s real-visitor report shows 77 good URLs and one needing improvement.','Descriptions: Google often writes its own snippet anyway, but a good description wins clicks when it\'s used.'],
-say:'Next from Cultivate: company and product labels in the code, Spanish fixes, a 4D plan, model-name headings, mobile speed and descriptions. I\'ll review each before it goes live.',
-qa:[['Which of these matters most for AI?','Schema. It\'s how AI tools confirm who MTM is and what each trailer is. Every audit partner flagged it.'],['Is the site slow?','Real visitors mostly get a "good" rating. The simulated phone tests show the homepage and inventory images could load faster, so there\'s room to improve.']]},
+say:'Next from Cultivate: company and product labels in the code, Spanish fixes, a 4D plan, model-name headings, mobile speed and page descriptions. I\'ll review each before it goes live.',
+list:[['Schema (hidden labels in the page code)','No Organization record for MTM and no Product details on the 15 trailer line pages checked. Mark will send proposed fields for review before publishing. Every audit partner flagged this; it\'s how AI tools confirm who MTM is.'],['Spanish pages','The Spanish homepage tells browsers it\'s in English, and inventory links drop buyers into English. Mark will fix the language setting. Google pairs English and Spanish pages with "hreflang" tags, so those should be part of the fix.'],['4D pages on two websites','Lo Riser®, Lift-a-Load® and Wing Jack live on both fourdegreetrailer.com and mtmtrailers.com, each claiming to be the main version. Mark will send a mapping plan.'],['Steel page headings','Every steel page\'s main heading in the code is "Steel Trailers". Mark agreed to make the model name the main heading.'],['Mobile speed','Phone tests score 62 and 71 out of 100; the main image appears at 4.8 seconds on the homepage and 7.5 on sales inventory. Real-visitor data is mostly "good". Mark will look for fixes.'],['Page descriptions','All 43 pages checked have their own titles. Nine have no description, including the steel, aluminum and equipment overview pages. Mark offered to draft those three.']],
+qa:[['Is the site slow?','Real visitors mostly get a "good" rating from Google. The simulated phone tests show the homepage and inventory images could load faster, so there\'s room to improve.']]},
 
 {t:'Titles, overlapping pages and Q1',st:['p-us','Q1 with the GEO partner'],
-plain:'Some of our own pages compete with each other for the same Google search, so neither ranks as well as one strong page would. SEO people call this "cannibalization".',
-wrong:'For "end dump trailer", Search Console shows Full Frame, Quarter Frame and the buying guides all showing up. Frameless searches split across several pages too. The old Short Frameless and Long Frameless addresses already redirect, but the descriptions still use the old model names.',
-did:'Mark checked titles and the Yoast templates (both fine) and pulled the Search Console data. He asked for the two "end dump trailer" pages you had in mind so he can compare them before any merge.',
-why:'This is where the GEO partner comes in: deciding which page should own each search, based on search data, before Cultivate merges or redirects anything.',
-ind:['Merging overlapping pages usually means picking one winner, moving the best content into it and 301-redirecting the others, so their ranking credit carries over.','Model differences matter: if two pages describe genuinely different trailers, they should each target their own search rather than be merged.'],
 say:'A few of our pages compete for the same searches. We\'ll decide which page owns each search with the GEO partner in Q1, and Cultivate will do the merges.',
+pts:['For "end dump trailer", Full Frame, Quarter Frame and the buying guides all show up in Google, so none ranks as well as one strong page would. Frameless searches split across several pages too.','Titles and the Yoast templates checked out fine.','Mark asked for the two "end dump trailer" pages we had in mind so he can compare them before any merge.','Merging means picking one winner, moving the best content into it and 301-redirecting the others so their ranking credit carries over.'],
 qa:[['Why wait for Q1?','The partner brings the search data to pick the right winner. Merging the wrong way could lose rankings we already have.']]}
 ];
-const steps=d=>Array.isArray(d)?`<ul class="steps">${d.map(([a,b])=>`<li><b>${esc(a)}</b><span>${esc(b)}</span></li>`).join('')}</ul>`:`<p>${esc(d)}</p>`;
+const ul=a=>`<ul class="pts">${a.map(s=>`<li>${esc(s)}</li>`).join('')}</ul>`;
 $('tl').innerHTML=T.map((x,i)=>`<article class="topic" id="t${i+1}">
 <div class="thead"><span class="n">${i+1}</span><h3>${esc(x.t)}</h3><span class="pill ${x.st[0]}">${esc(x.st[1])}</span></div>
-<div class="say"><small>Say it to MJ</small>${esc(x.say)}</div>
-<div class="tgrid">
-<div><h4>In plain English</h4><p>${esc(x.plain)}</p></div>
-${x.wrong?`<div><h4>What was wrong</h4><p>${esc(x.wrong)}</p></div>`:''}
-${x.did?`<div><h4>What Cultivate did</h4>${steps(x.did)}</div>`:''}
-${x.why?`<div><h4>Why it matters for MTM</h4><p>${esc(x.why)}</p></div>`:''}
-${x.list?`<div class="qwrap"><h4>The six items</h4><ul class="steps">${x.list.map(([a,b])=>`<li style="grid-template-columns:minmax(0,13em) minmax(0,1fr)"><b>${esc(a)}</b><span>${esc(b)}</span></li>`).join('')}</ul></div>`:''}
-<div class="qwrap ind"><h4>Industry background</h4><ul>${x.ind.map(s=>`<li>${esc(s)}</li>`).join('')}</ul></div>
-<div class="qwrap"><h4>If MJ asks</h4>${x.qa.map(([q,a])=>`<details class="qa"><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div>
-</div></article>`).join('');
+<div class="say"><small>The headline</small>${esc(x.say)}</div>
+${x.pts?ul(x.pts):''}
+${x.did?`<ul class="steps">${x.did.map(([a,b])=>`<li><b>${esc(a)}</b><span>${esc(b)}</span></li>`).join('')}</ul>`:''}
+${x.pts2?ul(x.pts2):''}
+${x.list?`<ul class="steps">${x.list.map(([a,b])=>`<li style="grid-template-columns:minmax(0,13em) minmax(0,1fr)"><b>${esc(a)}</b><span>${esc(b)}</span></li>`).join('')}</ul>`:''}
+${x.qa&&x.qa.length?`<div class="qwrap"><h4>Likely questions</h4>${x.qa.map(([q,a])=>`<details class="qa"><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div>`:''}
+</article>`).join('');
 
 const OURS=[
 ['The homepage says seven years of warranty coverage on every trailer','The 7-year Uptime Protection covers 2027 models only (the warranty page has it right). The homepage line needs to match.','MTM (copy), Cultivate to update'],
@@ -340,7 +304,6 @@ const OURS=[
 $('ourt').innerHTML=OURS.map(r=>`<tr><td><b>${esc(r[0])}</b></td><td>${esc(r[1])}</td><td>${esc(r[2])}</td></tr>`).join('');
 
 const ASKS=[
-['Approve submitting the new sitemap to Google Search Console (and Bing)','Google and Bing get the clean list of 48 trailers for sale','One reply'],
 ['Send the 21 broken URLs from Straight North\'s report','Mark compares them with what\'s live and fixes any links still broken','Forward the list'],
 ['Send the two pages splitting "end dump trailer"','Mark compares them before any merge or redirect','Two links'],
 ['Spot-check a recent paid lead in HubSpot for the right source and campaign, or reactivate Mark\'s HubSpot login','Confirms the filter and redirect changes didn\'t break lead tracking','10 minutes'],
@@ -354,10 +317,10 @@ const I=[
 ['A2','robots.txt told AI crawlers to stay out','fix','robots.txt is a public file telling crawlers what they may read. Cloudflare had added lines blocking AI crawlers.','Cleared by Dec 14.','Nothing.'],
 ['A3','A second scraper filter was never named','fix','Mark\'s Dec 1 email mentioned two scraper filters and named only Cloudflare\'s.','Answered: the investigation found old crawler blocks in .htaccess and in Nexcess\'s server settings. Mark couldn\'t tie the Dec 1 mention to one rule, but those were the blocks, and they\'re being removed.','Nothing beyond A1.'],
 ['B1','Homepage indexed twice (http and https)','fix','The homepage could be reached at several addresses, and Google split credit between them.','Dec 21: one permanent 301 redirect from every alternate address to https://www.mtmtrailers.com/, keeping ad tags.','Nothing.'],
-['B2','Sitemap never submitted to Google or Bing','us','The sitemap is the list of pages we want found. It was built but never handed to Google or Bing.','Cleaned up Dec 19 to 48 trailers for sale.','Your OK for Mark to submit it in Search Console. Bing too.'],
+['B2','Sitemap never submitted to Google or Bing','prog','The sitemap is the list of pages we want found. It was built but never handed to Google or Bing.','Cleaned up Dec 19 to 48 trailers for sale. Approved Dec 22.','Mark submits it in Search Console and Bing.'],
 ['B3','Only a few hundred pages indexed','prog','Google had found about 66,000 addresses but kept 281, mostly because of redirects and duplicates.','B1, B4 and B5 fixes address the main causes.','Watch Search Console over the next 4–8 weeks.'],
 ['B4','Inventory filters create endless addresses','fix','Every filter combination made a new address for Google to crawl.','Dec 18–19: one address per search, no extra redirect, canonical tag pointing to the main inventory page.','If filters still eat crawl time in a month or two, add robots.txt rules.'],
-['B5','Sold trailers leave soft 404 pages','prog','Empty sold listings told Google "OK", which Google calls a soft 404.','Sold pages now keep photos and specs with a Sold badge and links to live inventory, and they\'re out of the sitemap.','Nine archived trailers still show "Available"; T168 has two pages.'],
+['B5','Sold trailers leave soft 404 pages','prog','Empty sold listings told Google "OK", which Google calls a soft 404.','Sold pages now keep photos and specs with a Sold badge and links to live inventory, and they\'re out of the sitemap.','Nine archived trailers still show "Available"; T168 has two pages. Waiting on Mark\'s best practice for removing old stock.'],
 ['B6','Server errors, broken links and redirect chains','us','Pages that failed to load, dead links and links that bounce through old addresses.','Filter fixes address most server errors (nine of the first ten were filter pages).','Send Mark the 21 broken URLs.'],
 ['B7','Terms pages soak up search visibility','no','Terms pages appear in Google far more than they get clicked.','Not in Mark\'s update.','A noindex checkbox in Yoast on each page.'],
 ['B8','An expired promo page is still in Google','no','An old promotion still shows in search results.','Not in Mark\'s update.','Get the address from Seer, then noindex or redirect it.'],
@@ -414,26 +377,6 @@ const GL=[
 ['GEO / AEO','Getting a brand named and cited in AI answers (ChatGPT, Copilot, AI Overviews), not just ranked in blue links.']
 ];
 $('gl').innerHTML=GL.map(([a,b])=>`<div><dt>${esc(a)}</dt><dd>${esc(b)}</dd></div>`).join('');
-
-const Q=[
-['Who was actually sending the 403s: Cloudflare or the host?','The host, Nexcess. Cloudflare let the requests through. Old July bot rules at the host did the blocking.'],
-['Which OpenAI crawler decides whether MTM shows up in ChatGPT search?','OAI-SearchBot. GPTBot is for training; ChatGPT-User reads a page live when someone asks.'],
-['Which crawlers are still blocked, and why do they matter?','Bing (the foundation for Microsoft Copilot, and most of DuckDuckGo\'s results) and Meta\'s AI crawler. Older Chrome browsers too, which could be real buyers.'],
-['What caused the Dec 18 slowdown, and what stops it now?','About 81,000 six-filter inventory requests in under 40 minutes. A Cloudflare challenge now screens that pattern; verified crawlers are exempt.'],
-['What\'s the difference between a 301 and a 302?','301 is permanent: Google moves credit to the new address. 302 is temporary.'],
-['Why did the sitemap shrink from 219 to 48?','It now lists only trailers that are active and available. Sold ones drop off automatically.'],
-['What does a canonical tag do on filtered inventory pages?','It tells Google the main version is /trailers-for-sale/, so thousands of filter combinations don\'t compete as separate pages.'],
-['What five things is Mark waiting on from you?','OK to submit the sitemap, the 21 broken URLs, the two "end dump trailer" pages, a HubSpot spot-check of a paid lead, and a yes or no on him drafting three page descriptions.'],
-['Which "next up" item matters most for AI search, and why?','Schema: it labels who MTM is and what each trailer is, so AI tools can confirm and cite it.'],
-['What did Mark find on the homepage that we need to fix?','It says seven years of warranty on every trailer. Uptime Protection\'s 7 years covers 2027 models only.']
-];
-$('cards').innerHTML=Q.map(([q,a],i)=>`<button type="button" class="card" data-i="${i}" aria-pressed="false"><b>${esc(q)}</b><span hidden>${esc(a)}</span><span class="hint">Tap to check</span></button>`).join('');
-const seen=new Set();
-const upd=()=>{$('qct').textContent=`${seen.size} of ${Q.length} checked`};
-const flip=(c,on)=>{c.setAttribute('aria-pressed',on);c.children[1].hidden=!on;c.children[2].textContent=on?'Tap to hide':'Tap to check';if(on)seen.add(c.dataset.i)};
-$('cards').addEventListener('click',e=>{const c=e.target.closest('.card');if(!c)return;flip(c,c.getAttribute('aria-pressed')!=='true');upd()});
-$('flipall').addEventListener('click',()=>{const cs=[...document.querySelectorAll('.card')];const on=!cs.every(c=>c.getAttribute('aria-pressed')==='true');cs.forEach(c=>flip(c,on));$('flipall').textContent=on?'Hide all answers':'Show all answers';upd()});
-upd();
 
 const SRC=[
 ['Mark Wierda, Cultivate: emails of Dec 17, 18, 21 and 22, 2026, and "MTM Website Working Notes" (Dec 21)',''],
