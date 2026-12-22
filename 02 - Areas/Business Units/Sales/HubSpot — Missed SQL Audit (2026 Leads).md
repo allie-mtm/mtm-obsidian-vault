@@ -88,27 +88,47 @@ Review it in the **Dec 22 2026 Audit** tab of the review sheet (114 rows). Allie
 - **Removed from the review tab:** 37 contacts named only "Wireless Caller", a city or a phone carrier. They are still in the full list note.
 - **Still to review:** 104 rows.
 
-### Duplicate check 2026-12-22
-98 callers checked against HubSpot contacts and deals using the call transcripts. Results are in columns Q to U of the review tab. Nothing was merged or changed in HubSpot.
+### Cross-check against HubSpot contacts and quotes 2026-12-22
+98 CallRail callers checked against contacts and quotes created before and after each call. Verdicts are in column R of the review tab. The callers to raise are on the [Leadership Flag List tab](https://docs.google.com/spreadsheets/d/1BXBPIzwYLSASNRDk8SsAbYGeUDuGvUawWy2FhzZKcsI/edit#gid=9120804).
 
-| Caller record | Duplicate? | Matching contact | Match status |
+| Verdict | Callers |
+|---|---|
+| Real sales or rental conversation, nobody working it | 49 |
+| Short buying call, given another rep's number | 11 |
+| Entered under another contact | 5 |
+| Likely under another contact | 3 |
+| Parts / service | 21 |
+| Dump body | 7 |
+| Too thin to count | 2 |
+
+**Entered under another contact**
+
+| Caller record | Where it is | Match | Status |
 |---|---|---|---|
-| More For Less T | Yes | [Alfredo Harris](https://app.hubspot.com/contacts/44009009/record/0-1/38213682515) | Qualified |
-| Michael Burgene | Yes | [Steven Komin](https://app.hubspot.com/contacts/44009009/record/0-1/235585396509) | Qualified |
-| Cta Telecom Svc | Yes | [Howard Shore](https://app.hubspot.com/contacts/44009009/record/0-1/18101) | Qualified |
-| Tennison Ronnie | Yes | [Ronnie Tennison](https://app.hubspot.com/contacts/44009009/record/0-1/219656885597) | Blank |
-| Schwigen Randy | Yes | [Randy Schwigen](https://app.hubspot.com/contacts/44009009/record/0-1/203240331357) | Attempting to Contact |
-| Mcmanus Therese | Likely | [Jose Hernandez](https://app.hubspot.com/contacts/44009009/record/0-1/63536) | Qualified |
-| Ochoa Jerman | Likely | [jundochoa1959@gmail.com (JJC Trucking Inc.)](https://app.hubspot.com/contacts/44009009/record/0-1/216258108231) | Qualified |
-| Cullen Wilbur | Same company, different person | [Derek Smith](https://app.hubspot.com/contacts/44009009/record/0-1/412351) | Qualified |
-| Meyers Isaac | Same company, different person | [Ryan Wearmouth](https://app.hubspot.com/contacts/44009009/record/0-1/68106) | Qualified |
-| Brandani Kevin | Same company, different person | [Frank Cozzi](https://app.hubspot.com/contacts/44009009/record/0-1/66528) | Blank |
-| Bryan Ronny | Possible (weak) | [Logan Douglas](https://app.hubspot.com/contacts/44009009/record/0-1/243421902852) | Qualified |
-| Bickett Tyler | Possible (weak) | [Tyler Wood](https://app.hubspot.com/contacts/44009009/record/0-1/241310851623) | Qualified |
-| Mertel Dirk | Possible (weak) | [Mel Mertel](https://app.hubspot.com/contacts/44009009/record/0-1/136320489648) | Qualified |
-| Clay Edward | Possible (weak) | [Eddie Offutt](https://app.hubspot.com/contacts/44009009/record/0-1/215051407524) | Qualified |
+| More For Less T | [Alfredo Harris](https://app.hubspot.com/contacts/44009009/record/0-1/38213682515) | Confirmed | Qualified |
+| Michael Burgene | [Steven Komin](https://app.hubspot.com/contacts/44009009/record/0-1/235585396509) | Confirmed | Qualified |
+| Cta Telecom Svc | [Howard Shore](https://app.hubspot.com/contacts/44009009/record/0-1/18101) | Confirmed | Qualified |
+| Cheli Paul | [pcheli1118@aol.com](https://app.hubspot.com/contacts/44009009/record/0-1/194674716035) | Confirmed | Qualified |
+| Schwigen Randy | [Randy Schwigen](https://app.hubspot.com/contacts/44009009/record/0-1/203240331357) | Confirmed | Attempting to Contact |
+| Mcmanus Therese | [Jose Hernandez](https://app.hubspot.com/contacts/44009009/record/0-1/63536) | Likely | Qualified |
+| Ochoa Jerman | [jundochoa1959@gmail.com (JJC Trucking Inc.)](https://app.hubspot.com/contacts/44009009/record/0-1/216258108231) | Likely | Qualified |
+| Bickett Tyler | [Tyler Wood](https://app.hubspot.com/contacts/44009009/record/0-1/241310851623) | Likely | Qualified |
 
-- **No match found:** the other 84 callers, including Mccready Trucki, Martin Matthew and Denver Findley.
+**Possible matches for the rep to confirm (still on the flag list)**
+
+| Caller record | Possible contact |
+|---|---|
+| Gutierrez Cesar | [Eric Ituarte](https://app.hubspot.com/contacts/44009009/record/0-1/231460193436) |
+| Arroyo Ysidro | [Fidel Arroyo](https://app.hubspot.com/contacts/44009009/record/0-1/91838335034) |
+| James Miller (Austin Miller) | [Trey Hughes, B and R](https://app.hubspot.com/contacts/44009009/record/0-1/92011789630) |
+| Bryan Ronny (Logan) | [Logan Douglas](https://app.hubspot.com/contacts/44009009/record/0-1/243421902852) |
+| Melgoza Rogelio | [Rogelio Ramirez Cabrera](https://app.hubspot.com/contacts/44009009/record/0-1/238788429356) |
+| Lopez Arturo | [Arturo Ramos](https://app.hubspot.com/contacts/44009009/record/0-1/101246627425) |
+| Green James | [James Mize](https://app.hubspot.com/contacts/44009009/record/0-1/115892094871) |
+| Clay Edward (Eddie) | [Eddie Offutt](https://app.hubspot.com/contacts/44009009/record/0-1/215051407524) |
+
+- **Tennison Ronnie:** has a [second contact](https://app.hubspot.com/contacts/44009009/record/0-1/219656885597), but it has no owner, status or activity. Counted in the 49.
+- **Limits:** calls from January to October 2026 only. Texts and calls from reps' own phones do not show in HubSpot.
 
 ## Rules used
 - **Review lists (Allie, 2026-12-22):** only include contacts with a real person or business name in HubSpot. Leave out "Wireless Caller", city/state and phone carrier names, even when the caller gave a name on the call.
