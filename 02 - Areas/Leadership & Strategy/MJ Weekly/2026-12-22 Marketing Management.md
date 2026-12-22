@@ -50,10 +50,11 @@ tags: [hubspot, sales-pro-seat, parts, drake, sequences, trademark, brand, uptim
 - Q1, with the GEO partner: search titles/descriptions and overlapping pages; Cultivate asked to keep an eye on Search Console as part of monthly hours
 - Explainer for all 24 issues: [Website SEO issues explained](https://claude.ai/artifact/HF36wFozLh6JSZdDnaR4ib) · full list: [[01 - Projects/Active/Website GA4 & CRO/2026-12-17 Website SEO Issues for Cultivate — Compiled from Partner Audits|SEO Issues for Cultivate]]
 
-### AI Crawler Block Update (Mark, 12/21)
+### AI Crawler Block Update (Mark, 12/22)
 - The blocks were July bot rules at Nexcess (our host), not Cloudflare. Cultivate removed two; Nexcess turned off the rest
-- ChatGPT, Perplexity and Claude crawlers now load the site. OpenAI's search crawler (OAI-SearchBot) was cleared 12/21 and passed Mark's retests of the homepage, robots.txt and sitemap
-- Still blocked at the host: some Bing requests, older Chrome versions and Meta's crawler. Mark followed up on the Nexcess ticket
+- ChatGPT, Perplexity and Claude crawlers now load the site. OpenAI's search crawler (OAI-SearchBot) was cleared 12/21, and Cloudflare logged it visiting rental inventory and several trailer pages overnight
+- Still blocked at the host: Bing (still 403 in Mark's 12/22 checks), older Chrome versions and Meta's crawler. Still open with Nexcess
+- Mark is traveling over the holiday; urgent issues go to him by text or to Chris Pierik at Cultivate
 - 12/18 site slowdown: bots hit the inventory filters about 81,000 times in 39 minutes and maxed out the server. Cultivate added a Cloudflare rule that checks those requests before they reach the server; verified search and AI crawlers are exempt
 
 ### Indexing Fixes Done (12/18 to 12/21)
