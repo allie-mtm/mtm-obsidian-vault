@@ -28,3 +28,5 @@ Hub for MTM's **annual strategic-planning cycle**. This is a recurring exercise 
 
 ## Related
 - [[02 - Areas/Leadership & Strategy/MJ Weekly/2026-09-22 Marketing Management|2026-09-22 Marketing Management (MJ Weekly)]]
+
+- [[2026-12-22 HubSpot 2027 Budget]]: HubSpot budget by month
