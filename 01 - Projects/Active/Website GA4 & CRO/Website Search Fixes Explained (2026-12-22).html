@@ -124,8 +124,7 @@ footer .tag{font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#
 <div class="hgrid">
 <div>
 <h1>Website search fixes, explained</h1>
-<p class="lede">ChatGPT, Claude and Perplexity can read mtmtrailers.com again. Google now sees one homepage, a sitemap of only trailers for sale, and far fewer junk filter addresses. Bing and Meta are still blocked at the web host. The sitemap was approved Dec 22, and Mark is waiting on four more replies from us.</p>
-<p>Cultivate's work from Dec 17 to Dec 22, 2026, from Mark Wierda's emails and his Dec 21 working notes.</p>
+<p class="lede">ChatGPT, Claude and Perplexity can read mtmtrailers.com again. Google now sees one homepage, a sitemap of only trailers for sale, and far fewer junk filter addresses. Bing and Meta are still blocked at the web host. The sitemap was approved Dec 22.</p>
 <div class="verdict">
 <div><b>6 of 8</b><span>crawler types now get through</span></div>
 <div><b>4</b><span>of 24 audit issues fixed, 10 more under way or next up</span></div>
@@ -149,7 +148,6 @@ footer .tag{font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#
 <section class="band" id="numbers">
 <div class="wrap">
 <h2>Before and after</h2>
-<p>The numbers to lead with. "Before" figures are from your Dec 17 email (Straight North's Search Console review) unless noted.</p>
 <div class="nums" id="nums"></div>
 </div>
 </section>
@@ -254,7 +252,7 @@ qa:[['Why did this happen?','Rules were added at the host in July to stop bots t
 
 {t:'The Dec 18 slowdown: a bot flood, now stopped at the gate',st:['p-fix','Fixed Dec 19'],
 say:'A bot hammered the inventory pages on the 18th. Cloudflare now screens that pattern before it reaches the server, and real crawlers are exempt.',
-pts:['About 81,000 filtered inventory requests hit the site in under 40 minutes, all the same six-filter pattern. That\'s a scraper copying inventory, not buyers.','The server maxed out its 25 workers, and pages took about a minute to load for staff and Brian Anderson.','Mark\'s read: the July host rules had been holding this traffic back, so loosening them let it in.','Dec 19: a Cloudflare rule now runs a quick browser check on that six-filter pattern before it reaches the server. Verified crawlers like Googlebot are exempt, and normal filtering passed.','That\'s the balance asked for on Dec 18: stop junk at Cloudflare, let real crawlers through, no return to the broad July rules.'],
+pts:['About 81,000 filtered inventory requests hit the site in under 40 minutes, all the same six-filter pattern. That\'s a scraper copying inventory, not buyers.','The server maxed out its 25 workers, and pages took about a minute to load, in the office and off-site.','Mark\'s read: the July host rules had been holding this traffic back, so loosening them let it in.','Dec 19: a Cloudflare rule now runs a quick browser check on that six-filter pattern before it reaches the server. Verified crawlers like Googlebot are exempt, and normal filtering passed.','That\'s the balance asked for on Dec 18: stop junk at Cloudflare, let real crawlers through, no return to the broad July rules.'],
 qa:[['Will customers see a "verify you\'re human" screen?','Only someone stacking six filters at once on the sales inventory page, and even then it\'s usually automatic. Normal browsing passed Mark\'s tests.'],['Could it be one of us using AI tools?','No. About 35 requests a second in one repeated pattern is a scraper. A person, or an AI assistant reading pages for them, makes a handful of requests.'],['Could it happen again?','A different pattern could. The fix targets this one. Confirming who receives Nexcess\'s autoscaling alerts would give us an early warning.']]},
 
 {t:'One homepage instead of four',st:['p-fix','Fixed Dec 21'],

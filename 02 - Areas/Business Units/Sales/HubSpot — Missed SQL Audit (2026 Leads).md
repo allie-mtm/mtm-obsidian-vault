@@ -89,7 +89,7 @@ Review it in the **Dec 22 2026 Audit** tab of the review sheet (114 rows). Allie
 - **Still to review:** 104 rows.
 
 ### Cross-check against HubSpot contacts and quotes 2026-12-22
-98 CallRail callers checked against contacts and quotes created before and after each call. Verdicts are in column R of the review tab. The callers to raise are on the [Leadership Flag List tab](https://docs.google.com/spreadsheets/d/1BXBPIzwYLSASNRDk8SsAbYGeUDuGvUawWy2FhzZKcsI/edit#gid=9120804).
+98 CallRail callers checked against contacts and quotes created before and after each call. Whether each caller matches another HubSpot contact is in column H of the review tab, with the contact, reason and link in I to K (21 have a match or possible match, 77 have none). The callers to raise are on the [Leadership Flag List tab](https://docs.google.com/spreadsheets/d/1BXBPIzwYLSASNRDk8SsAbYGeUDuGvUawWy2FhzZKcsI/edit#gid=9120804).
 
 | Verdict | Callers |
 |---|---|
@@ -129,6 +129,39 @@ Review it in the **Dec 22 2026 Audit** tab of the review sheet (114 rows). Allie
 
 - **Tennison Ronnie:** has a [second contact](https://app.hubspot.com/contacts/44009009/record/0-1/219656885597), but it has no owner, status or activity. Counted in the 49.
 - **Limits:** calls from January to October 2026 only. Texts and calls from reps' own phones do not show in HubSpot.
+
+### New trailer callers in 2026 (list built 2026-12-22)
+Every 2026 caller with a real new trailer inquiry, whether or not anyone is working it: [New Trailer Calls 2026 tab](https://docs.google.com/spreadsheets/d/1BXBPIzwYLSASNRDk8SsAbYGeUDuGvUawWy2FhzZKcsI/edit#gid=1589787484). Talking points for leadership: [Leadership Brainstorm tab](https://docs.google.com/spreadsheets/d/1BXBPIzwYLSASNRDk8SsAbYGeUDuGvUawWy2FhzZKcsI/edit#gid=906373927).
+
+| Where it stands | Callers |
+|---|---|
+| Bought or signed order | 44 |
+| Open quote | 26 |
+| Quoted, closed lost | 158 |
+| Contact assigned, no new trailer quote found | 13 |
+| Call record only | 23 |
+| **Total** | **264** |
+
+- **Leadership framing:** a brainstorm about solutions, never "sales is letting leads slip".
+- **Left off:** used, rental, parts and service, and dump body calls.
+- **Counted without a full conversation:** 36 short calls passed to another new trailer rep, and 65 short or untranscribed calls with a new trailer quote on file.
+- **Separate records:** 68 callers have a call record apart from the contact the rep works from.
+- **Not listed:** about 10 more new trailer callers whose record has no usable name.
+- **Transcripts end October 30.** Later calls are listed only when a quote was found.
+
+**November and December calls to listen to (2+ minutes, no quote found)**
+
+| Name on record | Date | Length |
+|---|---|---|
+| Booker Foundati | 11/3 | 5m50 |
+| Hansellogistics | 11/4 | 6m40 |
+| Rich | 11/4 | 14m35 |
+| Thomas Stockton | 11/10 | 6m44 |
+| Matthew Waldrep | 11/19 | 4m34 |
+| Johnathon Frink | 12/3 | 4m22 |
+| Chuck Allen | 12/7 | 2m56 |
+| Sublett Zach | 12/11 | 7m02 |
+| Coffel Don | 12/21 | 2m22 |
 
 ## Rules used
 - **Review lists (Allie, 2026-12-22):** only include contacts with a real person or business name in HubSpot. Leave out "Wireless Caller", city/state and phone carrier names, even when the caller gave a name on the call.
