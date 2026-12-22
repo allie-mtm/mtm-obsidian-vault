@@ -48,6 +48,7 @@ tags: [hubspot, sales-pro-seat, parts, drake, sequences, trademark, brand, uptim
 - Top priority: AI tools blocked from the site (homepage, robots.txt and sitemap all returned 403 on 12/17); asked to resolve before the holidays
 - Also sent: indexing fixes (duplicate http/https homepage, sitemap never submitted, rules for filter URLs and sold listings), schema, Spanish pages, 4D duplicate pages, steel page headlines, mobile speed
 - Q1, with the GEO partner: search titles/descriptions and overlapping pages; Cultivate asked to keep an eye on Search Console as part of monthly hours
+- Study guide on Cultivate's Dec 17–22 fixes, with status on all 24 issues: [Website search fixes explained](https://claude.ai/artifact/7CKWUJ3yaYg5cWinR2uteu)
 - Explainer for all 24 issues: [Website SEO issues explained](https://claude.ai/artifact/HF36wFozLh6JSZdDnaR4ib) · full list: [[01 - Projects/Active/Website GA4 & CRO/2026-12-17 Website SEO Issues for Cultivate — Compiled from Partner Audits|SEO Issues for Cultivate]]
 
 ### AI Crawler Block Update (Mark, 12/22)
