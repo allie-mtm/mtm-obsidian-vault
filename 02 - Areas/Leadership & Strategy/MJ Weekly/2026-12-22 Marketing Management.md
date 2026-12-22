@@ -42,6 +42,7 @@ tags: [hubspot, sales-pro-seat, parts, drake, sequences, trademark, brand, uptim
 - ® decals can be ordered now but not applied until the certificates arrive
 	- Just order a bunch of  ®  decals to manually add and then update our vendor with logo files that include ® ?
 
+Action: set up call with attornery to cover heavy equipment trailers second week of january
 
 ## Website SEO Issues Sent to Cultivate
 
@@ -63,6 +64,7 @@ tags: [hubspot, sales-pro-seat, parts, drake, sequences, trademark, brand, uptim
 - Sales sitemap lists only trailers for sale (219 listings down to 48). Sold pages stay up with a Sold badge and links to available trailers and a quote request
 - Inventory filters: no extra redirects, one address per search, and filtered pages point Google to the main inventory page
 - Next from Cultivate: schema (organization info, Product fields sent for review first), Spanish homepage language fix, 4D page plan, model names as steel page headings, mobile speed, and descriptions for 9 pages missing them (including the steel, aluminum and equipment overview pages)
+	- Ask Eduardo about how Spanish speaking customers type and search for trailers on google
 
 ### Open Items with Mark
 - Sitemap approved 12/22; Mark is submitting it to Google and Bing
