@@ -49,8 +49,8 @@ tags: [hubspot, sales-pro-seat, parts, drake, sequences, trademark, brand, uptim
 - Top priority: AI tools blocked from the site (homepage, robots.txt and sitemap all returned 403 on 12/17); asked to resolve before the holidays
 - Also sent: indexing fixes (duplicate http/https homepage, sitemap never submitted, rules for filter URLs and sold listings), schema, Spanish pages, 4D duplicate pages, steel page headlines, mobile speed
 - Q1, with the GEO partner: search titles/descriptions and overlapping pages; Cultivate asked to keep an eye on Search Console as part of monthly hours
-- Study guide on Cultivate's Dec 17–22 fixes, with status on all 24 issues: [Website search fixes explained](https://claude.ai/artifact/7CKWUJ3yaYg5cWinR2uteu)
-- Explainer for all 24 issues: [Website SEO issues explained](https://claude.ai/artifact/HF36wFozLh6JSZdDnaR4ib) · full list: [[01 - Projects/Active/Website GA4 & CRO/2026-12-17 Website SEO Issues for Cultivate — Compiled from Partner Audits|SEO Issues for Cultivate]]
+- Cultivate's Dec 17–22 fixes, with status on all 24 issues: [Website search fixes explained](https://claude.ai/artifact/7CKWUJ3yaYg5cWinR2uteu)
+	- Explainer for all 24 issues: [Website SEO issues explained](https://claude.ai/artifact/HF36wFozLh6JSZdDnaR4ib) · full list: [[01 - Projects/Active/Website GA4 & CRO/2026-12-17 Website SEO Issues for Cultivate — Compiled from Partner Audits|SEO Issues for Cultivate]]
 
 ### AI Crawler Block Update (Mark, 12/22)
 - The blocks were July bot rules at Nexcess (our host), not Cloudflare. Cultivate removed two; Nexcess turned off the rest
@@ -70,6 +70,19 @@ tags: [hubspot, sales-pro-seat, parts, drake, sequences, trademark, brand, uptim
 - Send him the 21 broken URLs and the two pages splitting "end dump trailer"
 - Spot-check recent paid inquiries in HubSpot for the right source and campaign after the filter changes (or reactivate his HubSpot login)
 
+## Phone Leads That Stay as Caller ID Records
+- Calls to our tracked numbers drop into HubSpot automatically under the caller ID name, which often isn't the caller's real name. Someone still has to turn that record into a working contact
+- 60 callers from January to October 2026 asked about a new, used or rental trailer, but their record still has no owner, lead status or quote
+	- 49 were real sales or rental conversations. 11 were short calls where the caller was given another rep's number
+	- Example: a hauling company asked for a quote on a 28' tri-axle or quad, in stock, and got prices over the phone
+- Up to 8 of the 60 may already be in HubSpot under another name. Texts and calls from reps' own phones don't show, so some may have been followed up
+- Phone leads do buy: of 264 new trailer callers found in 2026, 44 bought or signed an order
+- To talk through: what's the easiest way to get a caller's name, an owner and a next step into HubSpot while the call is fresh?
+- Call list: [Leadership Flag List](https://docs.google.com/spreadsheets/d/1BXBPIzwYLSASNRDk8SsAbYGeUDuGvUawWy2FhzZKcsI/edit#gid=9120804)
+
+
+## V261
+- trailer specs requests stalled, 
 ## Evergreen Leasing Creative for After the Promo
 - New leasing ads to replace the July 2026 leasing videos and carousel, which are worn out
 - Goes live after the holidays, once Christmas Came Early ends
