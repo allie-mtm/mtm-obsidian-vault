@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Website search fixes explained</title>
-<meta name="claude:search" content="A study guide that explains a round of website fixes for search engines and AI tools on a trailer manufacturer's site: crawler blocks, a bot traffic spike, redirects, the sitemap, inventory filter links and what comes next. Each topic covers what it is in plain words, what changed, why it matters, industry background, a one-line talking point and likely questions. Includes a 24-issue status tracker, glossary and flip-card self-check.">
+<meta name="claude:search" content="A study guide that explains a round of website fixes for search engines and AI tools on a trailer manufacturer's site: crawler blocks, a bot traffic spike, redirects, the sitemap, inventory filter links and what comes next. Each topic has a one-line headline, talking points and likely questions. Includes a 24-issue status tracker and glossary.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -257,7 +257,7 @@ qa:[['Could this break our ads or lead tracking?','Mark tested Google Ads, HubSp
 
 {t:'Sitemap and sold listings: point Google at what\'s for sale',st:['p-prog','Approved Dec 22'],
 say:'The sitemap now lists only trailers for sale, 48 instead of 219, and updates itself when one sells. I approved it Dec 22 and Mark is submitting it to Google and Bing.',
-pts:['A sitemap is the list of pages we hand Google and Bing as the ones that matter.','It listed 219 trailers, mostly sold, and had never been submitted. 67 sold pages showed in Search Console as soft 404s: empty pages that still tell Google "OK".','Since Dec 19 it lists only trailers marked Active and Available: 48 at release. A trailer drops off when it sells and comes back if relisted.','Sold pages stay live with photos, specs, a Sold badge, and links to live inventory and a quote request.','Dec 22: approved the submission and asked Mark for the best practice on removing old stock, so the team follows one consistent process. Waiting on his answer.','On our side: nine archived trailers still show "Available", and trailer T168 has two listings.'],
+pts:['A sitemap is the list of pages we hand Google and Bing as the ones that matter.','It listed 219 trailers, mostly sold, and had never been submitted. 67 sold pages showed in Search Console as soft 404s: empty pages that still tell Google "OK".','Since Dec 19 it lists only trailers marked Active and Available: 48 at release. A trailer drops off when it sells and comes back if relisted.','Sold pages stay live with photos, specs, a Sold badge, and links to live inventory and a quote request.','Dec 22: approved the submission and asked Mark for the best practice on removing old stock, so the team follows one consistent process. Waiting on his answer.'],
 qa:[['Why is a smaller sitemap better?','It tells Google exactly which pages matter. Sold pages are still live for anyone with an old link; they just aren\'t what we\'re asking Google to prioritize.'],['Why not just delete sold trailers?','Google accepts a removed page or a redirect to a similar trailer, but sending everything to the homepage counts against us. Mark\'s answer on best practice will set our process.']]},
 
 {t:'Inventory filters: one address per search',st:['p-fix','Fixed Dec 18–19'],
@@ -287,9 +287,6 @@ ${x.qa&&x.qa.length?`<div class="qwrap"><h4>Likely questions</h4>${x.qa.map(([q,
 </article>`).join('');
 
 const OURS=[
-['Homepage warranty line: fixed Dec 22','It said seven years on every trailer. It now reads 5-year warranty, with 7 years exclusive to 2027 models.','Done'],
-['Nine archived trailers still show "Available" on their pages','They\'re out of the sitemap but could still mislead a buyer who lands on one.','MTM (stock check)'],
-['Trailer T168 has two listings','Two pages for one sold trailer. Keep the "-29" version, which has the fuller gallery.','MTM to decide, Cultivate to redirect'],
 ['"Available Inventory" buttons on Quarter Frame and Scrap & Demo filter by New or Used, not by availability','Sold trailers can appear when a buyer clicks "Available".','Cultivate (button links)'],
 ['Who receives Nexcess\'s autoscaling alert emails','Early warning if another bot spike hits.','MTM to confirm with Mark'],
 ['Old HubSpot landing pages showing as 404 in Google (issue B9)','Set redirects in HubSpot to live pages.','MTM (HubSpot)']
@@ -313,7 +310,7 @@ const I=[
 ['B2','Sitemap never submitted to Google or Bing','prog','The sitemap is the list of pages we want found. It was built but never handed to Google or Bing.','Cleaned up Dec 19 to 48 trailers for sale. Approved Dec 22.','Mark submits it in Search Console and Bing.'],
 ['B3','Only a few hundred pages indexed','prog','Google had found about 66,000 addresses but kept 281, mostly because of redirects and duplicates.','B1, B4 and B5 fixes address the main causes.','Watch Search Console over the next 4–8 weeks.'],
 ['B4','Inventory filters create endless addresses','fix','Every filter combination made a new address for Google to crawl.','Dec 18–19: one address per search, no extra redirect, canonical tag pointing to the main inventory page.','If filters still eat crawl time in a month or two, add robots.txt rules.'],
-['B5','Sold trailers leave soft 404 pages','prog','Empty sold listings told Google "OK", which Google calls a soft 404.','Sold pages now keep photos and specs with a Sold badge and links to live inventory, and they\'re out of the sitemap.','Nine archived trailers still show "Available"; T168 has two pages. Waiting on Mark\'s best practice for removing old stock.'],
+['B5','Sold trailers leave soft 404 pages','prog','Empty sold listings told Google "OK", which Google calls a soft 404.','Sold pages now keep photos and specs with a Sold badge and links to live inventory, and they\'re out of the sitemap.','Waiting on Mark\'s best practice for removing old stock.'],
 ['B6','Server errors, broken links and redirect chains','us','Pages that failed to load, dead links and links that bounce through old addresses.','Filter fixes address most server errors (nine of the first ten were filter pages).','Send Mark the 21 broken URLs.'],
 ['B7','Terms pages soak up search visibility','no','Terms pages appear in Google far more than they get clicked.','Not in Mark\'s update.','A noindex checkbox in Yoast on each page.'],
 ['B8','An expired promo page is still in Google','no','An old promotion still shows in search results.','Not in Mark\'s update.','Get the address from Seer, then noindex or redirect it.'],

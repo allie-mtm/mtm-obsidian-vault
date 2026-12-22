@@ -75,10 +75,9 @@ tags: [hubspot, sales-pro-seat, parts, drake, sequences, trademark, brand, uptim
 - 60 callers from January to October 2026 asked about a new, used or rental trailer, but their record still has no owner, lead status or quote
 	- 49 were real sales or rental conversations. 11 were short calls where the caller was given another rep's number
 	- Example: a hauling company asked for a quote on a 28' tri-axle or quad, in stock, and got prices over the phone
-- Up to 8 of the 60 may already be in HubSpot under another name. Texts and calls from reps' own phones don't show, so some may have been followed up
-- Phone leads do buy: of 264 new trailer callers found in 2026, 44 bought or signed an order
+- Only about 8 of this 60 already in HubSpot under another name. 
 - To talk through: what's the easiest way to get a caller's name, an owner and a next step into HubSpot while the call is fresh?
-- Call list: [Leadership Flag List](https://docs.google.com/spreadsheets/d/1BXBPIzwYLSASNRDk8SsAbYGeUDuGvUawWy2FhzZKcsI/edit#gid=9120804)
+- Call list: [Flag List](https://docs.google.com/spreadsheets/d/1BXBPIzwYLSASNRDk8SsAbYGeUDuGvUawWy2FhzZKcsI/edit#gid=9120804)
 
 
 ## V261
