@@ -105,3 +105,17 @@ Buyers don't say "dump trailer." They say:
 - This can be **automated** like the other MTM jobs (a recurring pull → vault Phrase Bank append). Ask Claude to build it.
 
 *Next actions for Allie: (1) have HubSpot admin flip on all-rep + inbound transcription; (2) decide whether to stand up the monthly auto-miner.*
+
+## CallRail inbound transcripts
+
+- **Location:** `~/Desktop/CallRail Transcripts/` (one file per month)
+- **Coverage:** April 2025 to December 22, 2026
+- **Scope:** MTM Trailers calls only, 30 seconds and longer
+
+| Month | Calls transcribed |
+|---|---|
+| November 2026 | 110 |
+| December 2026 (through Dec 22) | 84 |
+
+- **Not recorded in CallRail:** Website pool (live since September 18, 2026) and MTM - Rentals & Used
+- **Answered calls with no audio, Nov 1 to Dec 22, 2026:** 207

@@ -172,3 +172,42 @@ The evidence rules are the same as on 10/29 (see the memory note *hubspot-missed
 - **Excluded:** unidentified callers (city/state or "N/A" names, which Allie rejected in October), lenders, vendors and partners, Steve Swearingen's and Angel Ward's service, parts and finance contacts, and any row already reviewed in October.
 
 **Scripts:** `~/mtm-missed-connected/dec2026/` (`score2.py`, `build_rows.py`; the raw HubSpot pulls are in `raw/`).
+
+## 2026-12-22 call-back list for Brian Anderson
+
+MJ asked for a list Brian can call from, by rep and most recent call first.
+
+**Sheet:** [Customer Call-Back List - December 2026](https://docs.google.com/spreadsheets/d/1Ta2nvVFOMhpu_CBruBeCiAVk_HtWumXB8IvnfjfbAv4/edit). Allie sends it to Brian. Nothing was changed in HubSpot.
+
+| What | Count |
+|---|---|
+| Callers with a conversation or short handoff (Call List tab) | 142 |
+| Voicemails asking for a call back (Voicemails tab) | 15 |
+| Total callers | 157 |
+| From the existing Flag List tab | 60 |
+| Added from the transcripts | 97 |
+| Added callers whose last call was in Nov or Dec | 26 |
+| Added callers with no HubSpot contact of their own | 54 |
+
+- **Checked against:** HubSpot contacts and 2026 quotes, by phone, name, company and email. Callers a rep is already working were left off.
+- **Second numbers matter:** two callers were matched only through another phone or email given on the call.
+- **Not covered:** the Website pool and MTM - Rentals & Used lines are not recorded, and reps' personal phones and texts are not visible.
+- **Flag List tab:** the Call Date column no longer lines up with the callers. The call-back list uses dates from the call log.
+
+### Why 54 callers have no HubSpot contact
+
+Checked live 12/22 by phone, mobile, CallRail email and company phone. There is no "Wireless Caller" or city-name record for them either.
+
+New 2026 callers who reached MTM on one line only, and how many got a CallRail contact in HubSpot within a day:
+
+| CallRail line | Jan to May | June to Dec 22 |
+|---|---|---|
+| MTM Website | 55 of 205 | 0 of 166 |
+| Website pool (calls start in Sept) | none | 0 of 103 |
+| Eduardo - Marketing | 2 of 2 | 0 of 49 |
+| Carl - Marketing | 3 of 5 | 0 of 20 |
+| Bryan Byers - Marketing | 8 of 8 | 0 of 15 |
+| MTM East Coast - Paid | 5 of 8 | 0 of 24 |
+| MTM Facebook (for comparison) | 256 of 269 | 45 of 76 |
+
+- **Cause:** not confirmed. The CallRail to HubSpot connection settings for these lines need a look.
