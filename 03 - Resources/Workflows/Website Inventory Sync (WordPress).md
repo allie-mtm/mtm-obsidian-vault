@@ -179,7 +179,26 @@ Aluminum units can include `Polished Bulkhead, Galvanized Suspension`, `No Liner
 ### 2026-12-22 (rental statuses)
 - **Rental list:** `Rentals Inventory 20261222.xlsx` in Downloads (11 available units). Rentals live in WordPress under **Dump Trailer Rentals** (post type `trailers-for-rent`); status is Available or Rented.
 - **Changed:** T163 (post 4705) from Available to Rented. It is not on the available list.
-- **Already correct (Available):** R329, S099, S338, T067, T158, T357, TR178.
+- **Already correct (Available):** R329, S099, S338, T067, T158, TR178.
 - **On the list, not on the website:** SR016, BR009, T130, T247. BR009 is a Lo Riser, so it belongs in Equipment Trailer Rentals, which is empty.
-- **Open:** TS191 (post 3864) shows Available but is not on the list. It was also missing from the full 11-24 export, so its absence does not prove it is rented. Left as is until Allie confirms.
-- **Open:** T357 is on the available list, but its notes say out of service for the axle recall. Left Available.
+- **TS191 (post 3864):** Available to Rented. Allie confirmed it is rented. It is missing from the Acumatica exports, so check it by hand each time.
+- **T357 (post 5144):** Available to Rented. It is still out of service (axle recall), and Rented is the only not-available status. Flip it back when it returns to service.
+- **T130 and T247:** no meeting note, transcript or email found says either was totaled or damaged. Christine's 7/4 email said both were ready to list online.
+- **Rental drafts created (Allie reviews and publishes):**
+  - T130: post **5176**, "23' Half Round | Quarter Frame | 2026 MTM", Illinois, 6 photos.
+  - TR247 (T247 in the export and in Drive): post **5183**, "23' Flat Floor | Quarter Frame | 2026 MTM", Mississippi, 4 photos.
+- **Rental term IDs:** Status Available `110`, Rented `111`. Location Illinois `113`, Mississippi `117`. Material, frame and length use the same IDs as inventory.
+- **Published by Allie 12/22:** T130 and TR247.
+- **Full fleet review (32-unit export vs all listings), fixed live:**
+  - TR178 and R330: location changed from Rhode Island to Mississippi
+  - S099: tub shape changed to Half Round
+  - VR187: length 226 changed to 26
+  - R076: length 38 changed to 40
+  - R055: axles changed to Quad-Axle
+  - S253: year and title changed to 2025
+  - TR360: gate changed to High Lift (Air)
+  - S264: archived (10/27 rental meeting: remove from inventory)
+- **SR016:** post **5188**, published by Allie 12/22, "23' Half Round | Quarter Frame | 2025 MTM", Illinois, 3 photos. Photos and build sheet are in Drive under `S016` (VIN matches). Width and gate hinge left blank (not on the build sheet).
+- **Still missing:** T263 (rented, photos not tagged `-web`) and BR009 (no photos).
+- **Location mismatches:** TS191 shows Rhode Island, export says Kewanee (fix pending Allie's OK). R055 is at Manfredi's in Wingdale, NY; the site has no New York location.
+- **The full fleet export is the source of truth** for rental status and location, even when the renter name is blank.

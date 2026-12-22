@@ -59,7 +59,7 @@ Build sheets are in the shared drive "Trailer Pictures" → New Trailers (by Uni
   - RB = Half Round, EL = Flat Bottom; aluminum units are Aluminum Box (S294 is Aluminum Flat Bottom per its listing).
   - Hybrids call out frame material: TS191 is a 34' Flat Bottom on an Aluminum Full Frame, TR473 a 24' Aluminum Box on a Steel Quarter Frame.
 - **Photos:** website main photo, except these from the unit's Drive folder: R076, R329, R370 (0.jpg), VR187 (065452) and R383 (IMG_9106). VR187 stays labeled VR187.
-- **Not on the website (no card):** BR009 and SR016 (no photos yet), plus T130, T247, T263, T357 (totaled or returned with issues).
+- **Not on the website (no card):** BR009 and SR016 (no photos yet), plus T130, T247, T263, T357 (reason not confirmed; no record found of T130 or T247 being totaled or damaged, checked 2026-12-22. T357 is out of service for an axle recall).
 - **Template kit for resizing:** `~/mtm-rental-cards/` (README inside). Next step: resize to 4:5, 9:16 and 1.91:1.
 - **Resized 2026-11-24 (final, v4):** 4:5 and 9:16 versions of all 26 are in [4x5 Portrait (1080x1350) - v4](https://drive.google.com/drive/folders/19bCJBZMj6Z-zslEQ-gGtekPDOVLqMip5) and [9x16 Stories-Reels (1080x1920) - v4](https://drive.google.com/drive/folders/1gmHHqWZo80HwriuGiYyHiU4YZNUWjRX3), inside Website Rentals - New Design (since reorganized by region, see below). The earlier rejected size folders are in Drive trash.
   - Each photo was extended to a taller frame with Adobe Firefly "Expand image" (no blur fill, no top gradient). Every trailer is centered between the RENT ME! tag and the info block.
