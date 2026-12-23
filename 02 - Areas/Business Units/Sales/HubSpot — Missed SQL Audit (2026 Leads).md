@@ -226,16 +226,29 @@ New 2026 callers who reached MTM on one line only, and how many got a CallRail c
 | First-time callers since May 26 with no call logged in HubSpot | Count |
 |---|---|
 | Total | 724 |
-| Got a CallRail contact anyway | 2 |
-| Got a contact another way (form, rep or other) | 178 |
-| No new contact created | 544 |
+| Not in HubSpot at all (December 23 backup) | 445 |
+| Already a contact before the call | 145 |
+| Contact created the same day or later | 134 |
 
-- **The 544 is not a count of people missing from HubSpot.** Some were already contacts from before May 26. In a check of 14 recent answered calls of 90 seconds or more, 6 were already in HubSpot and 8 were not
-- **All other lines together:** 333 of 456 first-time callers
-- **Cause:** not confirmed. Checked December 23 with nothing changed:
-  - CallRail is active, on the right HubSpot account, and set to "Create a new contact when no contact is found"
-  - Inbound calls, outbound calls and texts are all switched on, and there are no call filters
-  - HubSpot shows CallRail as connected, and the CallRail contact fields checked are plain text
-  - ReCAPTCHA is off on CallRail's HubSpot form (Call Tracking Email). HubSpot bot filtering is on, with 0 spam submissions. Last submission: September 9, 2026
-  - HubSpot lists two extra CallRail permissions that need re-authentication (workflows, meeting links). No link to the break is shown
-- **Next step:** CallRail support, with the date and time above
+- Of the 445, 208 were answered calls of 60 seconds or more
+
+### Cause: a CallRail integration filter
+CallRail > Integrations > Integration filters > MTM Trailers > Calls tab. The "All other integrations" row, which covers HubSpot, only sends:
+- 9 chosen numbers (MTM Chicago Area plus 8 more)
+- First-time callers
+- Calls longer than 30 seconds
+
+| First-time calls over 30 seconds since May 26 | Reached HubSpot |
+|---|---|
+| Lines that still sync | 330 of 336 |
+| Website, Website pool, East Coast - Paid, Rentals & Used, 4D, Eduardo, Carl and Bryan Byers' Marketing lines | 0 of 498 |
+
+- **Not visible yet:** the full list of 9 numbers, and who set the filter. The calls changed on May 26 at about 10:40 am
+- **Website pool history:** MJ deleted the original pool ("MTM Website") on September 15, 2026 because a customer's lienholder needed a static website number. Allie set up the new 20-number pool ("Website pool") on September 18, after Patty confirmed the deal had funded
+- **The deletion did not start the problem:** MTM Website calls stopped syncing normally on May 26, almost 4 months earlier
+- **Newer lines:** Eduardo, Carl, Bryan Byers, East Coast - Paid and Rentals & Used calls all start after Allie joined in March 2025. Their calls did sync before May 26. 4D calls start December 4, 2026
+- **Google Ads has its own row:** Website pool, first-time callers, over 30 seconds
+- **Ruled out:** none of the 108 HubSpot workflows deletes contacts or clears emails. From October 23 to December 23, no CallRail contact was deleted and no @call.com email was removed. Workflow 1775094699 only sets @call.com contacts to non-marketing
+- **Fix saved December 23, 2026:** Allie added a separate HubSpot row with all numbers, all calls, any duration, all tags and all lead scores. The "All other integrations" and Google Ads rows are unchanged
+- **Still to confirm:** a new call from a blocked line reaching HubSpot, and a repeat call logging on the existing contact
+- **Past calls:** don't assume the fix brings them in. The 445 may need to be added separately
