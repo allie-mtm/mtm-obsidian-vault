@@ -104,6 +104,7 @@ First sign-in + wrong password · create (minimal, by type name, by checklist la
 - **Confirmed live 2026-11-10:** first card created from request #15 (Merve, list Search), and the Butler "assigned to card" rule posted its Google Chat alert for it.
 
 ## Timeline
+- **2026-12-23:** morning scan fixed (no app deploy): notes from meetings more than 14 days old are skipped, so vault cleanups no longer bring back old asks. Details: [[desk-scan]].
 - **2026-11-13: v9** built (live by 2026-12-18): drag a card from one Board column to another to change its status. Dropping on Waiting on someone or Parked ideas opens a popup for who / revisit month, with Skip. Needs info is not a drop target because the desk fills it automatically. Computer only; the phone board is unchanged. No database change. Tested with real drags in a local preview copy.
 - **2026-11-10: v8** built (awaiting deploy): Send to Trello. Tested in the local preview against a stand-in Trello, including one real Claude-written brief. **Deployed 2026-11-10**; Allie created her first real Trello card from the desk the same day. The Claude-written brief path has not run against the real board yet (Allie has not tried it as of 2026-11-10).
 - **2026-11-10: v7** deployed: every Delete button (request, login, access key, request type) failed with "JSON only"; fixed. Voice sorter switched on (weekdays hourly) and added to [[health-check]].

@@ -19,6 +19,11 @@ tags: [automation, launchd, desk, gmail, granola]
 
 ## What it reads (Allie 2026-11-04: "everything and everyone should count")
 - **Meeting notes in the vault:** any note with `type: meeting` or `granola_id` in `01 - Projects`, `02 - Areas`, `_Granola Inbox` that's new or changed since last run. Uses the **scrubbed + verified** vault copies, never raw transcripts. Sections the [[desk-agenda]] job wrote are skipped (already desk items).
+- **14-day limit on notes (added 2026-12-23):** a note is skipped when its *meeting date* is more than 14 days old, even if it was just edited. The date comes from the filename, then the frontmatter, then the file's creation date.
+	- Why: the 12/18 vault audit and 12/21 scrub edited old notes, and the scan sent 35 old asks to Suggestions.
+	- Tradeoff: a new to-do typed into a note older than 14 days is not picked up.
+	- If the job has not run for more than 14 days, it reaches back to its last run. `--days N` also reaches back further.
+	- Setting: `MAX_NOTE_AGE_DAYS` in `scan.py`. Previous version: `scan.v2.bak`.
 - **Gmail:** everything received since last run, inside and outside MTM, minus Promotions/Social tabs. Claude triages by subject/snippet and opens anything that might be an ask.
 - Counts asks from anyone **and Allie's own commitments**.
 - **First run looked back 14 days.**
