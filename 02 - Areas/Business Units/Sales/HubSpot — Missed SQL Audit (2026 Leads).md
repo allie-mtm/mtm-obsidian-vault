@@ -252,7 +252,8 @@ CallRail > Integrations > Integration filters > MTM Trailers > Calls tab. The "A
 - **Fix saved December 23, 2026:** Allie added a separate HubSpot row with all numbers, all calls, any duration, all tags and all lead scores. The "All other integrations" and Google Ads rows are unchanged
 - **Google Analytics 4:** Active since December 23, 2026. It had been Pending because the API secret was blank
 - **Microsoft Ads:** reconnected December 23, 2026 under marketing@mtmbuilt.com, account Midwest Trailer Manufacturing LLC. It had been failing under an old Chicago Martech login
-- **Filter rows still needed:** Google Analytics 4 and Microsoft Ads each need their own row, because they still follow "All other integrations"
+- **Google Analytics 4 filter row:** saved December 23, 2026. All numbers, all calls, any duration
+- **Microsoft Ads filter row:** saved December 23, 2026. Website pool, first-time callers, greater than 30s, same as Google Ads
 - **Confirmed working December 23, 2026:** a new caller at 10:54 am on Website pool, then Eduardo - Marketing. The contact was created within seconds and both calls were logged at 11:01 am, with one contact for the number
 - **Still to confirm:** a repeat call from an older contact logging without a duplicate
 - **Past calls:** don't assume the fix brings them in. The 445 may need to be added separately
