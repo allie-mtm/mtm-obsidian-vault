@@ -1,7 +1,7 @@
 ---
 type: system
 area: Sales / HubSpot
-updated: 2026-12-22
+updated: 2026-12-23
 status: awaiting review
 tags: [hubspot, sql, lead-status, audit]
 ---
@@ -20,6 +20,7 @@ tags: [hubspot, sql, lead-status, audit]
 | 2026-12-08 | All contacts created 1/1/2026 to 12/8/2026 with a blank / New / Attempting / Unable status (1,822), all owners | **Dec 2026 Re-check** tab: 24 rows. **Dec 2026 Unowned Calls** tab: 84 reference-only rows. |
 | 2026-12-21 | Same scope through 12/21, about 1,850 contacts. Focused on activity since 12/7 | 3 clear misses, 2 judgment calls, 5 duplicates. Allie updated 4 leads to Connected \| Qualified the same day. |
 | 2026-12-22 | Contacts created in 2026 only: 1,823 not Qualified, plus 139 Unqualified. Sales, rentals, parts/service and 4D | 10 rep-owned or Unqualified leads to fix, 95 unowned callers with real conversations, 40 weaker callers. 9 set to Connected \| Qualified the same day. |
+| 2026-12-23 | All 2026-created contacts, about 1,955 not Qualified, including Unqualified. November and December call transcripts now included | 21 rows on the **Dec 23 2026 Audit** tab: 1 rep-owned miss, 12 unowned callers, 3 weaker callers, 5 to confirm with the rep. Nothing applied yet. |
 
 ## 2026-12-08 findings
 
@@ -162,6 +163,30 @@ Every 2026 caller with a real new trailer inquiry, whether or not anyone is work
 | Chuck Allen | 12/7 | 2m56 |
 | Sublett Zach | 12/11 | 7m02 |
 | Coffel Don | 12/21 | 2m22 |
+
+## 2026-12-23 findings
+
+Review it in the [Dec 23 2026 Audit tab](https://docs.google.com/spreadsheets/d/1BXBPIzwYLSASNRDk8SsAbYGeUDuGvUawWy2FhzZKcsI/edit#gid=9120806). Only rows that are not on the Dec 22 tab.
+
+| Group | Rows |
+|---|---|
+| Rep-owned miss: [Bertrand Bagley](https://app.hubspot.com/contacts/44009009/record/0-1/270777217067) (Eduardo, Attempting) | 1 |
+| Unowned sales callers with a real conversation | 9 |
+| Unowned parts callers | 3 |
+| Weaker calls sent to Ken's voicemail | 3 |
+| Confirm with the rep | 5 |
+
+- **Sales callers:** 8 of the 9 called in November or December and are also on Brian Anderson's call-back list. The ninth, Raul Cruz, called in February.
+- **Already Qualified under another record:** Johnny McDonald, Andre Redmond, Matt Hollenbeck.
+- **Still to review:** 104 rows on the Dec 22 tab.
+
+**Voicemails with no call back logged in HubSpot (not SQLs)**
+
+| Contact | Date | Asked for |
+|---|---|---|
+| [Nicole Pickett](https://app.hubspot.com/contacts/44009009/record/0-1/254530594343) (Nicole Hughes, Memphis) | 10/12 | 23 to 26 end dump, from an MTM mailing |
+| [Steve Thone](https://app.hubspot.com/contacts/44009009/record/0-1/249268246554) | 9/18 | Dump box |
+| [Calvin Fairley](https://app.hubspot.com/contacts/44009009/record/0-1/217107125933) (Hattiesburg, MS) | 4/27 | 23' to 28' end dump |
 
 ## Rules used
 - **Review lists (Allie, 2026-12-22):** only include contacts with a real person or business name in HubSpot. Leave out "Wireless Caller", city/state and phone carrier names, even when the caller gave a name on the call.
