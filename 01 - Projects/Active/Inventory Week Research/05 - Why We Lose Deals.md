@@ -1,0 +1,79 @@
+---
+type: project
+status: ready
+created: 2026-12-23
+outcome: The real reasons new trailer deals are lost, in buyers' words, with fixes for sales and marketing
+deadline: 2027-01-08
+area: Sales
+tags: [project-brief, sales, voice-of-customer]
+---
+
+# 05 - Why We Lose Deals
+
+## Goal
+Get past "Quote Expired" and find out why people who asked for a quote did not buy.
+
+**Decisions it supports:** rep talking points, follow-up timing, financing message, ad and website copy.
+
+## What we know
+- About 2,790 of 3,350 lost new trailer deals since July 2025 are marked "Quote Expired", so no reason was recorded.
+
+| Recorded reason (about 420 deals) | Deals | Share |
+|---|---|---|
+| Not purchasing now | 109 | 26% |
+| Financing | 82 | 20% |
+| Competitor on price | 73 | 17% |
+| Bought used | 58 | 14% |
+| Chose an alternative quote | 46 | 11% |
+| Other competitor, trade-in, lead time or quality reasons | 46 | 11% |
+
+- Price objections came up in under 1% of about 1,500 sales calls. Financing or credit came up in 35–50%.
+- The sales team sees it differently. On December 14 they named price (up $5,000–$6,000 in two years), about 30 deals lost to credit scores under 600, the 7-year warranty not landing, disc brakes, engineering turnaround of 2–3 days, and customers squeezed by diesel, wages and repairs.
+- Brian wants reps to lead with the monthly payment (December 18).
+
+**The gap to explain:** why reps hear "price" and the calls mostly don't. Calls are often the first conversation, so the price objection may come later, by phone or text on a rep's own cell.
+
+## Questions to answer
+1. What happened to the "Quote Expired" deals? Is there a reason in notes, emails or calls?
+2. How do reasons differ by rep territory, trailer type, first-time buyer vs. fleet, and lead source?
+3. How long after a quote do people buy, and when do the rest go quiet?
+4. What do buyers who did purchase ask that lost buyers don't?
+5. Which three fixes would save the most deals?
+
+## Sources
+- `~/Desktop/CallRail Transcripts/`: monthly files, April 2025 to December 2026
+- `03 - Resources/Copy Library/Voice of Customer — Call Transcript Mining.md`
+- `03 - Resources/Copy Library/Word & Phrase Bank.md`
+- `01 - Projects/Active/Website GA4 & CRO/Fact Base/buyer-questions-and-objections.md`
+- `02 - Areas/Business Units/Sales/Market Research/2026-12-07 Price Increase vs Lead Slowdown — Social & Market Deep Dive.md`
+- HubSpot portal 44009009: New Trailer pipeline `default`, closed lost, notes and emails; `query_crm_data` only
+- Granola: December sales meetings
+
+## How to run it
+1. Read the existing objection and voice of customer notes. Build on them.
+2. Rerun the closed-lost counts so they include December.
+3. Take a fair sample of "Quote Expired" deals across reps and months (aim for 150 or more). Read the notes, emails and matching calls for each.
+4. Code each deal with one main reason and one quote or note as evidence. Use "unknown" freely.
+5. Do the same for a smaller sample of won deals.
+6. Compare what reps say with what buyers say, and explain the difference.
+
+## Deliverable
+- **Report:** `02 - Areas/Business Units/Sales/Market Research/`, dated
+- **Contents:** ranked reasons with counts, sample size and unknown rate, buyer quotes, top three fixes
+- **Suggested closed-lost reasons:** a short list reps would really use, for Brian to consider
+
+## Limits
+- Don't change deals, properties or workflows in HubSpot.
+- Report by territory. Don't rank reps or assign blame.
+- The auto-close workflow expires quotes after 60 days, so "expired" can mean the workflow ran, not that the buyer said no.
+- HubSpot is not the source for closed revenue.
+- No customer names in anything that leaves the vault.
+
+## Ask Allie (phone)
+1. Who sees this first? **A)** You only **B)** You and Brian. *Default: A*
+2. Want a short phone script for calling lost buyers and asking why? **A)** Yes **B)** No. *Default: A, draft only*
+
+## Done when
+- At least 150 expired deals are coded, with the unknown share stated
+- The rep view and the buyer view are explained side by side
+- Each fix names who would own it
