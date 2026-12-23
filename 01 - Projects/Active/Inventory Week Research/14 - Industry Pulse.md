@@ -18,8 +18,8 @@ Find out whether demand for semi end dump trailers is increasing or decreasing, 
 ## The main questions
 1. **Size and direction:** are new end dump registrations up or down in 2026 vs. 2025? By month, state and make?
 2. **Why:** which causes have real evidence behind them (freight, rates, tariffs and price, diesel, credit, construction starts, weather, permits, used supply)?
-3. **Is work moving to more stable equipment?** Are job sites, quarries, GCs or insurers asking for something other than a raised-bed trailer?
-4. **Trailers or dump trucks?** Are projects shifting toward dump trucks (tri-axle, quad, super dump), and where does an end dump still win?
+3. **Is equipment choice changing?** Are job sites, quarries, GCs or insurers asking for more stable equipment, or is the mix about the same as before?
+4. **Trailers or dump trucks?** Is work moving toward dump trucks (tri-axle, quad, super dump), toward trailers, or neither?
 5. **2027:** what is the likely range for the market, and what would push it up or down?
 6. **So what for MTM Trailers:** what should change in product, sales and marketing?
 
@@ -56,7 +56,16 @@ Find out whether demand for semi end dump trailers is increasing or decreasing, 
 | One Bastrop, TX data center job turned away aluminum after a trailer flipped | 7/30 LSJ visit |
 | A short end dump can take dump truck dispatches as well as end dump ones | 7/30 LSJ visit |
 
-These are single accounts, not proof of a trend. For each one: confirmed, partly true, or no evidence found.
+These are single accounts, not proof of a trend. Most point the same way because reps repeat what stands out, so the list is not a balanced sample. For each one: confirmed, partly true, contradicted, or no evidence found.
+
+### Explanations to weigh equally
+- End dump demand is steady and the change is noise or late registrations
+- Demand fell with rates, credit, freight or the economy, and equipment type has little to do with it
+- Buyers are choosing used, renting or keeping trailers longer
+- Demand moved between regions or makes, not between trailer types
+- Work is moving to belly dumps, belts, side dumps or full frames
+- Work is moving to dump trucks, or from dump trucks to trailers
+- Several of these at once, in different regions
 
 ### Used equipment (Sandhills, November 2026)
 
@@ -70,7 +79,8 @@ These are single accounts, not proof of a trend. For each one: confirmed, partly
 
 ## Sources
 
-**Start with these, and don't redo them**
+**Earlier research: use its sources, but test its conclusions**
+The Ohio note argues that work there is shifting to belly dumps. It covers one state and calls parts of that inference.
 - `02 - Areas/Business Units/Sales/Market Research/2026-12-07 Ohio Belly Dump Inquiry Spike — Deep Dive.md` (stability, insurance, diesel and aggregate evidence, with links)
 - `02 - Areas/Business Units/Sales/Market Research/2026-12-07 Price Increase vs Lead Slowdown — Social & Market Deep Dive.md` (pricing, tariffs, trailer orders)
 - `02 - Areas/Business Units/Sales/Market Research/2026-08-19 Odessa Permian End Dump Market Brief.md`
@@ -94,10 +104,10 @@ These are single accounts, not proof of a trend. For each one: confirmed, partly
 - Highway bill: status of the federal surface transportation law that ran through Sept 30, 2026
 
 ## How to run it
-1. Read the four market research notes and list what is already answered.
+1. Read the four market research notes. List what is well sourced and what is still inference.
 2. Build the registration baseline. Hunt for 2025 Polk files first; without them, say plainly that the year-over-year figure can't be confirmed from Polk.
 3. Separate end dump, belly dump, side dump, belt and dump truck wherever the data allows. Most published "trailer" data is dry van heavy: label it every time.
-4. Work the stability question on its own: written site rules, insurer positions, incident data, then what callers and reps say.
+4. Work the stability question on its own: written site rules, insurer positions, incident data, then what callers and reps say. Also look for sites and buyers that still prefer end dumps, and compare with earlier years to see if anything changed.
 5. Compare trailer types on stability, payload, access, price and job fit in one table.
 6. Build 2027 as three scenarios (low, middle, high), each with its assumptions and the signs to watch.
 7. Try to disprove the main conclusion before writing it up.
@@ -107,6 +117,13 @@ These are single accounts, not proof of a trend. For each one: confirmed, partly
 - **Order:** one-page answer first, then the evidence
 - **Include:** registration chart, "what's driving it" table with evidence strength, equipment comparison, 2027 scenarios, 3–5 recommendations, source list
 - Rate each finding: confirmed, likely, or unproven
+
+### Artifact
+Follow the artifact rules in `00 - Start Here.md`.
+- **Top of the page:** the market's direction in one chart, with the main answer as the title
+- **Each item that opens:** one possible cause: evidence for, evidence against, rating
+- **Filters:** cause, region, confidence
+- **Note:** Add sections for equipment types compared, 2027 scenarios and sources, plus a glossary. No customer names.
 
 ## Limits
 - Internal only. It holds customer, pricing and competitor information.
@@ -120,5 +137,5 @@ These are single accounts, not proof of a trend. For each one: confirmed, partly
 
 ## Done when
 - The six main questions each have a direct answer and a confidence rating
-- Every sales meeting claim above is marked confirmed, partly true or no evidence
+- Every sales meeting claim above is marked confirmed, partly true, contradicted or no evidence
 - November Polk data (expected mid-January) is listed as a follow-up

@@ -69,6 +69,13 @@ Prepare MJ and Allie for the Straight North visit so it ends in a clear read on 
 - **Contents:** who's in the room, top 10 questions, what to ask to see, red flags, scorecard to fill in after
 - **Second page:** Straight North vs. Seer, and what would have to be true to pick each
 
+### Artifact
+Follow the artifact rules in `00 - Start Here.md`.
+- **Top of the page:** the scorecard areas and how much is known about each
+- **Each item that opens:** one question for the visit, with why it matters and what we know so far
+- **Filters:** area, open or answered, who asks it
+- **Note:** Built for a phone, for use on the drive and in the room.
+
 ## Limits
 - Don't contact Straight North, their clients or Seer. Reference calls are Allie's decision.
 - Don't share one agency's pricing or proposal with another.

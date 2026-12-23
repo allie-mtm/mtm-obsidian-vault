@@ -2,7 +2,7 @@
 type: project
 status: ready
 created: 2026-12-23
-outcome: A like-for-like aluminum comparison against East, Mac and Trailstar, with a value story reps can use
+outcome: A like-for-like aluminum comparison against East, Mac and Trailstar, and a clear read on whether our price holds up
 deadline: 2026-12-31
 area: Sales
 tags: [project-brief, competitors, aluminum, pricing]
@@ -11,7 +11,7 @@ tags: [project-brief, competitors, aluminum, pricing]
 # 02 - Aluminum Price and Value Comparison
 
 ## Goal
-Find out whether MTM Trailers aluminum really costs $4,000–$5,000 more than East, Mac and Trailstar on the same spec, and what the buyer gets for the difference.
+Find out whether MTM Trailers aluminum really costs $4,000–$5,000 more than East, Mac and Trailstar on the same spec, and whether any difference is justified. We may be overpriced, fairly priced or not higher at all.
 
 **Decisions it supports:** whether to change price, spec or the sales story on aluminum.
 
@@ -34,8 +34,8 @@ Find out whether MTM Trailers aluminum really costs $4,000–$5,000 more than Ea
 1. On the same spec, what is the real price gap with each brand, before and after tax and delivery?
 2. What is standard on ours that is optional or missing on theirs?
 3. How do weight, payload, materials, frame, suspension, brakes, warranty and lead time compare?
-4. What is the difference worth over five years (payload, warranty, resale)?
-5. Where are we simply more expensive with nothing to show for it?
+4. What does each trailer cost or save its owner over five years (payload, warranty, resale)?
+5. Where do they beat us, and where do we beat them?
 
 ## Sources
 - `01 - Projects/Active/Website GA4 & CRO/Fact Base/positioning-voice-and-competitors.md`
@@ -52,12 +52,19 @@ Find out whether MTM Trailers aluminum really costs $4,000–$5,000 more than Ea
 2. Build the spec table from manufacturer documents, with a link for every cell. Leave unknowns blank.
 3. Collect public asking prices that match the spec. Note year, options, tax and date for each.
 4. Compare price only where specs match. Show mismatched listings separately.
-5. Draft the value story from differences that are documented.
+5. Say what the evidence supports: change the price, change the spec, explain the difference better, or leave it alone.
 
 ## Deliverable
 - **Comparison note:** `02 - Areas/Business Units/Sales/Market Research/`, dated
-- **Rep one-pager (draft):** five or six plain points for "East is cheaper", for Brian's review
+- **Rep one-pager (draft), only if documented differences support our price:** plain points for "East is cheaper", for Brian's review. If they don't, give the pricing finding to Allie instead.
 - **Gap list:** what only a real quote can answer, and who could get it
+
+### Artifact
+Follow the artifact rules in `00 - Start Here.md`.
+- **Top of the page:** the four or so brands side by side on price and the specs that matter most
+- **Each item that opens:** one spec or cost difference
+- **Filters:** brand, who comes out ahead, confirmed or not
+- **Note:** Internal pricing: label the page internal.
 
 ## Limits
 - Internal only. No MTM Trailers pricing, discounts or margins in anything public.
@@ -73,4 +80,4 @@ Find out whether MTM Trailers aluminum really costs $4,000–$5,000 more than Ea
 ## Done when
 - Each brand has a sourced spec column and a price range, or a clear "not available"
 - The warranty conflict is settled and corrected in the fact base note
-- The rep one-pager is ready for Brian to review
+- Allie has a plain answer on whether our price holds up, with the one-pager only if it does

@@ -53,6 +53,13 @@ Have the "Still want to hear from MTM Trailers?" email ready to review, with a v
 - **Copy:** two subject line options and one body, for approval
 - **HubSpot draft:** only after Allie approves the copy
 
+### Artifact
+Follow the artifact rules in `00 - Start Here.md`.
+- **Top of the page:** the audience shrinking at each filter to the final count
+- **Each item that opens:** one filter, decision or send step
+- **Filters:** step, needs approval or ready
+- **Note:** Counts only. No contact names or emails.
+
 ## Limits
 - Don't send, schedule or add recipients.
 - Don't change any contact's marketing status, list or workflow.

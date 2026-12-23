@@ -51,6 +51,13 @@ Finish the 2026 missed-lead audit by covering November 1 to December 22, while t
 - **For each caller:** name, phone, date, what they wanted, HubSpot link, territory rep, urgency
 - **Ready-to-paste rows** in the review sheet's column order
 
+### Artifact
+Follow the artifact rules in `00 - Start Here.md`.
+- **Top of the page:** callers by status, from total calls down to the call-back list
+- **Each item that opens:** one caller: what they wanted, what happened, suggested next step
+- **Filters:** urgency, territory, status
+- **Note:** Use names and HubSpot links. Keep phone numbers and full transcripts in the vault.
+
 ## Limits
 - **Don't transcribe or re-transcribe anything.** Use what exists; no Deepgram credits.
 - Don't change HubSpot. Updates happen after Allie ticks Approve and says "apply".

@@ -62,6 +62,13 @@ Get MJ and Allie ready for the call with Joshua McIntyre at Lane & Waterman, and
 - **® rollout checklist:** where, who, when
 - **Suggested wording** for the ® rule in `Copy Voice & Standards.md`, held until the call confirms it
 
+### Artifact
+Follow the artifact rules in `00 - Start Here.md`.
+- **Top of the page:** the registration timeline, with today marked
+- **Each item that opens:** one attorney question, with the general rule and why it matters to us
+- **Filters:** topic, mark, before or after registration
+- **Note:** Add the ® rollout checklist, and a glossary of trademark terms.
+
 ## Limits
 - This is preparation, not legal advice. The attorney has the final word.
 - Don't contact Lane & Waterman.

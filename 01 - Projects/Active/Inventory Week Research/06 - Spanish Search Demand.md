@@ -11,7 +11,7 @@ tags: [project-brief, spanish, seo, paid-search]
 # 06 - Spanish Search Demand
 
 ## Goal
-Find out whether enough Spanish-speaking buyers look for trailers in Spanish to justify more Spanish pages, ads or call handling.
+Find out whether Spanish-speaking buyers look for trailers in Spanish, in English or both, and whether that calls for any change to pages, ads or call handling.
 
 **Decisions it supports:** Spanish website pages, Spanish search ads in Texas and New Mexico, Spanish video and social.
 
@@ -28,7 +28,7 @@ Find out whether enough Spanish-speaking buyers look for trailers in Spanish to 
 3. What words do Spanish-speaking callers use for our trailers? (volteo, volcadora, góndola, end dump, traila)
 4. What do competitors offer in Spanish?
 5. What happens when a Spanish speaker calls or fills in a form today?
-6. What is the smallest test that would settle it?
+6. Is the answer already clear, or is a test needed to settle it?
 
 ## Sources
 - `~/Desktop/mtmtrailers.com-Performance-on-Search-2026-11-16.xlsx`
@@ -47,8 +47,15 @@ Find out whether enough Spanish-speaking buyers look for trailers in Spanish to 
 ## Deliverable
 - **Findings note:** `02 - Areas/Paid Media/`, dated, with the recommendation in the first line
 - **Phrase list:** Spanish terms with how often callers used them
-- **Test plan:** pages, ads, budget range, length, and the result that would mean "keep going"
+- **Test plan, only if the data leaves it open or points to yes:** pages, ads, budget range, length, and the result that would mean "keep going"
 - **Three open questions for Eduardo**
+
+### Artifact
+Follow the artifact rules in `00 - Start Here.md`.
+- **Top of the page:** the path from search to site to call to sale, with the Spanish share at each step
+- **Each item that opens:** one finding or question, with its evidence
+- **Filters:** step, confidence
+- **Note:** Include the phrase list as a glossary with English meanings.
 
 ## Limits
 - Don't publish pages or change ads.
@@ -62,4 +69,4 @@ Find out whether enough Spanish-speaking buyers look for trailers in Spanish to 
 
 ## Done when
 - The assumption that Spanish speakers search in English is supported, disproved or marked "needs a test"
-- Allie has a one-line recommendation and a test she could approve
+- Allie has a one-line recommendation: yes, no or test it

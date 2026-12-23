@@ -58,6 +58,13 @@ Find out whether enough buyers want a tri-axle (or pusher axle) quarter frame to
 - **Contents:** demand count, state rules table, competitor table, suggested spec, risks, recommendation
 - **Candidate list:** name, state, what they asked for, HubSpot link, rep
 
+### Artifact
+Follow the artifact rules in `00 - Start Here.md`.
+- **Top of the page:** demand by state, next to what each state's weight law allows
+- **Each item that opens:** one state, competitor or open engineering question
+- **Filters:** state, topic, confidence
+- **Note:** No customer names on the page. Keep the candidate list in the vault.
+
 ## Limits
 - Don't tell customers or reps it is coming. Nothing public.
 - Engineering answers belong to Nick. List the questions; don't guess clearance or cost.

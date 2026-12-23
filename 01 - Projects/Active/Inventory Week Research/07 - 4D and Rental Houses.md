@@ -2,7 +2,7 @@
 type: project
 status: ready
 created: 2026-12-23
-outcome: A ranked target list of equipment rental companies for the 4D line, with a pitch that holds up on specs
+outcome: A yes, no or not yet on rental companies as a 4D channel, with a target list if it's a yes
 deadline: 2027-01-15
 area: 4D
 tags: [project-brief, 4d, b2b, rental-houses]
@@ -11,7 +11,7 @@ tags: [project-brief, 4d, b2b, rental-houses]
 # 07 - 4D and Rental Houses
 
 ## Goal
-Work out whether equipment rental companies are a real channel for the 4D line, which ones to approach first, and what to say.
+Work out whether equipment rental companies are a real channel for the 4D line. If they are, work out which to approach first and what to say.
 
 **Decisions it supports:** where 4D's 2027 sales effort goes. The plan is business-to-business first, growing 4D to about $4 million.
 
@@ -33,7 +33,8 @@ Work out whether equipment rental companies are a real channel for the 4D line, 
 3. Where does 4D beat what they have, and where does it fall short?
 4. How do rental companies buy: national contract, regional manager or single branch?
 5. What do they need from a supplier (parts, service coverage, telematics, terms, training)?
-6. Which 25 should Carl and Jill approach first?
+6. What would keep them from buying from us?
+7. If the channel holds up, who should Carl and Jill approach first?
 
 ## Sources
 - `02 - Areas/Business Units/4D/`, including `2026-10-07 4D Sales Channels.md` and the Carl cold outreach note
@@ -48,13 +49,20 @@ Work out whether equipment rental companies are a real channel for the 4D line, 
 2. Build the capability table from the 4D spec sheets and correct Brian's figures if needed.
 3. Research what the top rental companies list today, with links.
 4. Check HubSpot for existing relationships before naming anyone a new prospect.
-5. Score targets on fit, size, distance from Kewanee, and evidence they rent this type of trailer.
+5. Decide whether the channel holds up. If it does, score targets on fit, size, distance from Kewanee, and evidence they rent this type of trailer.
 
 ## Deliverable
 - **Channel note:** `02 - Areas/Business Units/4D/`, dated
-- **Target list:** top 25 as a CSV on the Desktop: company, locations, what they rent now, fit, who buys, source link
+- **If yes, target list:** up to 25 as a CSV on the Desktop: company, locations, what they rent now, fit, who buys, source link
 - **Comparison:** 4D against the trailers rental companies already carry
-- **Draft outreach:** one email and one call opener in the rep's voice
+- **If yes, draft outreach:** one email and one call opener in the rep's voice
+
+### Artifact
+Follow the artifact rules in `00 - Start Here.md`.
+- **Top of the page:** the yes, no or not yet, with the evidence for and against
+- **Each item that opens:** one rental company, or one finding if the answer is no
+- **Filters:** region, fit, what they rent now
+- **Note:** Mark capacities as checked against the 4D spec sheets.
 
 ## Limits
 - Don't contact any company, enroll anyone or import to HubSpot.
@@ -69,4 +77,5 @@ Work out whether equipment rental companies are a real channel for the 4D line, 
 
 ## Done when
 - Every capacity in the pitch matches a 4D spec sheet
-- 25 targets are ranked, each with evidence of what they rent today
+- The channel has a yes, no or not yet, with the reasons
+- If yes, each target has evidence of what they rent today

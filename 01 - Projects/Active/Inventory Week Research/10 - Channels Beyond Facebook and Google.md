@@ -2,7 +2,7 @@
 type: project
 status: ready
 created: 2026-12-23
-outcome: A short list of new channels worth testing in 2027, with cost and a way to judge each
+outcome: Whether any new channels are worth testing in 2027, with cost and a way to judge each
 deadline: 2027-01-11
 area: Paid Media
 tags: [project-brief, paid-media, channels, 2027]
@@ -11,7 +11,7 @@ tags: [project-brief, paid-media, channels, 2027]
 # 10 - Channels Beyond Facebook and Google
 
 ## Goal
-Find three to five places to reach end dump buyers that we aren't using, and set up a fair test for each.
+Find out whether any channels we aren't using could beat putting the same money into what already works. Set up a fair test for each one that could.
 
 **Decisions it supports:** 2027 channel mix. MJ wants more SQLs at the same or lower cost per SQL.
 
@@ -24,6 +24,8 @@ Find three to five places to reach end dump buyers that we aren't using, and set
 - Allie is the only marketer, so the time a channel takes counts as much as its price.
 
 ## Channels to look at
+A starting list, in no order. Add, drop or replace as the evidence suggests.
+
 - Truck Paper and Sandhills placements, and other equipment marketplaces
 - Trucking and construction podcasts, YouTube creators, and radio, including satellite
 - Trade publications and their newsletters
@@ -39,7 +41,8 @@ Find three to five places to reach end dump buyers that we aren't using, and set
 2. What does each cost to test properly, including creative and Allie's time?
 3. Do competitors use it?
 4. How would we tie a lead back to it?
-5. Which are worth testing in Q1, later, or never?
+5. Would the same money do more in Facebook, Google, email or the website?
+6. Which are worth testing in Q1, later, or never?
 
 ## Sources
 - `02 - Areas/Leadership & Strategy/Strategic Planning/2027/2026-09-22 MJ Strategic Planning Initiatives (Verbatim + Suggestions).md`
@@ -57,12 +60,19 @@ Find three to five places to reach end dump buyers that we aren't using, and set
 2. Count "how did you hear about us" answers in the calls.
 3. Research each channel for audience fit, price and competitor use. Mark prices "published" or "estimate".
 4. Score on fit, cost, effort and how well it can be tracked.
-5. Write a test for the top five: budget, length, tracking and the number that means stop or continue.
+5. Write a test for each channel that beats the current options, if any: budget, length, tracking and the number that means stop or continue.
 
 ## Deliverable
 - **Channel note:** `02 - Areas/Paid Media/Brainstorms/`, dated
-- **Contents:** ranked table, top five test plans, and a "skip these, and why" list
+- **Contents:** ranked table, test plans for any that earn one, and a "skip these, and why" list
 - **One page for the January 12 brainstorm**
+
+### Artifact
+Follow the artifact rules in `00 - Start Here.md`.
+- **Top of the page:** every channel by fit, cost and effort, next to what we use now
+- **Each item that opens:** one channel: evidence, price, tracking, verdict
+- **Filters:** verdict, cost, effort
+- **Note:** Mark each price published or estimate.
 
 ## Limits
 - Don't contact vendors, request quotes or fill in forms. Many media kits need one, so list those.
@@ -75,5 +85,6 @@ Find three to five places to reach end dump buyers that we aren't using, and set
 2. Anything you've tried and never want to see again? *Default: check the brainstorm notes*
 
 ## Done when
-- Five tests are ready to approve, each with a cost and a stop point
+- Every channel is compared with spending more on what works now
+- Any test suggested has a cost and a stop point
 - Everything skipped has a reason

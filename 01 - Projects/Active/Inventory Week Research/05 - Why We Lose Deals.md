@@ -2,7 +2,7 @@
 type: project
 status: ready
 created: 2026-12-23
-outcome: The real reasons new trailer deals are lost, in buyers' words, with fixes for sales and marketing
+outcome: The reasons new trailer deals are lost, as far as the evidence shows, with fixes where they are supported
 deadline: 2027-01-08
 area: Sales
 tags: [project-brief, sales, voice-of-customer]
@@ -31,14 +31,14 @@ Get past "Quote Expired" and find out why people who asked for a quote did not b
 - The sales team sees it differently. On December 14 they named price (up $5,000–$6,000 in two years), about 30 deals lost to credit scores under 600, the 7-year warranty not landing, disc brakes, engineering turnaround of 2–3 days, and customers squeezed by diesel, wages and repairs.
 - Brian wants reps to lead with the monthly payment (December 18).
 
-**The gap to explain:** why reps hear "price" and the calls mostly don't. Calls are often the first conversation, so the price objection may come later, by phone or text on a rep's own cell.
+**Two pictures to test:** the reps' view and the call data differ. Either could be right, or both could be incomplete. The calls don't include reps' own phones, and the recorded reasons cover only about 420 deals.
 
 ## Questions to answer
 1. What happened to the "Quote Expired" deals? Is there a reason in notes, emails or calls?
 2. How do reasons differ by rep territory, trailer type, first-time buyer vs. fleet, and lead source?
 3. How long after a quote do people buy, and when do the rest go quiet?
 4. What do buyers who did purchase ask that lost buyers don't?
-5. Which three fixes would save the most deals?
+5. Which losses could we have prevented, and which were out of our hands?
 
 ## Sources
 - `~/Desktop/CallRail Transcripts/`: monthly files, April 2025 to December 2026
@@ -59,8 +59,15 @@ Get past "Quote Expired" and find out why people who asked for a quote did not b
 
 ## Deliverable
 - **Report:** `02 - Areas/Business Units/Sales/Market Research/`, dated
-- **Contents:** ranked reasons with counts, sample size and unknown rate, buyer quotes, top three fixes
+- **Contents:** ranked reasons with counts, sample size and unknown rate, buyer quotes, and fixes for the preventable losses
 - **Suggested closed-lost reasons:** a short list reps would really use, for Brian to consider
+
+### Artifact
+Follow the artifact rules in `00 - Start Here.md`.
+- **Top of the page:** where quotes end up, with the unknown share shown
+- **Each item that opens:** one loss reason: evidence, buyer quotes, preventable or not
+- **Filters:** reason, territory, trailer type
+- **Note:** No customer or rep names on the page.
 
 ## Limits
 - Don't change deals, properties or workflows in HubSpot.

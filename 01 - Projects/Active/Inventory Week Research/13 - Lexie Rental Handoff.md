@@ -59,6 +59,13 @@ List every place that sends rental leads, calls or messages to Ken Mecum, so not
 - **Setup list for Lexie**
 - **Questions for the January 5 meeting**
 
+### Artifact
+Follow the artifact rules in `00 - Start Here.md`.
+- **Top of the page:** each rental lead path from first contact to the person who gets it
+- **Each item that opens:** one place that points to Ken: now, after, who changes it
+- **Filters:** system, when, status
+- **Note:** This is a status page, so keep it neutral about both people.
+
 ## Limits
 - **Look, don't change.** No edits to workflows, owners, forms, ads or call routing.
 - Don't submit test forms or place calls yet.

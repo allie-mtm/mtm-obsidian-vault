@@ -56,6 +56,13 @@ Show MJ what 2026 marketing spend produced and what to change in 2027.
 - **MJ summary style:** facts and highlights only; no "I pulled" or "we looked at"
 - **Refresh list:** exact pulls to rerun after December 31
 
+### Artifact
+Follow the artifact rules in `00 - Start Here.md`.
+- **Top of the page:** 2026 by lead source: spend, SQLs, cost per SQL and sales
+- **Each item that opens:** one lead source or campaign
+- **Filters:** source, quarter, 2027 suggestion (more, same, less)
+- **Note:** Mark December as partial until the January refresh. If rep results are being kept separate, leave them off the page.
+
 ## Limits
 - **Never edit the Sales Performance sheet.** No typing, sorting, filtering, formatting or comments. Read it, or use the copies in Allie's Drive folder "Sales Performance Downloads".
 - Revenue never comes from HubSpot closed-won.

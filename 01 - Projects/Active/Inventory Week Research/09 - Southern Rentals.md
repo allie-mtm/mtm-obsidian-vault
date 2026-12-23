@@ -2,7 +2,7 @@
 type: project
 status: ready
 created: 2026-12-23
-outcome: Where to place rental trailers in the South in 2027, which specs and at what rate
+outcome: Whether to place rental trailers in the South in 2027, and if so where, which specs and at what rate
 deadline: 2027-01-04
 area: MTM Rentals
 tags: [project-brief, rentals, south, data-centers]
@@ -11,7 +11,7 @@ tags: [project-brief, rentals, south, data-centers]
 # 09 - Southern Rentals
 
 ## Goal
-Show where rental demand in the South is strongest and which trailers to build for it.
+Find out whether placing rentals in the South makes sense in 2027. If it does, show where demand is strongest and which trailers fit.
 
 **Decisions it supports:** the 2027 rental build plan (due the second week of January) and which markets to advertise in.
 
@@ -37,7 +37,8 @@ Show where rental demand in the South is strongest and which trailers to build f
 3. Which spec does each market want: quarter frame, full frame or frameless; steel or aluminum; length?
 4. Do our rates fit the market?
 5. How would service, delivery and trailer returns work that far from Kewanee?
-6. Which three markets should come first?
+6. Would those trailers earn more in the South or closer to Kewanee?
+7. If the South makes sense, which markets come first?
 
 ## Sources
 - `02 - Areas/Business Units/MTM Rentals/Rentals/`
@@ -55,12 +56,20 @@ Show where rental demand in the South is strongest and which trailers to build f
 2. Shortlist 8–10 metros using active projects, not announcements. Confirm each project's current status.
 3. Collect competitor rental rates with date, spec and terms.
 4. Score metros on demand, competition, spec fit and distance.
-5. Turn the top three into a build and marketing suggestion.
+5. Compare the best southern markets with keeping the trailers closer to home.
+6. If the South wins, turn the best markets into a build and marketing suggestion.
 
 ## Deliverable
 - **Market note:** `02 - Areas/Business Units/MTM Rentals/Rentals/`, dated
-- **Contents:** top three markets, spec per market, rate comparison, risks
+- **Contents:** go, no-go or start small; the markets that hold up, spec per market, rate comparison, risks
 - **One page for the January 5 meeting**
+
+### Artifact
+Follow the artifact rules in `00 - Start Here.md`.
+- **Top of the page:** the southern markets compared with staying closer to home
+- **Each item that opens:** one market: active projects, rates, spec, risks
+- **Filters:** state, spec, go or no-go
+- **Note:** Don't name the leasing partner.
 
 ## Limits
 - Don't name the leasing partner anywhere.
@@ -74,6 +83,7 @@ Show where rental demand in the South is strongest and which trailers to build f
 2. Can we service trailers down there, or is that still open? *Default: list as open*
 
 ## Done when
-- Three markets are ranked, each tied to active projects
+- There is a go, no-go or start-small answer, compared with staying closer to home
+- Any market suggested is tied to active projects
 - Our rates sit beside real market rates
 - The January 5 page is ready

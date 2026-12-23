@@ -37,7 +37,7 @@ tags: [project-index, research]
 
 | Project | What you get | Due |
 |---|---|---|
-| [[09 - Southern Rentals]] | Where to place rentals and which specs | Jan 4 |
+| [[09 - Southern Rentals]] | Whether southern rentals make sense, and where | Jan 4 |
 | [[13 - Lexie Rental Handoff]] | Everything that routes rentals to Ken today | Jan 4 |
 | [[01 - Year-End Marketing Review]] | 2026 cost per SQL and sales by lead source, for MJ | Jan 8 |
 | [[11 - Trademark Call Prep]] | Attorney questions and the ® rollout list | Jan 8 |
@@ -47,7 +47,7 @@ tags: [project-index, research]
 | Project | What you get | Due |
 |---|---|---|
 | [[05 - Why We Lose Deals]] | What is behind "Quote Expired" | Jan 8 |
-| [[10 - Channels Beyond Facebook and Google]] | New channels worth testing | Jan 11 |
+| [[10 - Channels Beyond Facebook and Google]] | Whether any new channels beat what we do now | Jan 11 |
 | [[03 - Straight North Visit Prep]] | Questions and scorecard for January 14 | Jan 12 |
 
 ### After New Year's
@@ -55,7 +55,7 @@ tags: [project-index, research]
 | Project | What you get | Due |
 |---|---|---|
 | [[06 - Spanish Search Demand]] | Whether Spanish pages or ads are worth it | Jan 15 |
-| [[07 - 4D and Rental Houses]] | Target list and pitch for rental companies | Jan 15 |
+| [[07 - 4D and Rental Houses]] | Whether rental companies are a real 4D channel | Jan 15 |
 | [[08 - Tri-Axle Quarter Frame]] | Demand evidence for MJ's decision | Jan 15 |
 
 ## Start lines
@@ -145,13 +145,21 @@ cd ~ && claude -n "08 Tri-Axle Quarter Frame" "Run project 08. In my vault at ~/
 - Check the brief's "Ask Allie" list first. Drop anything the sources already answer, then send what is left as one numbered message with choices and a default.
 - Don't wait on an answer. Start the work that doesn't depend on it. If a default is safe, use it and say so.
 - After that, ask only when an answer changes the work. Group the questions.
-- This request approves the research and the drafts. It does not approve sending, publishing or changing anything.
+- This request approves the research and the drafts. It also covers one private artifact per project. It does not approve sending, publishing anywhere else, or changing anything.
 
 ### Never without Allie's OK
 - Send or schedule an email, text, post or message, or contact anyone
 - Change HubSpot, the website, ads, CallRail or a shared Drive file
 - Spend money or credits, or sign up for anything
 - **Never edit the Sales Performance sheet, even with a tool that can**
+
+### Keeping an open mind
+- The brief sets the question, the limits and the finish line. The steps, sources and lists are a starting point: change them when better evidence turns up, and say what changed.
+- "No", "not worth it" and "can't tell from what we have" are good answers.
+- Treat team comments, customer stories and earlier research as claims to test, including anything under "What we know" that comes from a meeting or a call.
+- Look as hard for evidence against an idea as for it, and report both.
+- Name the other explanations that fit the facts before settling on one.
+- Make pitches, target lists and test plans only if the evidence supports the idea. If it doesn't, say so and stop there.
 
 ### Getting facts right
 - `CRITICAL_FACTS.md` and `Copy Voice & Standards.md` come first. Read the second before writing any copy.
@@ -167,12 +175,29 @@ cd ~ && claude -n "08 Tri-Axle Quarter Frame" "Run project 08. In my vault at ~/
 - An SQL (qualified lead) is Lead Status **Connected | Qualified**.
 - Revenue and closed sales never come from HubSpot.
 
+### The artifact
+Every project ends with a private web page (a Claude artifact) as well as its vault note.
+
+- **Reference to match:** https://claude.ai/artifact/HF36wFozLh6JSZdDnaR4ib ("Website SEO issues explained"). Read it with the artifact tool before building, and reuse its styling.
+- **What to carry over:**
+	- Dark band at the top with the main answer and a visual summary that can be tapped to filter
+	- Search, filters and an "Open all" button
+	- Items that open to show what it is, what we found, why it matters, where it stands and what's left
+	- Status labels, a plain-language glossary, and a caveats section with sources
+	- Montserrat, MTM Trailers red and charcoal, light and dark mode, and a layout that works on a phone
+- **Fit it to the project.** The brief says what goes where. Change the item headings, and drop any section with nothing real to put in it.
+- **The answer can be no.** Build the page either way, and show the evidence on both sides.
+- **Order:** finish the vault note, check the facts, then build the page from it. The two must agree.
+- **Privacy:** publish it private. Sharing is Allie's decision. Anyone she shares it with can read everything in the page, so leave out phone numbers, emails and anything the brief says to keep in the vault.
+- **Updates:** update the same artifact so the link stays the same.
+- Test the filters and the phone layout before sending the link.
+
 ### Filing
-- Save the result where the brief says, and link it at the bottom of the brief under `## Result`.
+- Save the result where the brief says, and link the note and the artifact at the bottom of the brief under `## Result`.
 - Change the brief's `status` to `waiting on Allie` or `done`.
 - Edit only your own brief and your own output. Other chats are working in this folder.
 - Vault notes: answer first, tables or one fact per bullet, no notes about how they were made.
-- Finish with a phone-sized summary: the answer, what needs a decision, and where the file is.
+- Finish with a phone-sized summary: the answer, what needs a decision, the artifact link, and where the note is.
 
 ## Projects that share findings
 
