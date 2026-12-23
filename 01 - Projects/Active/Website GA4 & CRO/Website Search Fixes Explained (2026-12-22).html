@@ -124,15 +124,15 @@ footer .tag{font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#
 <div class="hgrid">
 <div>
 <h1>Website search fixes, explained</h1>
-<p class="lede">ChatGPT, Claude and Perplexity can read mtmtrailers.com again. Google now sees one homepage, a sitemap of only trailers for sale, and far fewer junk filter addresses. Bing and Meta are still blocked at the web host. The sitemap was approved Dec 22.</p>
+<p class="lede">ChatGPT, Claude and Perplexity can read mtmtrailers.com again. Google now sees one homepage, a sitemap of only trailers for sale, and far fewer junk filter addresses. The web host cleared Bing and Meta on Dec 22, and both loaded the homepage in a Dec 23 test. Older Chrome browsers are still blocked. The sitemap was approved Dec 22.</p>
 <div class="verdict">
-<div><b>6 of 8</b><span>crawler types now get through</span></div>
+<div><b>8 of 8</b><span>crawler types now get through in tests</span></div>
 <div><b>4</b><span>of 24 audit issues fixed, 10 more under way or next up</span></div>
 <div class="r"><b>4</b><span>asks from Mark waiting on us</span></div>
 </div>
 </div>
 <div class="path" aria-label="Where each crawler gets stopped">
-<h3>Who gets through, as of Dec 22</h3>
+<h3>Who gets through, as of Dec 23</h3>
 <p class="cap">Every visit passes Cloudflare (the front gate), then Nexcess (the web host's server), then reaches the page. Red is where a visitor gets a 403 "Forbidden".</p>
 <div class="pg" id="pg"></div>
 </div>
@@ -215,9 +215,9 @@ const PG=[
 ['OpenAI training','GPTBot · cleared Dec 18','y','y','y'],
 ['Claude','Claude crawlers','y','y','y'],
 ['Perplexity','PerplexityBot','y','y','y'],
-['Bing','Bingbot (Copilot, DuckDuckGo)','y','n','x'],
-['Meta AI','Meta-ExternalAgent','y','n','x'],
-['Older Chrome','Real people on year-old browsers','y','n','x']
+['Bing','Bingbot (Copilot, DuckDuckGo) · cleared Dec 22','y','y','y'],
+['Meta AI','Meta-ExternalAgent · cleared Dec 22','y','y','y'],
+['Older Chrome','Real people on old browsers · 116 and 131 tested Dec 23','y','n','x']
 ];
 const L={y:'Pass',n:'403',x:'—'};
 $('pg').innerHTML='<div class="hd">Visitor</div><div class="hd">Cloudflare</div><div class="hd">Nexcess</div><div class="hd">Page</div>'+PG.map(r=>`<div class="nm">${esc(r[0])}<small>${esc(r[1])}</small></div>${[2,3,4].map(i=>`<div class="c ${r[i]}">${L[r[i]]}</div>`).join('')}`).join('');
@@ -234,16 +234,16 @@ $('nums').innerHTML=NUMS.map(([a,b])=>`<div><b>${esc(a)}</b><span>${esc(b)}</spa
 
 const T=[
 {t:'Why this matters: AI tools can only recommend what they can read',st:['p-prog','Mostly fixed'],
-say:'For about five months the site was turning away most AI tools. ChatGPT, Claude and Perplexity are through now; Bing is the last big one.',
+say:'For about five months the site was turning away most AI tools. ChatGPT, Claude, Perplexity, Bing and Meta all load the site in our tests now.',
 pts:['Search and AI tools send a crawler to read a page before they can show or recommend it. If the site turns the crawler away, MTM isn\'t in the answer.','Since July, the web host had been turning away most crawlers that weren\'t Google. In Seer\'s test, Claude named MTM in 0 of 80 answers.','Google was never blocked, so Google search and AI Overviews kept working: about 400 clicks from Google\'s AI features in 90 days.','Each AI company runs its own crawler and its own index. Being in Google doesn\'t put MTM in ChatGPT or Copilot.'],
 qa:[['Did this hurt our Google traffic?','No. Google\'s crawler was never blocked, so regular Google search and AI Overviews kept working. The gap was ChatGPT, Claude, Perplexity, Copilot and Bing.'],['Can we measure what we lost?','Not directly. AI tools don\'t report what they would have said. Going forward we can track AI referral visits in GA4 and the AI report in Search Console, and the GEO partner will track how often MTM is named.']]},
 
-{t:'The crawler block: it was the web host, not Cloudflare',st:['p-prog','6 of 8 fixed'],
-say:'The block was old July rules at our web host, not Cloudflare. ChatGPT, Claude and Perplexity are through; Bing and Meta are still open with the host.',
+{t:'The crawler block: it was the web host, not Cloudflare',st:['p-prog','Older Chrome left'],
+say:'The block was old July rules at our web host, not Cloudflare. The host has now cleared all the search and AI crawlers we test. Older Chrome browsers are the one block left.',
 pts:['Two layers sit in front of the site: Cloudflare (the front gate) and Nexcess (the web host that serves each page). Either can refuse a visitor with a 403 "Forbidden".','The Ray IDs from our Dec 17 test showed Cloudflare let the requests through. Nexcess sent the 403s.','Cause: bot-blocking rules added in July, when bot traffic was overloading the site. They blocked visitors by name tag, which caught good crawlers along with the bad ones.'],
-did:[['Dec 17','Cultivate removed two old rules from the site\'s settings file and opened a case with Nexcess'],['Dec 18','Nexcess cleared ChatGPT\'s crawlers'],['Dec 21','Nexcess cleared OAI-SearchBot, the crawler that decides whether MTM can appear in ChatGPT search'],['Dec 22','Cloudflare logged OAI-SearchBot visiting rental inventory and trailer pages']],
-pts2:['Still blocked: Bing (18 visits turned away in 30 minutes), which feeds Microsoft Copilot and most of DuckDuckGo; Meta\'s AI crawler (704 turned away); and older Chrome browsers, which could be real buyers.','Facebook link previews use a different Meta crawler and are working: the Christmas promo page passed Meta\'s Sharing Debugger on Dec 22.','Going forward, bot rules belong in Cloudflare, which can confirm a "Googlebot" or "Bingbot" is the real thing.'],
-qa:[['Why did this happen?','Rules were added at the host in July to stop bots that were slowing the site. They also caught search and AI crawlers, and nobody re-tested crawler access afterward. Our Dec 17 test is what surfaced it.'],['When will Bing be fixed?','Nexcess owns it on support case 58348281. Mark sent them the Bing, Meta and older-Chrome examples on Dec 21. No date yet; worth checking again the first week of January.']]},
+did:[['Dec 17','Cultivate removed two old rules from the site\'s settings file and opened a case with Nexcess'],['Dec 18','Nexcess cleared ChatGPT\'s crawlers'],['Dec 21','Nexcess cleared OAI-SearchBot, the crawler that decides whether MTM can appear in ChatGPT search'],['Dec 22','Cloudflare logged OAI-SearchBot visiting rental inventory and trailer pages'],['Dec 22, evening','Nexcess turned off the July rule blocking Meta and added a rule that lets Bingbot through'],['Dec 23','Our test, one request each to the homepage: Bing, Meta and OAI-SearchBot loaded. Chrome 116 and 131 got a 403; Chrome 148 loaded']],
+pts2:['Bing was caught because its crawler identifies itself as Chrome 116, which the host blocks as outdated. Bing matters because it feeds Microsoft Copilot and most of DuckDuckGo.','Still blocked: older Chrome browsers, which could be real buyers. Nexcess described Chrome 116 as outdated and didn\'t say it removed that block.','Still to confirm: a real Bing visit in the Cloudflare logs. Our test used Bing\'s name, but it wasn\'t Bing itself.','Facebook link previews use a different Meta crawler and are working: the Christmas promo page passed Meta\'s Sharing Debugger on Dec 22.','Going forward, bot rules belong in Cloudflare, which can confirm a "Googlebot" or "Bingbot" is the real thing.'],
+qa:[['Why did this happen?','Rules were added at the host in July to stop bots that were slowing the site. They also caught search and AI crawlers, and nobody re-tested crawler access afterward. Our Dec 17 test is what surfaced it.'],['Is Bing fixed?','Nexcess says so, and our Dec 23 test loaded. Nexcess asked Mark to retest on support case 58348281. The last proof is a real Bing visit in the logs, worth checking the first week of January.']]},
 
 {t:'The Dec 18 slowdown: a bot flood, now stopped at the gate',st:['p-fix','Fixed Dec 19'],
 say:'A bot hammered the inventory pages on the 18th. Cloudflare now screens that pattern before it reaches the server, and real crawlers are exempt.',
@@ -303,7 +303,7 @@ $('askt').innerHTML=ASKS.map(r=>`<tr><td><b>${esc(r[0])}</b></td><td>${esc(r[1])
 
 const S={fix:['Fixed','#2f7a5f','p-fix'],prog:['Under way','#d98a1c','p-prog'],next:['Next up','#8a8c92','p-next'],us:['Waiting on MTM','#ED2F2A','p-us'],no:['Not started','#c9ccd2','p-no']};
 const I=[
-['A1','Crawler blocks keep out search and AI tools','prog','Software from Google, Bing, ChatGPT and others has to read a page before it can show it. Something was refusing most of them with a 403.','The block was at the web host (Nexcess), not Cloudflare. ChatGPT, Claude and Perplexity get through now; OpenAI\'s search crawler was cleared Dec 21 and seen visiting Dec 22.','Bing, Meta\'s crawler and older Chrome browsers still get 403. Open with Nexcess.'],
+['A1','Crawler blocks keep out search and AI tools','prog','Software from Google, Bing, ChatGPT and others has to read a page before it can show it. Something was refusing most of them with a 403.','The block was at the web host (Nexcess), not Cloudflare. ChatGPT, Claude, Perplexity, Bing and Meta all load in tests now. Nexcess cleared Bing and Meta on Dec 22.','Older Chrome browsers still get 403. Mark to retest for Nexcess and confirm a real Bing visit in the logs.'],
 ['A2','robots.txt told AI crawlers to stay out','fix','robots.txt is a public file telling crawlers what they may read. Cloudflare had added lines blocking AI crawlers.','Cleared by Dec 14.','Nothing.'],
 ['A3','A second scraper filter was never named','fix','Mark\'s Dec 1 email mentioned two scraper filters and named only Cloudflare\'s.','Answered: the investigation found old crawler blocks in .htaccess and in Nexcess\'s server settings. Mark couldn\'t tie the Dec 1 mention to one rule, but those were the blocks, and they\'re being removed.','Nothing beyond A1.'],
 ['B1','Homepage indexed twice (http and https)','fix','The homepage could be reached at several addresses, and Google split credit between them.','Dec 21: one permanent 301 redirect from every alternate address to https://www.mtmtrailers.com/, keeping ad tags.','Nothing.'],
@@ -370,6 +370,8 @@ $('gl').innerHTML=GL.map(([a,b])=>`<div><dt>${esc(a)}</dt><dd>${esc(b)}</dd></di
 
 const SRC=[
 ['Mark Wierda, Cultivate: emails of Dec 17, 18, 21 and 22, 2026, and "MTM Website Working Notes" (Dec 21)',''],
+['Nexcess support case 58348281: replies of Dec 17, 21 and 22, 2026',''],
+['Homepage access test, Dec 23, 2026, 7:25 AM CT: one request per crawler name',''],
 ['Your Dec 17 email to Cultivate and the 24-issue compilation from the partner audits',''],
 ['OpenAI: Overview of OpenAI crawlers','https://developers.openai.com/api/docs/bots'],
 ['OpenAI: ChatGPT search help','https://help.openai.com/en/articles/9237897-chatgpt-search'],

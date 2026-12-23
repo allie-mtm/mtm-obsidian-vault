@@ -169,7 +169,7 @@ nav.scroll a{flex:none}
 </div>
 </div>
 <div class="path">
-<h3>Their 24 actions, as of Dec 22</h3>
+<h3>Their 24 actions, as of Dec 23</h3>
 <p class="cap">Six opportunities in their priority order, four actions each. Red is the work a partner would still be picking up.</p>
 <div class="og" id="og"></div>
 <div class="okey" id="okey"></div>
@@ -288,7 +288,7 @@ nav.scroll a{flex:none}
 <section class="band alt" id="sources"><div class="wrap"><h2>Sources</h2><ul class="src">
 <li><a href="https://drive.google.com/file/d/15cFwK0UHSjD92htJ-OCNwJ89yEk0AYEv/view">Straight North, "SEO & GEO Blueprint for Growth", Nov 23, 2026</a> (32 pages)</li>
 <li>Calls with Matthew Lane on Nov 12 and 23, 2026, and his emails through Dec 16</li>
-<li>Cultivate's work from Dec 17 to 22, 2026, from Mark Wierda's emails and working notes</li>
+<li>Cultivate's work from Dec 17 to 22, 2026, from Mark Wierda's emails and working notes; Nexcess's Dec 22 support reply and a Dec 23 access test</li>
 <li>MTM's SQL counts, Nov 2025 to Oct 2026, from HubSpot; budget from the Dec 15 Marketing Management meeting</li>
 <li><a href="https://developers.google.com/search/docs/essentials/spam-policies">Google: spam policies (paid links)</a></li>
 <li><a href="https://developers.google.com/search/updates">Google: documentation updates (FAQ results removed May 7, 2026)</a></li>
@@ -311,7 +311,7 @@ const O=[
 say:'Google was wading through 66,000 junk addresses to find about 280 real pages. Cultivate has already fixed most of what this slide lists.',
 plain:'Google has to find a page, read it and store it before it can show it. That stored copy is the "index". MTM\'s inventory filters were creating a new web address for every combination, so Google spent its time on duplicates instead of the pages that sell trailers.',
 why:'It\'s first because the later pages can\'t rank if Google doesn\'t store them. Matthew was clear that the goal isn\'t to get all 66,000 indexed, only the pages that matter.',
-acts:[['Sitemap','Submit the sitemap to Google and Bing','way','Cleaned up to 48 trailers for sale on Dec 19. Waiting on your OK to submit.'],['Filters','Set one rule for filter addresses','done','Dec 18 to 19. Every filtered page now points to the main inventory page.'],['Sold units','Handle sold units; fix 37 server errors and 21 broken URLs','way','Sold pages and most filter errors are handled. Mark needs the list of 21 broken URLs.'],['Homepage','Send http to https and keep one homepage','done','Dec 21. All old versions forward in one step.']],
+acts:[['Sitemap','Submit the sitemap to Google and Bing','way','Cleaned up to 48 trailers for sale on Dec 19. You approved it Dec 22; Mark is submitting it.'],['Filters','Set one rule for filter addresses','done','Dec 18 to 19. Every filtered page now points to the main inventory page.'],['Sold units','Handle sold units; fix 37 server errors and 21 broken URLs','way','Sold pages and most filter errors are handled. Mark needs the list of 21 broken URLs.'],['Homepage','Send http to https and keep one homepage','done','Dec 21. All old versions forward in one step.']],
 ind:['"Not indexed" isn\'t automatically bad. Redirects, duplicates and blocked pages are supposed to stay out.','Progress shows up in Search Console over weeks, as Google re-crawls.'],
 qa:[['If Cultivate already did this, why pay Straight North?','You wouldn\'t be paying for this part. It\'s a good reason to ask them to refresh the plan and move those credits into pages and tracking.']]},
 {t:'Win the core end dump searches',img:9,alt:'core end dump searches slide',
@@ -329,10 +329,10 @@ acts:[['Hub + pages','Build an aluminum hub; rebuild the four line pages','open'
 ind:['This is a longer climb than steel. Moving from 9th to 4th is much easier than from 43rd to 4th.','On Dec 4 Matthew said ChatGPT named MTM 4th for "best aluminum end dump trailers", so AI tools may already see more than Google shows.'],
 qa:[['Which comes first, steel or aluminum?','The deck puts steel first because MTM is closer to the top there. Aluminum is the longer play for a product line MTM wants to grow.']]},
 {t:'Open MTM to AI search (GEO)',img:14,alt:'AI search slide',extra:15,
-say:'AI tools send us very few visitors today, but they\'re interested ones. The blocks are mostly gone, so the next job is getting named more often.',
+say:'AI tools send us very few visitors today, but they\'re interested ones. The crawler blocks are cleared, so the next job is getting named more often.',
 plain:'GEO means getting named and cited when someone asks ChatGPT, Perplexity or Google\'s AI a question. It takes three things: AI tools can read the site, they can tell who MTM is, and other websites mention MTM.',
 why:'On page 16, ChatGPT\'s answer to "best end dump trailer manufacturers" draws on manufacturer sites, dealers, RhinoTrail and Thomasnet. Matthew\'s point was that MTM needs to show up in those places too.',
-acts:[['Crawlers','Let AI search crawlers in','way','ChatGPT, Claude and Perplexity are through. Bing and Meta are still blocked at Nexcess.'],['Schema','Add company and product labels; one name, address and phone','next','Mark is sending proposed fields. MTM still has to pick one official name.'],['4D story','Connect Advance Metalworking, Four Degree and MTM','open','Helps AI tools understand the acquisition.'],['Tracking','Track 5 to 10 buyer questions in AI tools','open','A small set. Ask how often each one is run.']],
+acts:[['Crawlers','Let AI search crawlers in','done','ChatGPT, Claude and Perplexity were already through. Nexcess cleared Bing and Meta on Dec 22, and both loaded in a Dec 23 test.'],['Schema','Add company and product labels; one name, address and phone','next','Mark is sending proposed fields. MTM still has to pick one official name.'],['4D story','Connect Advance Metalworking, Four Degree and MTM','open','Helps AI tools understand the acquisition.'],['Tracking','Track 5 to 10 buyer questions in AI tools','open','A small set. Ask how often each one is run.']],
 ind:['AI answers change from run to run. One screenshot, good or bad, isn\'t a measurement.','The 4% AI rate is 6 actions from about 150 visits. A couple more or fewer would change it a lot.','The Google-Extended setting covers Gemini training. It doesn\'t affect Google Search.'],
 qa:[['Are we invisible in ChatGPT?','No. Page 15 of their own deck shows MTM listed 3rd in one answer, and page 16 shows another answer that leaves MTM out. "Inconsistent" is more accurate.']]},
 {t:'Turn traffic into SQLs, and measure it',img:17,alt:'turning traffic into SQLs slide',
@@ -449,7 +449,7 @@ $('clr').addEventListener('click',()=>{q=I.map(()=>0);draw()});
 const Q=[
 ['What\'s the deck\'s main point in one sentence?','The site converts search visitors well, but 87% of them already know MTM, so the job is to get found by buyers who don\'t.'],
 ['What are the six opportunities, in order?','Indexing, core end dump searches, aluminum, AI search, turning traffic into SQLs, and heavy equipment with Four Degree.'],
-['What has changed since the deck was written?','Cultivate has finished 3 of the 24 actions, 3 are under way and 4 are next. 14 are still open.'],
+['What has changed since the deck was written?','4 of the 24 actions are done, 2 are under way and 4 are next with Cultivate. 14 are still open.'],
 ['How do credits work?','A flat monthly fee builds a pool for the term. Each deliverable has a set price, such as 2 credits for a 1,000-word page. Unused credits roll over.'],
 ['How much of a $6,000 year do the deck\'s named pages and audits use?','About 36 of 183 credits, or roughly a fifth, using this page\'s word-count assumptions. Ask what the rest would go toward.'],
 ['Why shouldn\'t you quote the 74,000 searches for "dump trailers"?','Those searchers are mostly shopping for small utility trailers.'],

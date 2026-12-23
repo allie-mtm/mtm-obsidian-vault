@@ -60,7 +60,7 @@ related:
 
 | # | Issue | Evidence | Flagged by | Fix asked for | Type | Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| A1 | Cloudflare bot filter blocks search and AI crawlers | Stratabeat's crawler got 403s, audit cut short; Seer: Claude named MTM in 0 of 80 answers, site cited 0 times in Claude; 12-14 requests posing as OAI-SearchBot, GPTBot, PerplexityBot, ClaudeBot, bingbot, Ahrefs, Screaming Frog = 403; 12-17 plain request = Cloudflare 403 | SE, SN, SB, IP, HubSpot AEO (10/30) | Check Cloudflare Security Events / AI Crawl Control for blocked verified bots; review Bot Fight Mode (on since 8/11); allow verified search + AI crawlers, keep spam/attack rules; share logs if asked | Maintenance | Settings changed 12-10 (Search/Training/Agents = Allow); firewall half NOT verified |
+| A1 | Cloudflare bot filter blocks search and AI crawlers | Stratabeat's crawler got 403s, audit cut short; Seer: Claude named MTM in 0 of 80 answers, site cited 0 times in Claude; 12-14 requests posing as OAI-SearchBot, GPTBot, PerplexityBot, ClaudeBot, bingbot, Ahrefs, Screaming Frog = 403; 12-17 plain request = Cloudflare 403 | SE, SN, SB, IP, HubSpot AEO (10/30) | Check Cloudflare Security Events / AI Crawl Control for blocked verified bots; review Bot Fight Mode (on since 8/11); allow verified search + AI crawlers, keep spam/attack rules; share logs if asked | Maintenance | Cause was Nexcess host rules, not Cloudflare. Search + AI crawlers load as of 12-23; older Chrome still 403 |
 | A2 | Cloudflare-managed robots.txt disallowed AI crawlers | SE: ~50 AI crawlers blocked, "looks like a default, not a decision"; SN screenshot: 11 training bots disallowed | SE, SN | Turn off/edit managed robots.txt | Maintenance | Cleared: 12-14 robots.txt has no AI-bot disallows |
 | A3 | Second scraper filter not addressed | Mark 12-01: "both were set up to keep out scrapers… we loosened the Cloudflare one" | Cultivate's own email | Confirm what the second filter is and whether it still blocks crawlers | Maintenance | Open |
 
@@ -252,6 +252,12 @@ related:
 | 12-17 night | Nexcess turned off a July rule that blocked ChatGPT's crawlers |
 | 12-18 AM | Allie's retest: ChatGPT-User, Bingbot, GPTBot, PerplexityBot, ClaudeBot now load. Still 403: OAI-SearchBot, and an older-browser rule. Sent to Mark for the Nexcess case |
 | 12-18 ~10:30 CT | Site slowdown, about 1 minute page loads. Mark: PHP workers spiking; likely bot traffic now that the July host rules are gone. Plans to use Cloudflare to balance it |
+| 12-21 | Nexcess cleared OAI-SearchBot (ChatGPT search); Cloudflare logged it visiting that night |
+| 12-22 evening | Nexcess turned off the July rule blocking Meta's crawler and added a rule allowing Bingbot (it was caught because it identifies as Chrome 116). Asked Mark to retest, case 58348281 |
+| 12-23 7:25 AM | Homepage test, one request each: Bingbot, Meta-ExternalAgent, OAI-SearchBot, Chrome 148 = 200. Chrome 116 (Ray ID a6e7b0aa3d240056-ORD) and Chrome 131 (Ray ID a6e7b0b7ba04e245-ORD) = 403 |
+
+- Still open: older Chrome browsers blocked at Nexcess; a real Bing visit not yet confirmed in the Cloudflare logs
+- Status on all 24 issues: [Website search fixes explained](https://claude.ai/artifact/7CKWUJ3yaYg5cWinR2uteu)
 
 - Risk: the fix for the slowdown must not bring back broad host blocks that shut out search and AI crawlers again
 - Likely load source to check: bots crawling uncached inventory filter URLs (same issue as B4)
