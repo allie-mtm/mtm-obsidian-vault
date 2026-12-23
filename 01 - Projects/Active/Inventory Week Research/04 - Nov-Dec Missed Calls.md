@@ -20,7 +20,7 @@ Finish the 2026 missed-lead audit by covering November 1 to December 22, while t
 ## What we know
 - The audit's transcripts ended October 30, so about a dozen longer November and December calls with no quote are still unidentified. They are listed at the end of the audit note.
 - Transcripts now run through December 22: 110 calls in November and 84 in December.
-- 207 answered calls from November 1 to December 22 have no audio. The Website pool and MTM - Rentals & Used lines are not recorded.
+- 207 answered calls from November 1 to December 22 have no audio. Nearly all were on the Website pool and MTM - Rentals & Used lines, which were not recorded until December 23, 2026. Those past calls can't be recovered.
 - 2026 so far: 264 new trailer callers, of which 158 were quoted and lost and 23 have only a call record.
 - Leadership framing: a brainstorm about solutions, never "sales is letting leads slip".
 

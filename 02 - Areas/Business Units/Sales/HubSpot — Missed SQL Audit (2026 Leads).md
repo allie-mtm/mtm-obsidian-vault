@@ -191,7 +191,7 @@ MJ asked for a list Brian can call from, by rep and most recent call first.
 
 - **Checked against:** HubSpot contacts and 2026 quotes, by phone, name, company and email. Callers a rep is already working were left off.
 - **Second numbers matter:** two callers were matched only through another phone or email given on the call.
-- **Not covered:** the Website pool and MTM - Rentals & Used lines are not recorded, and reps' personal phones and texts are not visible.
+- **Not covered:** calls on the Website pool and MTM - Rentals & Used lines, which were not recorded until December 23, 2026. Reps' personal phones and texts are not visible.
 - **Flag List tab:** the Call Date column no longer lines up with the callers. The call-back list uses dates from the call log.
 
 ### Why 54 callers have no HubSpot contact
@@ -210,4 +210,32 @@ New 2026 callers who reached MTM on one line only, and how many got a CallRail c
 | MTM East Coast - Paid | 5 of 8 | 0 of 24 |
 | MTM Facebook (for comparison) | 256 of 269 | 45 of 76 |
 
-- **Cause:** not confirmed. The CallRail to HubSpot connection settings for these lines need a look.
+- **When it broke:** May 26, 2026, about 10:40 am Central. The CallRail call log was matched to the calls logged in HubSpot by phone number and time.
+
+| CallRail calls that reached HubSpot | April 2 to May 26, 10:40 am | After, to Dec 22 |
+|---|---|---|
+| First-time callers | 355 of 355 | 333 of 1,057 |
+| Repeat callers | 203 of 209 | 44 of 1,152 |
+| All calls | 558 of 564 | 377 of 2,209 |
+
+- **Lines with no first-time caller's call logged since then (0 of 601):** Website, Website pool, East Coast - Paid, Rentals & Used, 4D, Eduardo - Marketing, Carl - Marketing, Bryan Byers - Marketing
+  - One of the 601 (a Website caller, August 13) did get a CallRail contact, with no call logged on it
+- **CallRail still creates some contacts:** about 270 since May 26, including "Wireless Caller" ones as late as December 9. Nearly all with a line listed come from the older lines (Midwest Paid Search, Facebook, Truck Paper, Parts & Service, Chicago, Spanish, Northeast)
+- **@call.com contacts:** 114 created January to May, 6 created after May 26, the newest on September 7
+
+| First-time callers since May 26 with no call logged in HubSpot | Count |
+|---|---|
+| Total | 724 |
+| Got a CallRail contact anyway | 2 |
+| Got a contact another way (form, rep or other) | 178 |
+| No new contact created | 544 |
+
+- **The 544 is not a count of people missing from HubSpot.** Some were already contacts from before May 26. In a check of 14 recent answered calls of 90 seconds or more, 6 were already in HubSpot and 8 were not
+- **All other lines together:** 333 of 456 first-time callers
+- **Cause:** not confirmed. Checked December 23 with nothing changed:
+  - CallRail is active, on the right HubSpot account, and set to "Create a new contact when no contact is found"
+  - Inbound calls, outbound calls and texts are all switched on, and there are no call filters
+  - HubSpot shows CallRail as connected, and the CallRail contact fields checked are plain text
+  - ReCAPTCHA is off on CallRail's HubSpot form (Call Tracking Email). HubSpot bot filtering is on, with 0 spam submissions. Last submission: September 9, 2026
+  - HubSpot lists two extra CallRail permissions that need re-authentication (workflows, meeting links). No link to the break is shown
+- **Next step:** CallRail support, with the date and time above

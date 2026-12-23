@@ -2,7 +2,7 @@
 type: project
 status: active
 created: 2026-12-23
-outcome: 14 research projects run in separate Claude chats while Allie works inventory
+outcome: 15 research projects run in separate Claude chats while Allie works inventory
 deadline: 2027-01-15
 area: Marketing
 tags: [project-index, research]
@@ -10,7 +10,7 @@ tags: [project-index, research]
 
 # 00 - Start Here
 
-14 project briefs. Each one runs in its own Claude chat, and you answer questions from your phone.
+15 project briefs. Each one runs in its own Claude chat, and you answer questions from your phone.
 
 ## How to start a project
 1. Open a new Terminal window on this Mac.
@@ -30,6 +30,7 @@ tags: [project-index, research]
 |---|---|---|
 | [[14 - Industry Pulse]] | Is the end dump market growing or shrinking, why, and what 2027 looks like | Jan 8 |
 | [[04 - Nov-Dec Missed Calls]] | New trailer callers nobody followed up with | Dec 30 |
+| [[15 - Real-Time Calls to HubSpot]] | How to get every real caller into HubSpot within minutes | Jan 8 |
 | [[12 - Re-Permission Email]] | Audience and email draft for your January 4 block | Dec 30 |
 | [[02 - Aluminum Price and Value]] | How we compare with East, Mac and Trailstar | Dec 31 |
 
@@ -70,6 +71,11 @@ cd ~ && claude -n "14 Industry Pulse" "Run project 14. In my vault at ~/Desktop/
 **04 - Nov-Dec Missed Calls**
 ```
 cd ~ && claude -n "04 Nov-Dec Missed Calls" "Run project 04. In my vault at ~/Desktop/MTM Trailers, open the folder 01 - Projects/Active/Inventory Week Research, read 00 - Start Here.md, then 04 - Nov-Dec Missed Calls.md, and start."
+```
+
+**15 - Real-Time Calls to HubSpot**
+```
+cd ~ && claude -n "15 Real-Time Calls to HubSpot" "Run project 15. In my vault at ~/Desktop/MTM Trailers, open the folder 01 - Projects/Active/Inventory Week Research, read 00 - Start Here.md, then 15 - Real-Time Calls to HubSpot.md, and start."
 ```
 
 **12 - Re-Permission Email**

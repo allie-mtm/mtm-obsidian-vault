@@ -40,7 +40,7 @@ tags: [hubspot, data-cleanup, callrail, duplicates]
 - **Note:** David Cummings' merged contact has no real email; it kept the @call.com address because the rep's contact had none.
 
 ## Round 2: contacts created in 2026 to date (scan 2026-12-08)
-- 148 CallRail contacts checked. **The newest @call.com contact was created 2026-09-07,** so CallRail appears to have stopped creating these contacts after that date (cause not yet checked).
+- 148 CallRail contacts checked. **The newest @call.com contact was created 2026-09-07,** so CallRail appears to have stopped creating these contacts after that date (the connection has been partly broken since May 26, 2026; see [[HubSpot — Missed SQL Audit (2026 Leads)]]).
 - 28 match a rep-created contact by phone (18 High, 10 Review). Review covers different-person names, same last name with a different first name (possible spouse), and business names. No CallRail number matched more than one contact.
 - The "2026 to Date" tab has a **Suggested Marketing Lead Source** column with a dropdown. It uses the rep's value if the contact already has one; otherwise it maps from the CallRail contact's traffic source under the rule above.
 - **New: "CallRail Tracking Source."** This field records which tracking number the person called. A Source Flag marks rows where it disagrees with the suggestion (9 rows). Example: Damschroder's traffic source is Organic Google, but he called the Truck Paper number.

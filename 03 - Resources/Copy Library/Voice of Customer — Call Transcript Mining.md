@@ -117,5 +117,6 @@ Buyers don't say "dump trailer." They say:
 | November 2026 | 110 |
 | December 2026 (through Dec 22) | 84 |
 
-- **Not recorded in CallRail:** Website pool (live since September 18, 2026) and MTM - Rentals & Used
+- **Recorded from December 23, 2026 on:** Website pool (live since September 18, 2026) and MTM - Rentals & Used. Earlier calls on these lines have no audio
+- **Recording consent:** MTM Trailers plays its own message on our side, not through CallRail
 - **Answered calls with no audio, Nov 1 to Dec 22, 2026:** 207
