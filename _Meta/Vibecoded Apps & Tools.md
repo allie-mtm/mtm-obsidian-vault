@@ -140,6 +140,7 @@ Double-click icons in **Desktop → Claude Stations** that open a scoped Claude 
 - **MTM Marketing Request Desk** — app changes + deploy handoffs, the desk-agenda / desk-scan jobs, and big desk passes (fill, triage). Station = `~/Desktop/mtm-marketing-request-desk/` (added 2026-11-10). `/desk` still works from any chat.
 - **MTM Warranty Center** — Drake's warranty app: changes, smoke tests, deploy handoffs, HubSpot/Acumatica wiring, SOP + Cheat Sheet. Station = `~/Desktop/mtm-warranty-center/` (added 2026-11-11).
 - **4D Quote Builder** — changes, price/option data, HubSpot sync, the in-app Feedback list, deploy handoffs. Station = `~/Desktop/mtm-4d-quote-builder/` (added 2026-11-11).
+- **Inventory Week Projects** — eight temporary one-project stations for the Dec 28-30 research; open one and say "start". Station = `~/Stations/inventory-week/` (added 2026-12-23).
 - **Mac Link M5** — talks to the Claude on the M4 laptop over Remote Control (station = `~/Stations/mac-link/`, added 2026-12-16).
 - **Uptime Club** app — no station yet (on hold, Allie 2026-11-11).
 

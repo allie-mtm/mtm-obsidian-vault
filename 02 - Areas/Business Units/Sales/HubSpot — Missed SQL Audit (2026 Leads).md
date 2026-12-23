@@ -255,5 +255,6 @@ CallRail > Integrations > Integration filters > MTM Trailers > Calls tab. The "A
 - **Google Analytics 4 filter row:** saved December 23, 2026. All numbers, all calls, any duration
 - **Microsoft Ads filter row:** saved December 23, 2026. Website pool, first-time callers, greater than 30s, same as Google Ads
 - **Confirmed working December 23, 2026:** a new caller at 10:54 am on Website pool, then Eduardo - Marketing. The contact was created within seconds and both calls were logged at 11:01 am, with one contact for the number
-- **Still to confirm:** a repeat call from an older contact logging without a duplicate
+- **Older contact confirmed December 23, 2026:** a contact created December 10 called at 12:16 pm. The call was logged and no duplicate was created
+- **First day:** all 6 finished calls from 10:54 am to 1:30 pm reached HubSpot. The 6 earlier that morning did not
 - **Past calls:** don't assume the fix brings them in. The 445 may need to be added separately

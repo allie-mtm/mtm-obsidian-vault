@@ -2,7 +2,7 @@
 type: project
 status: active
 created: 2026-12-23
-outcome: 15 research projects run in separate Claude chats while Allie works inventory
+outcome: 8 projects run in separate Claude chats while Allie works inventory
 deadline: 2027-01-15
 area: Marketing
 tags: [project-index, research]
@@ -10,17 +10,19 @@ tags: [project-index, research]
 
 # 00 - Start Here
 
-15 project briefs. Each one runs in its own Claude chat, and you answer questions from your phone.
+8 projects. Each one has its own chat waiting, and you answer questions from your phone.
 
 ## How to start a project
-1. Open a new Terminal window on this Mac.
-2. Copy the project's line from **Start lines** below, paste it and press Return.
-3. On your phone: Claude app → **Code** tab → tap the chat with that project's name.
+1. On this Mac, open **Desktop → Claude Stations → Inventory Week Projects** and double-click the project.
+2. Type **start**. You can also do this from your phone: Claude app → **Code** tab → tap the chat with that project's name.
 
-- Keep the Terminal window open, the lid open and the Mac plugged in and online. If it loses its connection for about 10 minutes, the chat stops.
+- **First time only:** each project asks whether you trust its folder. It starts on No, so press the down arrow to **Yes, I trust this folder**, then Return. If it also asks about loading the vault's files, say yes. This has to be done on the Mac, so open all eight once before you leave for inventory.
+- An open project does nothing until you say start.
+- Double-clicking a project again picks up the same chat.
+- Keep the Terminal windows open, the lid open and the Mac plugged in and online.
 - Chats may ask for permission to use a tool. You can approve that from the phone.
 - Reply to questions with the number and letter, such as "1A, 2B". "Defaults" accepts all the suggested answers.
-- Three or four chats at a time is plenty. They share the same usage limits.
+- Three or four running at a time is plenty. They share the same usage limits.
 
 ## Suggested order
 
@@ -29,120 +31,23 @@ tags: [project-index, research]
 | Project | What you get | Due |
 |---|---|---|
 | [[14 - Industry Pulse]] | Is the end dump market growing or shrinking, why, and what 2027 looks like | Jan 8 |
-| [[04 - Nov-Dec Missed Calls]] | New trailer callers nobody followed up with | Dec 30 |
-| [[15 - Real-Time Calls to HubSpot]] | How to get every real caller into HubSpot within minutes | Jan 8 |
-| [[12 - Re-Permission Email]] | Audience and email draft for your January 4 block | Dec 30 |
-| [[02 - Aluminum Price and Value]] | How we compare with East, Mac and Trailstar | Dec 31 |
+| [[02 - Aluminum Price and Value]] | How we compare with East, Mac and Trailstar | Dec 31, early findings by Tue 2:30pm |
+| [[15 - Real-Time Calls to HubSpot]] | A test version that turns a call into a complete HubSpot lead by itself | Jan 8 |
 
 ### Tuesday, December 29
 
 | Project | What you get | Due |
 |---|---|---|
-| [[09 - Southern Rentals]] | Whether southern rentals make sense, and where | Jan 4 |
-| [[13 - Lexie Rental Handoff]] | Everything that routes rentals to Ken today | Jan 4 |
+| [[13 - Lexie Rental Handoff]] | Your action plan, plus training guides for Lexie | Jan 4 |
+| [[16 - Weekly HubSpot Update Report]] | A weekly report for the sales team on potential SQLs that still need updating | Jan 8 |
 | [[01 - Year-End Marketing Review]] | 2026 cost per SQL and sales by lead source, for MJ | Jan 8 |
-| [[11 - Trademark Call Prep]] | Attorney questions and the ® rollout list | Jan 8 |
 
 ### Wednesday, December 30
 
 | Project | What you get | Due |
 |---|---|---|
 | [[05 - Why We Lose Deals]] | What is behind "Quote Expired" | Jan 8 |
-| [[10 - Channels Beyond Facebook and Google]] | Whether any new channels beat what we do now | Jan 11 |
 | [[03 - Straight North Visit Prep]] | Questions and scorecard for January 14 | Jan 12 |
-
-### After New Year's
-
-| Project | What you get | Due |
-|---|---|---|
-| [[06 - Spanish Search Demand]] | Whether Spanish pages or ads are worth it | Jan 15 |
-| [[07 - 4D and Rental Houses]] | Whether rental companies are a real 4D channel | Jan 15 |
-| [[08 - Tri-Axle Quarter Frame]] | Demand evidence for MJ's decision | Jan 15 |
-
-## Start lines
-
-### Monday, December 28
-
-**14 - Industry Pulse**
-```
-cd ~ && claude -n "14 Industry Pulse" "Run project 14. In my vault at ~/Desktop/MTM Trailers, open the folder 01 - Projects/Active/Inventory Week Research, read 00 - Start Here.md, then 14 - Industry Pulse.md, and start."
-```
-
-**04 - Nov-Dec Missed Calls**
-```
-cd ~ && claude -n "04 Nov-Dec Missed Calls" "Run project 04. In my vault at ~/Desktop/MTM Trailers, open the folder 01 - Projects/Active/Inventory Week Research, read 00 - Start Here.md, then 04 - Nov-Dec Missed Calls.md, and start."
-```
-
-**15 - Real-Time Calls to HubSpot**
-```
-cd ~ && claude -n "15 Real-Time Calls to HubSpot" "Run project 15. In my vault at ~/Desktop/MTM Trailers, open the folder 01 - Projects/Active/Inventory Week Research, read 00 - Start Here.md, then 15 - Real-Time Calls to HubSpot.md, and start."
-```
-
-**12 - Re-Permission Email**
-```
-cd ~ && claude -n "12 Re-Permission Email" "Run project 12. In my vault at ~/Desktop/MTM Trailers, open the folder 01 - Projects/Active/Inventory Week Research, read 00 - Start Here.md, then 12 - Re-Permission Email.md, and start."
-```
-
-**02 - Aluminum Price and Value**
-```
-cd ~ && claude -n "02 Aluminum Price and Value" "Run project 02. In my vault at ~/Desktop/MTM Trailers, open the folder 01 - Projects/Active/Inventory Week Research, read 00 - Start Here.md, then 02 - Aluminum Price and Value.md, and start."
-```
-
-### Tuesday, December 29
-
-**09 - Southern Rentals**
-```
-cd ~ && claude -n "09 Southern Rentals" "Run project 09. In my vault at ~/Desktop/MTM Trailers, open the folder 01 - Projects/Active/Inventory Week Research, read 00 - Start Here.md, then 09 - Southern Rentals.md, and start."
-```
-
-**13 - Lexie Rental Handoff**
-```
-cd ~ && claude -n "13 Lexie Rental Handoff" "Run project 13. In my vault at ~/Desktop/MTM Trailers, open the folder 01 - Projects/Active/Inventory Week Research, read 00 - Start Here.md, then 13 - Lexie Rental Handoff.md, and start."
-```
-
-**01 - Year-End Marketing Review**
-```
-cd ~ && claude -n "01 Year-End Marketing Review" "Run project 01. In my vault at ~/Desktop/MTM Trailers, open the folder 01 - Projects/Active/Inventory Week Research, read 00 - Start Here.md, then 01 - Year-End Marketing Review.md, and start."
-```
-
-**11 - Trademark Call Prep**
-```
-cd ~ && claude -n "11 Trademark Call Prep" "Run project 11. In my vault at ~/Desktop/MTM Trailers, open the folder 01 - Projects/Active/Inventory Week Research, read 00 - Start Here.md, then 11 - Trademark Call Prep.md, and start."
-```
-
-### Wednesday, December 30
-
-**05 - Why We Lose Deals**
-```
-cd ~ && claude -n "05 Why We Lose Deals" "Run project 05. In my vault at ~/Desktop/MTM Trailers, open the folder 01 - Projects/Active/Inventory Week Research, read 00 - Start Here.md, then 05 - Why We Lose Deals.md, and start."
-```
-
-**10 - Channels Beyond Facebook and Google**
-```
-cd ~ && claude -n "10 Channels Beyond Facebook and Google" "Run project 10. In my vault at ~/Desktop/MTM Trailers, open the folder 01 - Projects/Active/Inventory Week Research, read 00 - Start Here.md, then 10 - Channels Beyond Facebook and Google.md, and start."
-```
-
-**03 - Straight North Visit Prep**
-```
-cd ~ && claude -n "03 Straight North Visit Prep" "Run project 03. In my vault at ~/Desktop/MTM Trailers, open the folder 01 - Projects/Active/Inventory Week Research, read 00 - Start Here.md, then 03 - Straight North Visit Prep.md, and start."
-```
-
-### After New Year's
-
-**06 - Spanish Search Demand**
-```
-cd ~ && claude -n "06 Spanish Search Demand" "Run project 06. In my vault at ~/Desktop/MTM Trailers, open the folder 01 - Projects/Active/Inventory Week Research, read 00 - Start Here.md, then 06 - Spanish Search Demand.md, and start."
-```
-
-**07 - 4D and Rental Houses**
-```
-cd ~ && claude -n "07 4D and Rental Houses" "Run project 07. In my vault at ~/Desktop/MTM Trailers, open the folder 01 - Projects/Active/Inventory Week Research, read 00 - Start Here.md, then 07 - 4D and Rental Houses.md, and start."
-```
-
-**08 - Tri-Axle Quarter Frame**
-```
-cd ~ && claude -n "08 Tri-Axle Quarter Frame" "Run project 08. In my vault at ~/Desktop/MTM Trailers, open the folder 01 - Projects/Active/Inventory Week Research, read 00 - Start Here.md, then 08 - Tri-Axle Quarter Frame.md, and start."
-```
 
 ## Rules for every chat
 
@@ -151,7 +56,7 @@ cd ~ && claude -n "08 Tri-Axle Quarter Frame" "Run project 08. In my vault at ~/
 - Check the brief's "Ask Allie" list first. Drop anything the sources already answer, then send what is left as one numbered message with choices and a default.
 - Don't wait on an answer. Start the work that doesn't depend on it. If a default is safe, use it and say so.
 - After that, ask only when an answer changes the work. Group the questions.
-- This request approves the research and the drafts. It also covers one private artifact per project. It does not approve sending, publishing anywhere else, or changing anything.
+- This request approves the research and the drafts. It also covers one private artifact per project (two for 13). It does not approve sending, publishing anywhere else, or changing anything.
 
 ### Never without Allie's OK
 - Send or schedule an email, text, post or message, or contact anyone
@@ -209,6 +114,6 @@ Every project ends with a private web page (a Claude artifact) as well as its va
 
 | Project | Check before finishing |
 |---|---|
-| 14 - Industry Pulse | 02, 05, 08 and 09, if they have results |
-| 05 - Why We Lose Deals | 02 and 04 |
-| 10 - Channels Beyond Facebook and Google | 01 and 06 |
+| 14 - Industry Pulse | 02 and 05, if they have results |
+| 05 - Why We Lose Deals | 02 |
+| 16 - Weekly HubSpot Update Report | 15, to share the same call sorting |

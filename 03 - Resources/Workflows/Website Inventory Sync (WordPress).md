@@ -211,3 +211,10 @@ Aluminum units can include `Polished Bulkhead, Galvanized Suspension`, `No Liner
 - **TS191 is in Rhode Island** (Ken confirmed in the 12/22 rental meeting). The site is correct; the export's Kewanee location is wrong. Do not change it.
 - **Location mismatch:** R055 is at Manfredi's in Wingdale, NY; the site has no New York location.
 - **The full fleet export is the source of truth** for rental status and location, even when the renter name is blank. Exception: anything Ken or Allie confirms overrides it (TS191).
+
+### 2026-12-23 (sidewall "Array" bug fixed, checked against build sheets)
+- **Fix:** Cultivate fixed the "Array" bug on 12/23. All 33 rental pages loaded and none show "Array".
+- **Build sheet check:** 18 rental pages show a sidewall thickness. 17 match the build sheet: S155, S179, S264, SR016, T067, T130, T158, T163, T251, T263, T357, TR178, TR247, TR388, TR473, TS191, VR187.
+- **S338 does not match:** the site says "Smooth Side Double Walled Panels". The build sheet says "Welded Panels with 3/16" Inside Sheet". Allie to decide.
+- **S179:** floor thickness is missing on the site. The build sheet says 1/4".
+- **Not checked:** for-sale listings were not compared to build sheets.

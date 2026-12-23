@@ -22,6 +22,15 @@ tags: [meta, claude, stations, terminal, workflow]
 | **4D Quote Builder.command** | `~/Desktop/mtm-4d-quote-builder/` | Work on the 4D Quote Builder (source folder *is* the station): features, fixes, price/option data, HubSpot sync, the in-app Feedback list, zip deploy handoffs. Added 2026-11-11. |
 | **Mac Link M5.command** | `~/Stations/mac-link/` | Talks to the Claude on the M4 laptop (session name **Mac Link M4**). Say "tell my other computer to..." Added 2026-12-16. |
 
+### Inventory Week Projects (temporary, added 2026-12-23)
+
+Eight one-project stations in `Desktop/Claude Stations/Inventory Week Projects/`: 01, 02, 03, 05, 13, 14, 15 and 16. Open one and say **start**, on the Mac or from the phone.
+
+- Station folders: `~/Stations/inventory-week/<number>-<name>/`. Each `CLAUDE.md` points to its brief in the vault: [[00 - Start Here]]
+- They use the `link` launch option, so each shows on the phone under its project name and only one window opens per project
+- Default Terminal color; icons are `~/Stations/_icons/iw-*.png`
+- **When the projects are done:** remove the launcher folder, `~/Stations/inventory-week/` and the matching lines in `~/.claude/statusline.sh`
+
 Double-click → Terminal opens in the station → health check → auto-resumes the last chat (or starts fresh if there's none).
 
 ## How "the" Marketing Management note is chosen
