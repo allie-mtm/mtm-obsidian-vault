@@ -39,7 +39,7 @@ tags: [project-index, research]
 | Project | What you get | Due |
 |---|---|---|
 | [[13 - Lexie Rental Handoff]] | Your action plan, plus training guides for Lexie | Jan 4 |
-| [[16 - Weekly HubSpot Update Report]] | A weekly report for the sales team on potential SQLs that still need updating | Jan 8 |
+| [[16 - Weekly HubSpot Update Report]] | A weekly reminder to reps about potential SQLs that need updating, and a flag to Brian if nothing is done | Jan 8 |
 | [[01 - Year-End Marketing Review]] | 2026 cost per SQL and sales by lead source, for MJ | Jan 8 |
 
 ### Wednesday, December 30

@@ -153,7 +153,7 @@ Follow the artifact rules in `00 - Start Here.md`.
 ## Ask Allie (phone)
 1. How should contacts get created? **A)** Automatically when it's clearly a buyer, with unclear ones sent for a quick look **B)** All automatically **C)** All approved first. *Default: A*
 2. Who gets unclear calls to check? **A)** You **B)** The rep **C)** Brian. *Default: A while testing*
-3. If a rep hasn't followed up, who hears about it? **A)** The rep, then Brian **B)** The rep, then you. *Default: A*
+3. If a rep hasn't followed up, the rep gets a reminder first, then Brian is alerted if nothing is done (Brian's request, December 23). How long before each one? *Default: one business day, then three more*
 4. Are you a CallRail admin, or is someone else? *Default: check the account*
 
 ## Done when
