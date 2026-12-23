@@ -49,7 +49,7 @@ Work out how to get every real buyer who calls into HubSpot within minutes of th
   - Before that time, 558 of 564 calls since April 2 reached HubSpot. After it, 377 of 2,209 did.
   - No first-time caller's call has been logged in HubSpot since then from Website, Website pool, East Coast - Paid, Rentals & Used, 4D, or the Marketing lines for Eduardo, Carl and Bryan Byers (0 of 601).
   - CallRail still creates some contacts, mostly from the older lines. Some callers with no call logged are already in HubSpot from a form, a rep or an earlier contact, so check for an existing contact before counting anyone as missing.
-  - **Cause: a CallRail integration filter.** HubSpot only gets first-time callers, over 30 seconds, on 9 chosen numbers. Allie added a separate HubSpot row with all numbers and all calls on December 23, 2026. Confirm that calls from the blocked lines now reach HubSpot.
+  - **Cause: a CallRail integration filter.** HubSpot only gets first-time callers, over 30 seconds, on 9 chosen numbers. Allie added a separate HubSpot row with all numbers and all calls on December 23, 2026. Confirmed the same day on Website pool and Eduardo - Marketing: the contact appeared within seconds and the calls were logged about 7 minutes later, but the contact had no owner and only a placeholder @call.com email.
   - Check whether this is fixed before designing anything. A working connection creates the contact, but not the email, the qualification or the rep follow-up.
 - Website pool and MTM - Rentals & Used calls have audio only from December 23, 2026, when recording was turned on.
 - Calls and texts on reps' own cell phones never reach CallRail.

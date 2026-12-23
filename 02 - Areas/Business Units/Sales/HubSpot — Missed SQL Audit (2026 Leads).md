@@ -250,5 +250,9 @@ CallRail > Integrations > Integration filters > MTM Trailers > Calls tab. The "A
 - **Google Ads has its own row:** Website pool, first-time callers, over 30 seconds
 - **Ruled out:** none of the 108 HubSpot workflows deletes contacts or clears emails. From October 23 to December 23, no CallRail contact was deleted and no @call.com email was removed. Workflow 1775094699 only sets @call.com contacts to non-marketing
 - **Fix saved December 23, 2026:** Allie added a separate HubSpot row with all numbers, all calls, any duration, all tags and all lead scores. The "All other integrations" and Google Ads rows are unchanged
-- **Still to confirm:** a new call from a blocked line reaching HubSpot, and a repeat call logging on the existing contact
+- **Google Analytics 4:** Active since December 23, 2026. It had been Pending because the API secret was blank
+- **Microsoft Ads:** reconnected December 23, 2026 under marketing@mtmbuilt.com, account Midwest Trailer Manufacturing LLC. It had been failing under an old Chicago Martech login
+- **Filter rows still needed:** Google Analytics 4 and Microsoft Ads each need their own row, because they still follow "All other integrations"
+- **Confirmed working December 23, 2026:** a new caller at 10:54 am on Website pool, then Eduardo - Marketing. The contact was created within seconds and both calls were logged at 11:01 am, with one contact for the number
+- **Still to confirm:** a repeat call from an older contact logging without a duplicate
 - **Past calls:** don't assume the fix brings them in. The 445 may need to be added separately
