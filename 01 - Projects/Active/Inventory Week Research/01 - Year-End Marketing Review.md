@@ -1,6 +1,6 @@
 ---
 type: project
-status: ready
+status: waiting on Allie
 created: 2026-12-23
 outcome: 2026 marketing results for MJ, centered on cost per SQL and sales by lead source
 deadline: 2027-01-08
@@ -78,3 +78,20 @@ Follow the artifact rules in `00 - Start Here.md`.
 - Cost per SQL by source and sales per rep by source are both complete, with match rates shown
 - 2027 recommendations each point to a number in the report
 - The January refresh list is written
+
+## Result
+**Where it stands (December 28, 2026):** draft written. The private page is not built yet, because August to December spend is missing.
+
+- Draft for MJ: [[2026-12-28 Year-End Marketing Review 2026 (DRAFT)]]
+- Rep results, separate for Allie: [[2026-12-28 Sales by Rep and Lead Source 2026 (Allie only)]]
+
+### Needed from Allie
+- Sign in to https://mtmpaidmedia.com/app in Chrome on the Mac
+- Tracey Road's first touch: Bing, Meta or referral
+- Spend outside the tracker, if any
+
+### Next steps
+1. Pull July to December spend from the tracker
+2. Finish cost per SQL for Q3 and Q4, then recheck the 2027 suggestions
+3. Build the private page
+4. Refresh after December 31 from the list in the draft

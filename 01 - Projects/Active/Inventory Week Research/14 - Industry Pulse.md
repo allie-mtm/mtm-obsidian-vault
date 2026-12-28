@@ -1,6 +1,6 @@
 ---
 type: project
-status: ready
+status: in progress
 created: 2026-12-23
 outcome: A sourced read on whether the end dump trailer industry is growing or shrinking, why, and what 2027 looks like
 deadline: 2027-01-08
