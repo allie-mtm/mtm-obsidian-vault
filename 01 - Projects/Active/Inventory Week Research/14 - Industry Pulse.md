@@ -1,6 +1,6 @@
 ---
 type: project
-status: in progress
+status: waiting on Allie
 created: 2026-12-23
 outcome: A sourced read on whether the end dump trailer industry is growing or shrinking, why, and what 2027 looks like
 deadline: 2027-01-08
@@ -139,3 +139,10 @@ Follow the artifact rules in `00 - Start Here.md`.
 - The six main questions each have a direct answer and a confidence rating
 - Every sales meeting claim above is marked confirmed, partly true, contradicted or no evidence
 - November Polk data (expected mid-January) is listed as a follow-up
+
+## Result
+- **Answer:** Dump trailer registrations fell about 15% for January to September 2026, while hauling work held up. 2027 looks roughly flat.
+- **Note:** [[02 - Areas/Business Units/Sales/Market Research/2026-12-28 Industry Pulse - 2026 Review and 2027 Outlook]]
+- **Private page:** https://claude.ai/artifact/S7x2VkiJj8xcApfas6zJjg
+- **Waiting on:** the belly dump decision due December 31, asking Polk for matched 2025 and 2026 pulls, and confirming the Illinois weight change
+- **Follow-up:** add November Polk data, expected mid-January. Projects 02 and 05 had no results to compare as of December 28.

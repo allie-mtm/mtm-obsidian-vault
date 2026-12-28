@@ -1,6 +1,6 @@
 ---
 type: project
-status: ready
+status: waiting on Allie
 created: 2026-12-23
 outcome: A working test version that turns a finished call into a complete HubSpot lead without waiting on a rep, ready for Allie to review
 deadline: 2027-01-08
@@ -163,3 +163,10 @@ Follow the artifact rules in `00 - Start Here.md`.
 - There is a plan for getting emails and for using these callers in remarketing
 - The test version runs start to finish on past calls, and Allie has the review file
 - Allie could approve going live from the note, knowing each step and its cost
+
+## Result
+- **Answer:** yes. About 7 minutes after a normal call, a little over 20 at worst, for about $15 a month.
+- **Note:** [[2026-12-28 Real-Time Calls to HubSpot]]
+- **Page:** [Calls to HubSpot](https://claude.ai/artifact/CV2tj9pRtSMt6ivHNXpW9t) (private)
+- **Review file:** `~/mtm-calls-to-hubspot/output/Review - Calls to HubSpot.xlsx`
+- **Waiting on:** Allie's marks in the review file and the six decisions at the top of the note. Nothing is live.
