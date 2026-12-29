@@ -25,7 +25,7 @@ tags: [reporting, year-end, paid-media, cost-per-sql]
 - **Meta and Google cost about the same per new customer:** $1,524 for Meta and $1,613 for Google.
 - **They get there differently.** Meta's SQLs cost less ($138 vs. $336). Google's close at about twice the rate (21% vs. 9%).
 - **Neither one got more expensive than 2025 at the same age.** Meta is flat. Google is 6% to 12% lower.
-- **Bing, TikTok and LinkedIn cost $39,878** and produced 65 SQLs, 6 trailers and 4 new customers. All three are already paused.
+- **Bing, TikTok and LinkedIn can't be judged on 2026 numbers.** They cost $39,878 and show 65 SQLs, but tracking problems hid some of their results. Another 18 SQLs that clicked a Bing or TikTok ad are recorded under Meta, Google or no ad channel. All three are paused.
 - **TruckPaper sold 89 trailers, and 60 of them went to Platinum Trailer Solutions.**
 - **Paid cost per SQL rose during the year,** from $193 in Q1 to $288 in Q3.
 
@@ -43,6 +43,30 @@ tags: [reporting, year-end, paid-media, cost-per-sql]
 
 - TruckPaper is a listing site. Most of its buyers call a rep, so judge it on sales, not on cost per SQL.
 - New customers are buyers marked new in the Sales Performance sheet, by first-touch source.
+- Bing, TikTok and LinkedIn figures are what was recorded. See the next section.
+
+### Tracking problems on Bing, TikTok and LinkedIn
+
+| Channel | SQLs recorded | More SQLs with its ad click | Where those are recorded | Cost per SQL, recorded | Cost per SQL, counting both |
+|---|---|---|---|---|---|
+| Bing | 40 | 11 | Google 5, Meta 3, organic search 3 | $437 | $343 |
+| TikTok | 25 | 10 | Meta 5, Bing 3, Google 1, no source 1 | $603 | $431 |
+| LinkedIn | 0 | 0 found | None | No SQLs | No SQLs |
+
+| SQLs, counting both | Q1 | Q2 | Q3 | Q4 (partial) |
+|---|---|---|---|---|
+| Bing | 17 | 18 | 13 | 3 |
+| Bing cost per SQL | $277 | $360 | $318 | $711 |
+| TikTok | 31 | 3 | 1 | 0 |
+| TikTok cost per SQL | $144 | $1,437 | $3,789 | No SQLs |
+
+- **Bing's Q3 drop was mostly tracking.** 8 of its 13 Q3 SQLs are recorded under another source. All 8 first came from a Google ad, a Meta ad or organic search, then sent a form from a Bing ad link.
+- **Bing never ran with clean tracking.** Its links were copied from Google and fixed on November 20, the day it was paused.
+- **TikTok did get leads after June.** Two people came from its ads on July 30 and September 28, and one became an SQL. Both are recorded as Meta. Its tracked phone number also got 4 calls.
+- **TikTok still slowed down.** Even with those counted, $6,282 from July on shows 2 ad leads.
+- **LinkedIn is unknown.** No hidden leads turned up in HubSpot or CallRail. HubSpot holds no LinkedIn click IDs at all, so missed leads would leave no trace.
+- **"Counting both" shares credit.** Many of these people also clicked another channel's ad, so do not compare it directly with Meta's $138 or Google's $336.
+- **Totals do not change.** Total SQLs, spend and sales are the same. The sales sheet shows no buyer with Bing, TikTok or LinkedIn as last touch and another source as first touch. One Google customer (2 trailers, $102,243) also used a Bing ad link.
 
 ### Cost per SQL by quarter
 
@@ -51,11 +75,12 @@ tags: [reporting, year-end, paid-media, cost-per-sql]
 | Meta | $110 | $142 | $142 | $163 |
 | Google | $271 | $266 | $416 | $489 |
 | Bing | $277 | $405 | $828 | $1,067 (2 SQLs) |
-| TikTok | $195 | $2,156 (2 SQLs) | No SQLs | No SQLs |
+| TikTok | $195 | $2,156 (2 SQLs) | None recorded | None recorded |
 | TruckPaper | $693 | $2,305 | $3,765 | $1,915 |
 | **Total paid** | **$193** | **$277** | **$288** | **$281** |
 
 - Q4 will come down as recent leads qualify.
+- Bing and TikTok are recorded SQLs only.
 
 ### Cost per lead by quarter
 
@@ -64,7 +89,7 @@ tags: [reporting, year-end, paid-media, cost-per-sql]
 | Meta | $41 | $56 | $86 | $90 |
 | Google | $95 | $118 | $199 | $199 |
 | Bing | $135 | $203 | $296 | $711 |
-| TikTok | $118 | $718 | No leads | No leads |
+| TikTok | $118 | $718 | None recorded | None recorded |
 | TruckPaper | $630 | $1,793 | $2,824 | $1,915 |
 
 ### Spend by quarter
@@ -195,16 +220,18 @@ New customers who bought in 2026, divided by 2026 SQLs from the same source. Som
 | Google | More, in steps, Search only | 21% close ratio. Spend rose 18% from Q1 to Q2 and cost per SQL held ($271 to $266) | Cost per SQL was $416 in Q3, when Performance Max reached 25% of spend with 1 conversion. Performance Max improved after the November territory cleanup |
 | Meta | Same | Lowest cost per SQL ($138) and $1,524 per new customer | Spend rose 17% from Q1 to Q2 and SQLs fell from 179 to 162, so more money did not bring more SQLs |
 | TruckPaper | Same through the February restart, then judge on new customers | 29 trailers outside Platinum, 12 new customers | $3,342 per new customer, about twice Meta and Google |
-| Bing | None | $437 per SQL and 3 new customers on $17,475 | Q1 was close to Google ($277 vs. $271). Some Bing leads were recorded as Google before November 20 |
-| TikTok | None (paid) | No leads after June on $6,282 | Q1 cost per SQL was $195 |
-| LinkedIn | None beyond the $500 credit | No SQLs on $7,335 | None found |
+| Bing | Can't tell yet. First of the three to test again | 11 more SQLs used a Bing ad link, and it never ran with clean tracking | $437 per recorded SQL and 3 new customers on $17,475 |
+| TikTok | Can't tell yet. Keep paused until a test lead records correctly | 10 more SQLs clicked its ads, and Q1 was strong ($144 to $195 per SQL) | Only 2 ad leads found after June on $6,282, and 1 new customer all year |
+| LinkedIn | Can't tell yet. Use the $500 credit to test tracking | HubSpot recorded no LinkedIn click IDs, so results can't be confirmed | One lead and no SQLs on $7,335 |
 
-- **Money available:** Bing, TikTok and LinkedIn used $39,878 in 2026.
+- **Before spending on Bing, TikTok or LinkedIn again:** send one test lead through each ad link and confirm HubSpot records the right source. Then judge each one after 60 days.
+- **Money not in use while they are paused:** $39,878, the 2026 spend on all three.
 - **Suggested stop point for added Google Search money:** cost per SQL above $336, this year's average, once leads are 60 days old.
 
 ## Limits of these numbers
 - Spend is ad platforms and TruckPaper only. Trade shows, print, swag, agencies and other marketing costs are left out on purpose.
-- Before November 20, some Bing leads were recorded as Google. Bing may be slightly low and Google slightly high.
+- Bing, TikTok and LinkedIn results are incomplete, and Meta and Google include some of their leads. Clicks that lost their tracking can't be recovered, so the real number could be higher than what was found.
+- Some TikTok leads recorded in Q1 first came from another channel, so its labels are off in both directions.
 - 2025 sales used one source field until December 2025. 2026 uses first touch and last touch. Source-by-source sales growth is not a fair comparison.
 - The Sales Performance sheet's rep table adds up to $31.69M. Its order rows add up to $31.41M, which matches its product table in all four quarters. This report uses the order rows.
 - 8 open Q4 orders ($576,538) are not counted as closed.

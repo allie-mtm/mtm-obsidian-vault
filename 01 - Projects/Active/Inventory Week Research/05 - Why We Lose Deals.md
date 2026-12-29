@@ -1,6 +1,6 @@
 ---
 type: project
-status: ready
+status: waiting on Allie
 created: 2026-12-23
 outcome: The reasons new trailer deals are lost, as far as the evidence shows, with fixes where they are supported
 deadline: 2027-01-08
@@ -84,3 +84,9 @@ Follow the artifact rules in `00 - Start Here.md`.
 - At least 150 expired deals are coded, with the unknown share stated
 - The rep view and the buyer view are explained side by side
 - Each fix names who would own it
+
+## Result
+- **Report:** [[02 - Areas/Business Units/Sales/Market Research/2026-12-29 Why We Lose Deals|2026-12-29 Why We Lose Deals]]
+- **Private page:** https://claude.ai/artifact/8CNNRikw8ZeC3qB5v8Ws17
+- **Answer:** 70% of expired-quote customers have no reason on record, and about 10% bought from us anyway. Among known reasons, "not yet" leads at 41%, then price 18%, financing 17% and used 14%.
+- **Waiting on Allie:** whether to share it with Brian, and who calls 20 to 30 silent buyers with the draft script.

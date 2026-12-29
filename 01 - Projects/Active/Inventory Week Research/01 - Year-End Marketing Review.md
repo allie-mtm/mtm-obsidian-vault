@@ -91,6 +91,7 @@ Follow the artifact rules in `00 - Start Here.md`.
 - Rep results stay out of MJ's version
 - All Tracey Road trailers count as Meta
 - Ad spend only: no trade shows, print, swag or agencies
+- Bing, TikTok and LinkedIn had tracking issues, so their 2026 results are not a fair read. The report now shows 18 more SQLs that clicked Bing or TikTok ads, and the 2027 suggestion for all three is "can't tell yet"
 
 ### Needed from Allie
 - OK on the 2027 suggestions, mainly Google Search as the one channel that gets more

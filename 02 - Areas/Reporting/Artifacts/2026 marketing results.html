@@ -60,7 +60,7 @@ summary:focus-visible{outline:2px solid var(--red);outline-offset:2px}
 summary .t{font-weight:700}
 summary .s{grid-column:1/-1;font-size:14px;color:var(--soft)}
 .pill{font-size:13px;font-weight:600;padding:2px 8px;border-radius:99px;border:1px solid currentColor;white-space:nowrap}
-.pill.more{color:var(--green)}.pill.same{color:var(--amber)}.pill.none{color:var(--redt)}.pill.na{color:var(--soft)}
+.pill.more{color:var(--green)}.pill.same{color:var(--amber)}.pill.hold{color:light-dark(#2f5d9b,#8fb8f0)}.pill.na{color:var(--soft)}
 details[open] summary .t{color:var(--redt)}
 .nums{grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fit,minmax(112px,1fr));gap:10px;margin:0}
 .nums div{background:var(--panel);border-radius:6px;padding:10px 12px;display:flex;flex-direction:column}
@@ -94,7 +94,7 @@ ul.cv{padding-left:18px;margin:8px 0 0;max-width:80ch}ul.cv li{margin-bottom:6px
 <header class="band hero">
 <div class="wrap">
 <h1>Meta and Google cost about the same per new customer</h1>
-<p class="lede">$1,524 of ad spend per new customer on Meta, $1,613 on Google. Meta's SQLs cost less, and Google's close about twice as often. New trailer sales are up 16% on 2025 and SQLs are up 31%.</p>
+<p class="lede">$1,524 of ad spend per new customer on Meta, $1,613 on Google. Meta's SQLs cost less, and Google's close about twice as often. New trailer sales are up 16% on 2025 and SQLs are up 31%. Bing, TikTok and LinkedIn had tracking problems, so their numbers are incomplete.</p>
 <dl class="tot">
 <div><dt>Ad spend</dt><dd>$239,320</dd></div>
 <div><dt>SQLs, all sources</dt><dd>2,007</dd></div>
@@ -122,7 +122,7 @@ ul.cv{padding-left:18px;margin:8px 0 0;max-width:80ch}ul.cv li{margin-bottom:6px
 <input id="q" type="search" placeholder="Search, e.g. Bing, referral, promo" aria-label="Search sources and campaigns">
 <select id="sr" aria-label="Filter by source"></select>
 <select id="qt" aria-label="Filter by quarter"><option value="">Full year</option><option value="0">Q1</option><option value="1">Q2</option><option value="2">Q3</option><option value="3">Q4 (partial)</option></select>
-<select id="sg" aria-label="Filter by 2027 suggestion"><option value="">All 2027 suggestions</option><option value="more">More</option><option value="same">Same</option><option value="none">None</option><option value="na">Not an ad channel</option></select>
+<select id="sg" aria-label="Filter by 2027 suggestion"><option value="">All 2027 suggestions</option><option value="more">More</option><option value="same">Same</option><option value="hold">Can't tell yet</option><option value="na">Not an ad channel</option></select>
 <button id="ex" type="button">Open all</button>
 <button id="rs" type="button">Reset</button>
 <span class="count" id="ct" aria-live="polite"></span>
@@ -164,7 +164,15 @@ ul.cv{padding-left:18px;margin:8px 0 0;max-width:80ch}ul.cv li{margin-bottom:6px
 <div class="wrap">
 <h2>Cost per SQL rose through Q3</h2>
 <div class="scroll"><table><thead><tr><th>Channel</th><th>Q1</th><th>Q2</th><th>Q3</th><th>Q4*</th></tr></thead><tbody id="qtab"></tbody></table></div>
-<p class="src">*Q4 is partial and will come down as recent leads qualify. A dash means there were no SQLs.</p>
+<p class="src">*Q4 is partial and will come down as recent leads qualify. A dash means no SQLs were recorded.</p>
+<h2 style="margin-top:36px">What tracking hid</h2>
+<p>These people clicked a Bing or TikTok ad and became SQLs, but are recorded under another source.</p>
+<div class="scroll"><table><thead><tr><th>Channel</th><th>SQLs recorded</th><th>More found</th><th>Cost per SQL, recorded</th><th>Counting both</th></tr></thead><tbody>
+<tr><td>Bing</td><td>40</td><td>11</td><td>$437</td><td>$343</td></tr>
+<tr><td>TikTok</td><td>25</td><td>10</td><td>$603</td><td>$431</td></tr>
+<tr><td>LinkedIn</td><td>0</td><td>0</td><td>-</td><td>-</td></tr>
+</tbody></table></div>
+<p class="src">Three people are counted for both Bing and TikTok, so this is 18 SQLs beyond the 65 recorded. Many also clicked another channel's ad, so "counting both" shares credit and isn't directly comparable with Meta or Google.</p>
 </div>
 </section>
 
@@ -189,7 +197,7 @@ ul.cv{padding-left:18px;margin:8px 0 0;max-width:80ch}ul.cv li{margin-bottom:6px
 <ul class="cv">
 <li>December and Q4 are partial until the January refresh.</li>
 <li>47% of SQLs have no lead source. Some of them first came from an ad, so paid channels are undercounted.</li>
-<li>Before November 20, some Bing leads were recorded as Google. Bing may be slightly low and Google slightly high.</li>
+<li>Bing, TikTok and LinkedIn results are incomplete, and Meta and Google include some of their leads. Clicks that lost their tracking can't be recovered.</li>
 <li>Spend covers ad platforms and TruckPaper only. Trade shows, print, swag and agencies are not included.</li>
 <li>2025 sales were recorded with a different source field, so sales growth by source isn't shown.</li>
 <li>Promo figures show which offers buyers used, not how many sales each offer caused.</li>
@@ -217,21 +225,21 @@ const PAID=[
  y:'TruckPaper is a listing site and most buyers call a rep, so sales matter more than cost per SQL. Outside its largest account it sold 29 trailers and $1.6M.',
  a:'It cost $3,342 per new customer, about twice Meta and Google.',
  k:'Restart in February as planned, then judge it on new customers. Paused since November 20.'},
-{id:'bing',n:'Bing',c:'#7d8fb3',sg:'none',sp:[4717,6486,4138,2134],ld:[35,32,14,3],sq:[17,16,5,2],tr:[0,3,1,0],sa:[0,164395,68865,0],nc:3,
- s:'Started level with Google, then faded',
- y:'3 new customers on $17,475. Cost per SQL went from $277 in Q1 to $828 in Q3.',
- a:'Q1 cost per SQL was close to Google\'s ($277 vs. $271). Some Bing leads were also recorded as Google before November 20, so its results may be slightly low.',
- k:'Leave it off. Paused since November 20.'},
-{id:'tiktok',n:'TikTok',c:'#a9abb2',sg:'none',sp:[4475,4311,3789,2493],ld:[38,6,0,0],sq:[23,2,0,0],tr:[2,0,0,0],sa:[121152,0,0,0],nc:1,
- s:'No leads after June',
- y:'$6,282 spent from July on with no recorded leads. One new customer all year.',
- a:'Q1 was strong: 23 SQLs at $195 each.',
- k:'No paid budget for now. Paused since November 30.'},
-{id:'linkedin',n:'LinkedIn',c:'#6b6d72',sg:'none',sp:[3704,2631,1000,0],ld:[1,0,0,0],sq:[0,0,0,0],tr:[0,0,0,0],sa:[0,0,0,0],nc:0,
- s:'One lead, no SQLs, no sales',
- y:'$7,335 produced one lead and no SQLs.',
- a:'Nothing in the numbers argues for keeping it.',
- k:'Use the existing $500 ad credit, and nothing beyond it. Paused since November 20.'}
+{id:'bing',n:'Bing',c:'#7d8fb3',sg:'hold',ex:[0,2,8,1],sp:[4717,6486,4138,2134],ld:[35,32,14,3],sq:[17,16,5,2],tr:[0,3,1,0],sa:[0,164395,68865,0],nc:3,
+ s:'Tracking hid part of its results, mostly in Q3',
+ y:'11 more SQLs used a Bing ad link but are recorded as Google (5), Meta (3) or organic search (3). Counting them, cost per SQL is $343 for the year and $318 in Q3. Its links were fixed November 20, the day it was paused, so it never ran with clean tracking.',
+ a:'$437 per recorded SQL and 3 new customers on $17,475. The 11 extra SQLs first came from another source, so Bing shares credit for them.',
+ k:'First of the three to test again. Send a test lead through a Bing ad to confirm it records correctly, then judge it after 60 days.'},
+{id:'tiktok',n:'TikTok',c:'#a9abb2',sg:'hold',ex:[8,1,1,0],sp:[4475,4311,3789,2493],ld:[38,6,0,0],sq:[23,2,0,0],tr:[2,0,0,0],sa:[121152,0,0,0],nc:1,
+ s:'Strong Q1, and later leads were recorded as Meta',
+ y:'10 more SQLs clicked a TikTok ad but are recorded as Meta (5), Bing (3), Google (1) or no source (1). Counting them, cost per SQL is $431 for the year and $144 in Q1.',
+ a:'It still slowed down. Only 2 ad leads turned up from July on, against $6,282 of spend. One new customer all year.',
+ k:'Keep it paused until a test lead records as TikTok, then decide on a small test. Paused since November 30.'},
+{id:'linkedin',n:'LinkedIn',c:'#6b6d72',sg:'hold',ex:[0,0,0,0],sp:[3704,2631,1000,0],ld:[1,0,0,0],sq:[0,0,0,0],tr:[0,0,0,0],sa:[0,0,0,0],nc:0,
+ s:'One lead recorded, and no way to confirm the rest',
+ y:'HubSpot holds no LinkedIn click IDs at all, so missed leads would leave no trace.',
+ a:'$7,335 shows one lead and no SQLs. No hidden leads turned up in HubSpot or in call records.',
+ k:'Use the existing $500 ad credit to test tracking before spending more. Paused since November 20.'}
 ];
 const OTH=[
 {id:'customer',n:'Existing customers',tr:[28,37,12,11],sa:[1412138,1765292,672325,596954],s:'Repeat buyers',y:'The largest group that costs no ad money: 88 trailers.',k:'Q1 and Q2 had 65 of the 88 trailers.'},
@@ -248,7 +256,7 @@ const PROMO=[
 {id:'xmas',n:'Christmas Came Early',qs:[3],when:'December, partial',t:13,v:796125,s:'Fewer leads than last year, better qualified',y:'First 7 days vs. 2025: leads 108 to 54, SQLs 31 to 22.',k:'The share of leads that became SQLs rose from 34% to 41%. Full results come with the January refresh.'},
 {id:'uptime',n:'Uptime Club launch',qs:[2],when:'July',s:'Meta leads were half of July 2025',y:'Meta leads went from 92 to 46 vs. July 2025, compared at the same age.',k:'July was the lowest month of the year for all leads (198).'}
 ];
-const L={more:'2027: more',same:'2027: same',none:'2027: none',na:'Not an ad channel'};
+const L={more:'2027: more',same:'2027: same',hold:'2027: can\'t tell yet',na:'Not an ad channel'};
 const $=i=>document.getElementById(i),sum=a=>a.reduce((x,y)=>x+y,0);
 const usd=n=>'$'+Math.round(n).toLocaleString('en-US'),big=n=>n>=999500?'$'+(n/1e6).toFixed(1)+'M':n>=1000?'$'+Math.round(n/1000)+'K':usd(n);
 const num=n=>n.toLocaleString('en-US');
@@ -263,8 +271,9 @@ function nums(i,q){
  let h='';
  if(i.sp)h+=cell('Ad spend',usd(at(i.sp,q)));
  if(i.ld)h+=cell('Leads',num(at(i.ld,q)));
- if(i.sq)h+=cell('SQLs',num(at(i.sq,q)));
- if(i.sp)h+=cell('Cost per SQL',at(i.sq,q)?per(at(i.sp,q),at(i.sq,q)):'No SQLs');
+ if(i.sq)h+=cell(i.ex?'SQLs recorded':'SQLs',num(at(i.sq,q)));
+ if(i.sp)h+=cell('Cost per SQL',at(i.sq,q)?per(at(i.sp,q),at(i.sq,q)):'None recorded');
+ if(i.ex)h+=cell('More SQLs with its ad click',at(i.ex,q));
  if(i.tr)h+=cell('Trailers sold',num(at(i.tr,q)))+cell('Sales',big(at(i.sa,q)));
  if(i.sp&&q==='')h+=cell('New customers',i.nc)+cell('Spend per new customer',i.nc?per(sum(i.sp),i.nc):'None');
  if(i.t)h+=cell('Trailers sold',i.t)+cell('Sales',big(i.v));
@@ -281,7 +290,7 @@ function draw(){
  document.querySelectorAll('#list details').forEach(d=>{if(open.has(d.dataset.id))d.open=true});
  $('ct').textContent=`${c} of ${PAID.length+OTH.length+PROMO.length} shown`;
  $('sr').value=ch;
- $('flow').innerHTML=PAID.map(p=>`<button class="st" type="button" data-a="${p.id}" aria-pressed="${ch===p.id}"><b>${p.n}</b><span class="n">${at(p.sq,q)?per(at(p.sp,q),at(p.sq,q)):'None'}</span><small>${at(p.sq,q)?'per SQL':'no SQLs'}</small><span class="r"><span>Spend</span><span>${usd(at(p.sp,q))}</span></span><span class="r"><span>SQLs</span><span>${num(at(p.sq,q))}</span></span><span class="r"><span>Sales</span><span>${big(at(p.sa,q))}</span></span></button>`).join('');
+ $('flow').innerHTML=PAID.map(p=>`<button class="st" type="button" data-a="${p.id}" aria-pressed="${ch===p.id}"><b>${p.n}</b><span class="n">${at(p.sq,q)?per(at(p.sp,q),at(p.sq,q)):'None'}</span><small>${at(p.sq,q)?(p.ex?'per recorded SQL':'per SQL'):'SQLs recorded'}</small><span class="r"><span>Spend</span><span>${usd(at(p.sp,q))}</span></span><span class="r"><span>SQLs</span><span>${num(at(p.sq,q))}</span></span><span class="r"><span>Sales</span><span>${big(at(p.sa,q))}</span></span></button>`).join('');
  $('hint').textContent=(q===''?'2026 through December 29.':QN[q]+' only.')+' Tap a channel for the detail. Share of ad spend:';
  const T=sum(PAID.map(p=>at(p.sp,q))),pc=p=>at(p.sp,q)/T*100;
  $('bar').innerHTML=PAID.map(p=>`<span style="width:${pc(p)}%;background:${p.c}"></span>`).join('');

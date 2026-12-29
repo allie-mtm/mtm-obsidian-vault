@@ -14,6 +14,8 @@ related:
 
 **"Quote Expired" isn't a reason. For 7 in 10 of those customers, our records don't say why they didn't buy.** About 1 in 10 bought a new MTM trailer anyway. Where a reason was written down, "not yet" leads, well ahead of price, financing and buying used.
 
+- **Private page:** https://claude.ai/artifact/8CNNRikw8ZeC3qB5v8Ws17
+
 **Internal only.** It holds customer names, pricing and credit information.
 
 ## The answer
@@ -49,6 +51,7 @@ related:
 
 - **Margin of error:** the true unknown share is roughly 63% to 76%, and the bought share roughly 6% to 15%.
 - **Cross-check:** across all 2,038 customers, 200 (10%) have a later signed or won new trailer deal.
+- **Not all are over:** 56 of the 1,838 customers who haven't signed have a newer quote open now.
 - **The 33 reasons:** not yet 16, financing 5, trailer or stock fit 4, another brand 3, price 2, trade-in 2, used 1. Nine of these rest on a hint, not a clear statement.
 
 ## Why buyers said no
@@ -248,25 +251,25 @@ related:
 
 ## Worth a call now
 
-These buyers gave a time or an event. Check for a newer quote or conversation first.
+These buyers gave a time or an event. The ones with no open quote are the easiest to miss.
 
-| Customer | Territory | Trailer | Last written word |
-|---|---|---|---|
-| J Lopes | Northeast | 28' aluminum full frame | Dec 2: seeing how winter goes, may be ready by spring |
-| HA Siler | Northeast | 30' aluminum full frame | Nov 16: after the first of the year |
-| It's Johnny | Northeast | 30' full frame quad | Nov 16: after the first of the year, deciding steel or aluminum |
-| JB Excavation | Northeast | 28' full frame | Dec 16: needs a new trailer in 2027 |
-| Loen Nursery | Great Lakes & Upper Midwest | 26' full frame | Dec 16: refinancing to free up money, asked what we have |
-| WG (stock 2895) | South & lower Midwest | 23' elliptical | Dec 1: flatbed or end dump, deciding in a couple of weeks |
-| Vieira Landworks | Northeast | 30' steel quad | Aug 19: end of season, or ready for spring |
-| JD Gomez Trucking | Northeast | 36' aluminum full frame | Sept 1: sold their trailer, not ready yet |
-| TIB | Northeast | 30' aluminum full frame | Sept 18: holding off on fuel prices |
-| A Weaver | Northeast | 28' steel full frame | July 8: buys if they land a big job |
-| D Harris | Northeast | 39' aluminum frameless | June 12: wants a 38' at year end or next season |
-| CBS Trucking | Northeast | 28' aluminum full frame | May 28: holding off this year |
-| Marcus Winn | South & lower Midwest | 23' round bottom | May 15: waiting for a fall deal |
-| DW Simms | Northeast | 28' aluminum full frame | May 4: likely buying aluminum next year |
-| Renico | Northeast | 26' steel full frame | April 28: revisit in the fall |
+| Customer | Territory | Trailer | Last written word | Newer quote open now? |
+|---|---|---|---|---|
+| J Lopes | Northeast | 28' aluminum full frame | Dec 2: seeing how winter goes, may be ready by spring | Yes, Nov 23 |
+| HA Siler | Northeast | 30' aluminum full frame | Nov 16: after the first of the year | Yes, Nov 5 (steel) |
+| It's Johnny | Northeast | 30' full frame quad | Nov 16: after the first of the year, deciding steel or aluminum | Yes, Nov 6 (aluminum) |
+| JB Excavation | Northeast | 28' full frame | Dec 16: needs a new trailer in 2027 | Yes, Dec 11 |
+| Loen Nursery | Great Lakes & Upper Midwest | 26' full frame | Dec 16: refinancing to free up money, asked what we have | No |
+| WG (stock 2895) | South & lower Midwest | 23' steel quarter frame | Dec 1: flatbed or end dump, deciding in a couple of weeks | No |
+| Vieira Landworks | Northeast | 30' steel quad | Aug 19: end of season, or ready for spring | No |
+| JD Gomez Trucking | Northeast | 36' aluminum full frame | Sept 1: sold their trailer, not ready yet | Yes, May 29 |
+| TIB | Northeast | 30' aluminum full frame | Sept 18: holding off on fuel prices | No |
+| A Weaver | Northeast | 28' steel full frame | July 8: buys if they land a big job | No |
+| D Harris | Northeast | 39' aluminum frameless | June 12: wants a 38' at year end or next season | No |
+| CBS Trucking | Northeast | 28' aluminum full frame | May 28: holding off this year | Started Oct 29, not sent |
+| Marcus Winn | South & lower Midwest | 23' round bottom | May 15: waiting for a fall deal | No |
+| DW Simms | Northeast | 28' aluminum full frame | May 4: likely buying aluminum next year | Started April 24, not sent |
+| Renico | Northeast | 26' steel full frame | April 28: revisit in the fall | No |
 
 ## Limits
 

@@ -1,6 +1,6 @@
 ---
 type: project
-status: ready
+status: waiting on Allie
 created: 2026-12-23
 outcome: Allie's step-by-step action plan for the rental handoff, and a full set of training guides for Lexie
 deadline: 2027-01-04
@@ -121,3 +121,22 @@ Follow the artifact rules in `00 - Start Here.md`. This project gets **two** pri
 - Every rental lead path has been traced from start to finish
 - Every guide is drafted, with each gap marked and on the Ask Ken list
 - The January 5 questions are written
+
+## Result
+
+The switch can happen on **January 12** if the January 5 meeting agrees. Use January 19 if Lexie's seat, phone line or time with Ken isn't ready.
+
+- **Action plan:** 35 steps. [[2026-12-29 Rental Handoff Action Plan]], [private page](https://claude.ai/artifact/RuMcgdvsd3j7tTwjPtPuVK)
+- **Training guides:** 12 drafts. [[Lexie Training Guides]], [private page](https://claude.ai/artifact/DFzXnh2TjLq6KR9qsmtSS9)
+- **Questions for Ken and others:** 67, with 34 for Ken. [[Ask Ken List]]
+- **Meeting:** [[January 5 Meeting Questions]]
+
+### Waiting on Allie
+- Switch day
+- Who finishes Ken's open rental deals
+- Whether to add a rental-only phone number
+- Lexie's pricing authority, from MJ and Christine
+- Review of the guides before Lexie sees them
+
+### Not checked
+- Live ads, WordPress form notices, Google Business and the current phone menu setting
