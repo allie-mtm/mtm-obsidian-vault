@@ -11,7 +11,7 @@ related:
 
 # Spec Sheet & One Pager Update
 
-**Status:** steel one pager drafted 2026-12-29, waiting on Allie's review. Full Frame Short, Full Frame Long, Quarter Frame and Frameless spec sheets drafted 2026-12-29, waiting on Engineering. Aluminum Frameless spec sheet (first aluminum trifold) drafted 2026-12-29, waiting on Allie's review and Engineering. Aluminum one pager and the other aluminum spec sheets not started (desk #25, due 2027-01-31).
+**Status:** steel one pager drafted 2026-12-29, waiting on Allie's review. Full Frame Short, Full Frame Long, Quarter Frame and Frameless spec sheets drafted 2026-12-29, waiting on Engineering. Aluminum Frameless, Full Frame Short and Full Frame Long spec sheets drafted 2026-12-29, waiting on Allie's review and Engineering. Aluminum Quarter Frame spec sheet and aluminum one pager not started (desk #25, due 2027-01-31).
 **Files:** Shared drive > Sales & Marketing > Spec Sheets & Brochure - Digital
 **Out of scope:** dump bodies, MTM brochure
 
@@ -200,9 +200,34 @@ Weights in Jim's June-July 2026 BOM files that differ from R07:
 - Weights print as TBD: Joel's rule is no weight on a sheet until a real unit is weighed
 - 30' was released for production 2026-12-14. Not in the configurator or on the website, so it is yellow
 - 39' spread: the drawing's table says 50.50" spacing, the model is 10'-2" (122")
-- [ ] Allie: pick cover photo A, B or C
+- [x] Cover photo: 24' frameless with the flagpole (S314). Sky extended upward so the title clears the flag; trailer and flag unchanged
 - [ ] Joel: weights, volumes, dimensions
 - [ ] Nick: is the 30' released to sell, 36' with 78" walls
+
+## Aluminum Full Frame spec sheets
+**Draft:** `~/Desktop/MTM Aluminum Full Frame Spec Sheets - DRAFT 2026-12-29/`
+**Engineering form:** `Aluminum Full Frame Spec Sheets - Engineering Fill-In.xlsx` in `~/Desktop/MTM Spec Sheets for Engineering 2026-12-29/`
+**Build script:** `~/mtm-spec-sheets/aluminum-full-frame/build_aff.py`
+
+- Two sheets: Short (24' to 30') and Long (32' to 38')
+- Dimensions: Joel's top level drawings (24' Rev A, 26' and 28' Rev B, 30' and 32' Rev C, 34' Rev B, 36' Rev C, 38' Rev A)
+- Materials and volume: R07, Alum Trailers tab
+- Description: aluminum one pager
+- Weights: all TBD until Engineering answers
+
+| Item | Top level drawings | R07 | Draft |
+|---|---|---|---|
+| King pin height (22.5 tires) | 46.63" | 49.32" to 49.38" | 46.6" (yellow) |
+| Overhang (22.5 tires), 24' to 28' | 15.70" to 15.77" | 14.67" tandem, 13.51" tri | Drawings (yellow) |
+| Overhang (22.5 tires), 30' to 38' | 5.95" to 7.70" | 7.70" | Drawings (yellow) |
+| Overall height | 117.3" to 135.3" by wall height | 114.65" or 118.45" | Drawings (yellow) |
+| 38' lift cylinder | A8-5-281 | A9-5-300 | Drawing (yellow) |
+| 36' volume, 66" and 72" walls | None | 52.61 and 57.5 | R07 (yellow). Other lengths point to about 52.9 and 57.8 |
+
+**Only in the configurator (yellow):** 24' tri-axle, 28' quad-axle, 78" walls on 34' to 38'
+
+- [ ] Allie: pick a cover photo for Short (28' trailer) and Long (34' Iraheta tri-axle)
+- [ ] Engineering: fill in the form
 
 ## Steel one pager
 - Files: `~/Desktop/MTM Steel One Pager - Updated 2026-12-29/` (Full-Frame Hero and Quarter-Frame Hero, each PRINT and DIGITAL). Shared drive copy not replaced yet
