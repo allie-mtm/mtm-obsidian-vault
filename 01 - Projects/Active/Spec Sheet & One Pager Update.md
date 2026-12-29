@@ -11,7 +11,7 @@ related:
 
 # Spec Sheet & One Pager Update
 
-**Status:** steel one pager drafted 2026-12-29, waiting on Allie's review. Aluminum one pager and spec sheets not started (desk #25, due 2027-01-31).
+**Status:** steel one pager drafted 2026-12-29, waiting on Allie's review. Full Frame Short spec sheet drafted 2026-12-29, waiting on Engineering. Aluminum one pager and the other spec sheets not started (desk #25, due 2027-01-31).
 **Files:** Shared drive > Sales & Marketing > Spec Sheets & Brochure - Digital
 **Out of scope:** dump bodies, MTM brochure
 
@@ -63,11 +63,53 @@ related:
 
 Quarter Frame and Frameless weights match R05 within rounding (100 lbs).
 
+## Full Frame Short spec sheet
+**Draft:** `~/Desktop/MTM Full Frame Short Spec Sheet - DRAFT 2026-12-29/`. Yellow cells are waiting on Engineering
+**Build script:** `~/mtm-spec-sheets/full-frame-short/build.py` (reads the table from R07)
+**Weights:** R07 rounded to the nearest 100 lbs, same as the old sheet. 15 of 26 changed
+**Spread axle:** in the "ask your salesperson" line, 28' and up (Allie, 2026-12-29)
+
+**Source to use:** `MTM Trailer Specs_R07.xlsx`, saved 2026-10-15 (Shared drive > Engineering > Design Projects > Z-Trailer Specs and Weights > _Specs Sheets and Drawings). It replaces R05
+**Full Frame Short weights in R07:** same as the R05 weights above
+
+| Item | Sheet | R07 |
+|---|---|---|
+| Kingpin height, air ride | 49"-51.5" | 46.38"-47.38" |
+| Tandem air ride suspension | Ridewell 266 (50K) | Ridewell 266 (60K) |
+| Floor and sidewall | HARDOX 500 (page 2) | HARDOX 450 |
+| Tailgate option | Not listed | 3/16" aluminum |
+
+Agreed with Nick, Jim and Ethan on 2026-05-28 ([[2026-05-28 Full Frame (Short) Spec Sheet Review]]):
+- Add combo gate
+- Add 28' quad axle column
+- Add mechanical suspension to the "ask your salesperson" line
+- Keep supplier brand names, with the line "OEM parts may change - confirm with salesperson"
+- Half round on aluminum frame gets its own sheet
+
+Weights in Jim's June-July 2026 BOM files that differ from R07:
+
+| Model | R07 | Jim's BOM |
+|---|---|---|
+| 26' sloped, air ride tandem | 13,650 | 13,346 |
+| 26' straight, air ride tandem | 14,435 | 14,071 |
+| 28' sloped, single point 50K | 14,700 | 14,521 |
+| 30' sloped, air ride tandem | 15,950 | 15,640 |
+| 30' sloped, air ride tri | 17,840 | 17,541 |
+| 30' sloped, air ride quad | 19,845 | 19,340 |
+| 30' sloped, single point 50K | 16,035 | 15,778 |
+
+- [ ] Jim: R07 or BOM weights
+- [ ] Jim or Nick: 28' quad weights and axle dimensions
+- [ ] Nick: overall height after the kingpin drop (R07 still shows 118.45"-119.45")
+- [ ] Nick: 30' tri suspension, 50K or 60K (R07 shows 50K sloped, 60K straight)
+- [ ] Nick or Joel: does the steel full frame tub have a doghouse
+
 ## Steel one pager
-- Files: `~/Desktop/MTM Steel One Pager - Updated 2026-12-29/` (PRINT and DIGITAL). Shared drive copy not replaced yet
-- Print base: Cultivate's `mtm-one-sheeter-bleed-final.pdf`
+- Files: `~/Desktop/MTM Steel One Pager - Updated 2026-12-29/` (Full-Frame Hero and Quarter-Frame Hero, each PRINT and DIGITAL). Shared drive copy not replaced yet
+- Page 1 heroes: Cultivate's full-frame and quarter-frame versions, from `mtm-one-sheeter-all-final.ai` (print) and `Frame Types Digital/` (digital)
+- Crop marks and page 2: Cultivate's `mtm-one-sheeter-bleed-final.pdf`
 - Print spec from B&B Printing prepress: cut marks and at least 1/8" bleed on anything that prints to the edge
-- Only page 2 text changed
+- Page 2 is the same in both versions; only its spec text changed
 
 | Line | New specs |
 |---|---|
@@ -76,11 +118,10 @@ Quarter Frame and Frameless weights match R05 within rounding (100 lbs).
 | Frameless | 40' to 45' long; 102" wide; 66" to 100" walls; tandem or tri; half-round or flat-bottom; barndoor, swing, high-lift or combo |
 
 - [ ] Allie: approve copy
-- [ ] Allie: keep or replace the page 1 photo (old logo, 708-584-3820 on the mudflaps)
+- [ ] Allie: old logo and 708-584-3820 show on the mudflaps in both heroes. Keep or retouch
+- [ ] Allie: red phone number is hard to read on the full-frame photo. Keep red or change to white
 
 ## Open questions
-- [ ] Jim or Nick: are the R05 weights final, or are there newer corrections
-- [ ] Nick: kingpin dimensions after the frame spacer removal
-- [ ] Nick: HARDOX 450 or 500 by model
+- [ ] Nick: HARDOX 450 or 500 on the other sheets
 - [ ] Barn door = side hinge
 - [ ] Which sheets cover 40'-45' full and quarter frame, half round full frame, and aluminum
