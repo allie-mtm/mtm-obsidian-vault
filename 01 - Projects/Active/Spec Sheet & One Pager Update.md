@@ -11,7 +11,7 @@ related:
 
 # Spec Sheet & One Pager Update
 
-**Status:** steel one pager drafted 2026-12-29, waiting on Allie's review. Full Frame Short, Full Frame Long, Quarter Frame and Frameless spec sheets drafted 2026-12-29, waiting on Engineering. Aluminum Frameless, Full Frame Short and Full Frame Long spec sheets drafted 2026-12-29, waiting on Allie's review and Engineering. Aluminum Quarter Frame spec sheet and aluminum one pager not started (desk #25, due 2027-01-31).
+**Status:** steel one pager drafted 2026-12-29, waiting on Allie's review. Full Frame Short, Full Frame Long, Quarter Frame and Frameless spec sheets drafted 2026-12-29, waiting on Engineering. Aluminum Frameless, Full Frame Short, Full Frame Long and Quarter Frame spec sheets drafted 2026-12-29, waiting on Allie's review and Engineering. Aluminum one pager not started (desk #25, due 2027-01-31). Hybrid sheet not started.
 **Files:** Shared drive > Sales & Marketing > Spec Sheets & Brochure - Digital
 **Out of scope:** dump bodies, MTM brochure
 
@@ -228,6 +228,44 @@ Weights in Jim's June-July 2026 BOM files that differ from R07:
 
 - [ ] Allie: pick a cover photo for Short (28' trailer) and Long (34' Iraheta tri-axle)
 - [ ] Engineering: fill in the form
+
+## Aluminum Quarter Frame spec sheet
+**Draft:** `~/Desktop/MTM Aluminum Quarter Frame Spec Sheet - DRAFT 2026-12-29/`
+**Engineering form:** `Aluminum Quarter Frame Spec Sheet - Engineering Fill-In.xlsx` in `~/Desktop/MTM Spec Sheets for Engineering 2026-12-29/`
+**Build script:** `~/mtm-spec-sheets/aluminum-quarter-frame/build_aqf.py`
+
+- One sheet, 24' to 30', tandem only
+- Aluminum tub on a steel quarter frame
+- Dimensions: top level drawings (24' and 28' Rev B, 30' Rev A). No 26' drawing found
+- Materials and 60" volumes: R07, Alum Trailers tab
+- Weights: all TBD until Engineering answers
+
+| Item | Top level drawings | R07 | Draft |
+|---|---|---|---|
+| King pin to rear axle | 234.02" / 282.02" / 306.07" (24' / 28' / 30') | 248.18" / 296.18" / 320.18" | Drawings (yellow) |
+| King pin height (22.5 tires) | 47.15" to 47.35" | 49.32" | Drawings (yellow) |
+| Overall height, 60" walls | 123.45" to 123.74" | 114.65" | Drawings (yellow) |
+| Overhang (22.5 tires) | 16.92" to 16.98" | 14.67" | Drawings (yellow) |
+| Taillights | T463 photos show 2-3-2 | 3-3-3 | 3-3-3 (yellow) |
+
+- [ ] Allie: pick a cover photo (28' T463)
+- [ ] Engineering: fill in the form
+
+## Hybrid models
+| Hybrid | Lengths in the configurator | Walls |
+|---|---|---|
+| Aluminum tub on steel quarter frame | 24', 26', 28', 30' | 54/60", 60/66" |
+| Half-round steel tub on aluminum full frame | 23', 26', 28', 30', 40', 42', 45' | 48/56" (23'); 56" (26'-30'); 66/72/84/100" (40'+) |
+| Flat-floor steel tub on aluminum full frame | 26' to 36', 40', 42', 45' | Same as steel full frame |
+
+- Separate sheet for the round-bottom steel tub on aluminum frame agreed with Nick and Jim ([[2026-05-28 Full Frame (Short) Spec Sheet Review]])
+- Proposed name "hybrid lightweight steel" ([[2026-09-21 Review Current Specs and Roadmap]])
+- Scale weight, 23' x 48" (T119): 12,500 lbs, 2025-10-14
+- Weights, 23' x 56" Texas job (V002, V013, T430): 13,160 to 13,320 lbs
+- R07 has no steel tub on aluminum frame columns
+- Steel Full Frame sheets already say to ask about aluminum frames (500 to 3,000 lbs lighter)
+
+- [ ] Allie: OK the plan for the hybrid sheet and its name
 
 ## Steel one pager
 - Files: `~/Desktop/MTM Steel One Pager - Updated 2026-12-29/` (Full-Frame Hero and Quarter-Frame Hero, each PRINT and DIGITAL). Shared drive copy not replaced yet
