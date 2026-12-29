@@ -11,7 +11,7 @@ related:
 
 # Spec Sheet & One Pager Update
 
-**Status:** steel one pager drafted 2026-12-29, waiting on Allie's review. Full Frame Short spec sheet drafted 2026-12-29, waiting on Engineering. Aluminum one pager and the other spec sheets not started (desk #25, due 2027-01-31).
+**Status:** steel one pager drafted 2026-12-29, waiting on Allie's review. Full Frame Short, Full Frame Long, Quarter Frame and Frameless spec sheets drafted 2026-12-29, waiting on Engineering. Aluminum Frameless spec sheet (first aluminum trifold) drafted 2026-12-29, waiting on Allie's review and Engineering. Aluminum one pager and the other aluminum spec sheets not started (desk #25, due 2027-01-31).
 **Files:** Shared drive > Sales & Marketing > Spec Sheets & Brochure - Digital
 **Out of scope:** dump bodies, MTM brochure
 
@@ -19,6 +19,10 @@ related:
 - All 64 models opened in the live configurator on 2026-12-29
 - Live length, width, wall height, axles, floor, crossmembers, fenders, landing gear and suspension all match the 2026-11-20 export
 - Weights, volumes and axle dimensions are not in the configurator. Compared to engineering's MTM Trailer Specs_R05.xlsx (April 2025)
+
+## Which source wins (Allie, 2026-12-29)
+- Jim's specs (`MTM Trailer Specs_R07.xlsx`) come first
+- The configurator is only what the sales team can quote right now. Use it to add options, never to remove something
 
 ## Configurator ranges
 | Line | Lengths | Walls | Axles |
@@ -61,7 +65,7 @@ related:
 | 30' straight, air ride quad | 19,300 | 19,980 |
 | 30' straight, 50K single point | 15,700 | 15,865 |
 
-Quarter Frame and Frameless weights match R05 within rounding (100 lbs).
+Quarter Frame and Frameless weights match R05 within rounding (100 lbs), but the Quarter Frame straight back and 30' numbers come from incomplete BOMs (see Quarter Frame spec sheet).
 
 ## Full Frame Short spec sheet
 **Draft:** `~/Desktop/MTM Full Frame Short Spec Sheet - DRAFT 2026-12-29/`. Yellow cells are waiting on Engineering
@@ -103,6 +107,102 @@ Weights in Jim's June-July 2026 BOM files that differ from R07:
 - [ ] Nick: overall height after the kingpin drop (R07 still shows 118.45"-119.45")
 - [ ] Nick: 30' tri suspension, 50K or 60K (R07 shows 50K sloped, 60K straight)
 - [ ] Nick or Joel: does the steel full frame tub have a doghouse
+
+## Full Frame Long spec sheet
+**Draft:** `~/Desktop/MTM Full Frame Long Spec Sheet - DRAFT 2026-12-29/`
+**Build script:** `~/mtm-spec-sheets/full-frame-long/build_long.py`
+**Engineering fill-in form (Short and Long):** `~/Desktop/MTM Spec Sheets for Engineering 2026-12-29/`
+
+| Item | Old sheet | Draft | Source |
+|---|---|---|---|
+| Weights | 18,100-25,400 | 19,000-25,500 (23 of 24 changed) | R07 |
+| 32' x 72" volume | 50 | 49.0 | R07 |
+| 36' tandem, kingpin to front axle | 341.0" | 342.0" | R07 |
+| Top rail | 6" x 3" | 6" x 4" | R07, BOMs |
+| Unloaded kingpin | 46.75" | 46.38"-47.38" | R07 |
+| Overhang | 7.75" | 7.71" / 6.71" | R07 |
+| Overall height | 122"-134" | 122"-135" | R07 |
+| Wall options | 60, 72, 80" | 60, 66, 72" | R07, configurator |
+| Tub on drawings page | HARDOX 500 | HARDOX 450 | R07 |
+| Tandem single point | Not listed | 60K or 70K | Configurator |
+| Tailgate options | High-lift, swing | Adds barn door, combo, 3/16" aluminum | Configurator |
+
+- Barn door and combo gates are straight back only (configurator)
+- 34' x 72" BOM has the Body Prep Kit (A003493) at 0 lbs, so R07 is about 360 lbs light on all three weights
+- All 32'-36' quad weights use a 1,284 lb frame difference taken from the 30' quad
+- [ ] Jim: 34' x 72" weights
+- [ ] Jim: quad weight estimate OK to print
+- [ ] Nick: mechanical suspension at 32'-36'
+
+## Quarter Frame spec sheet
+**Draft:** `~/Desktop/MTM Quarter Frame Spec Sheet - DRAFT 2026-12-29/`
+**Engineering form:** `Quarter Frame Spec Sheet - Engineering Fill-In.xlsx` in `~/Desktop/MTM Spec Sheets for Engineering 2026-12-29/`
+**Build script:** `~/mtm-spec-sheets/quarter-frame/build_qf.py`
+**Base file:** ST-QF-V2 (November 2025), not Cultivate's December 2024 print file. High-res copy: `MTM_ST_QF_V3.pdf` in Dealers & Resellers > Geis Dealer Group
+
+| Weight | R07 | Problem |
+|---|---|---|
+| 23' straight back (3) | 11,240 / 11,380 / 11,940 | Tack Station and Body Prep kits at 0 lbs in the BOM, about 1,300 lbs light |
+| 26' straight back (3) | 11,700 / 11,900 / 12,450 | Same, about 1,450 lbs light |
+| 23' sloped, single point 70K | 12,390 | BOM totals 12,930, likely typo |
+| 30' sloped (3) | 13,700 / 15,020 / 15,590 | Floor weight looks too high; kits at 0 lbs |
+
+- "As light as 11,400 lbs" depends on the straight back answer
+- Configurator also has half-round Quarter Frame at 28', 30' and 40'-45'. Sheet has a "ask your salesperson" line, no columns
+- [ ] Jim: weights above
+- [ ] Nick: doghouse, 23' flat-bottom top rail (sheet 0.250", R07 0.188")
+
+## Frameless spec sheet
+**Draft:** `~/Desktop/MTM Frameless Spec Sheet - DRAFT 2026-12-29/`
+**Engineering form:** `Frameless Spec Sheet - Engineering Fill-In.xlsx` in `~/Desktop/MTM Spec Sheets for Engineering 2026-12-29/`
+**Build script:** `~/mtm-spec-sheets/frameless/build_fl.py`
+
+| Item | Old sheet | Draft |
+|---|---|---|
+| Tri-axle spacing | 51.5" | 50.5" |
+| 66" tandem air ride weight | 14,500 | 14,600 (yellow) |
+| 72" volume | 57 | 56.9 |
+| Unloaded king pin height | 48" - 49.6" | 48" - 50.6" |
+| Overall height | 126" - 143" | 126" - 144" |
+| Overhang | 2.25" - 4.40" | 2.25" - 4.41" |
+| Number of axles | 2, 3 or 4 | 2 or 3 |
+| As light as | 13,950 lbs | 14,600 lbs (yellow) |
+| Single point 70K weight | Same number as 50K | TBD, blank in R07 |
+
+- Steerable axles stay in the "ask your salesperson" line. R07 does not list them for frameless and the configurator does not offer them
+- 3mm walls stay and 1/4" walls and floors are left off, per R07
+- 42' and 45', 100" walls and flat-bottom are in the configurator, not in R07. Sheet has an "ask your salesperson" line
+- [ ] Jim: weights
+- [ ] Nick: steel grade, doghouse, coal chute, missing sizes
+
+## Aluminum Frameless spec sheet
+**Draft:** `~/Desktop/MTM Aluminum Frameless Spec Sheet - DRAFT 2026-12-29/`
+**Engineering form:** `Aluminum Frameless Spec Sheet - Engineering Fill-In.xlsx` in `~/Desktop/MTM Spec Sheets for Engineering 2026-12-29/`
+**Build script:** `~/mtm-spec-sheets/aluminum-frameless/build_al.py`
+
+- One sheet for all lengths: 24', 30', 36' and 39'
+- Dimensions: Joel's top level drawings (24' Rev B, 30' Rev A, 36' Rev B, 39' Rev E)
+- Materials and volume: R07, Alum Trailers tab
+- Line art: Joel's 36' marketing drawing. Description: aluminum one pager
+
+| Item | Top level drawings | R07 | Draft |
+|---|---|---|---|
+| King pin height (22.5 tires) | 45.26" | 49.32" | 45.3" (yellow) |
+| Overhang (22.5 tires) | 2.83" | 14.67" | 2.8" (yellow) |
+| Overall height | 115.6" to 138.4" by wall height | 114.65" for all | Drawings (yellow) |
+| 39' inside width | 92.94" | 94" | 94" (yellow) |
+| Crossmember spacing | 12.25" to 17" | 16" | 16" (yellow). Configurator says 12" |
+| Weight, 24' x 60" | 9,042 lbs | 8,830 lbs | TBD |
+| Weight, 30' x 60" | 9,519 lbs | None | TBD |
+| Weight, 36' x 60" | 10,473 lbs | None | TBD |
+| Weight, 39' x 66" | 11,564 lbs | None | TBD |
+
+- Weights print as TBD: Joel's rule is no weight on a sheet until a real unit is weighed
+- 30' was released for production 2026-12-14. Not in the configurator or on the website, so it is yellow
+- 39' spread: the drawing's table says 50.50" spacing, the model is 10'-2" (122")
+- [ ] Allie: pick cover photo A, B or C
+- [ ] Joel: weights, volumes, dimensions
+- [ ] Nick: is the 30' released to sell, 36' with 78" walls
 
 ## Steel one pager
 - Files: `~/Desktop/MTM Steel One Pager - Updated 2026-12-29/` (Full-Frame Hero and Quarter-Frame Hero, each PRINT and DIGITAL). Shared drive copy not replaced yet
