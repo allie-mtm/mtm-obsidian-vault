@@ -1,6 +1,6 @@
 ---
 type: project
-status: ready
+status: waiting on Allie
 created: 2026-12-23
 outcome: A like-for-like aluminum comparison against East, Mac and Trailstar, and a clear read on whether our price holds up
 deadline: 2026-12-31
@@ -81,3 +81,13 @@ Follow the artifact rules in `00 - Start Here.md`.
 - Each brand has a sourced spec column and a price range, or a clear "not available"
 - The warranty conflict is settled and corrected in the fact base note
 - Allie has a plain answer on whether our price holds up, with the one-pager only if it does
+
+## Result
+
+**Our price against East looks higher, but the gap isn't proven.** Before tax, our lowest-priced 39' lands between about $1,300 under and $6,700 over public East prices. Mac and Trailstar can't be settled from public listings.
+
+- **Note:** [[2026-12-29 Aluminum Price and Value - East, Mac, Trailstar]]
+- **Private page:** https://claude.ai/artifact/8TQMziWCqWUe3YkyRQYkTa
+- **Rep one-pager:** not written. Warranty is the only proven advantage.
+- **Warranty conflict:** settled from manufacturer documents and corrected in the fact base.
+- **Waiting on:** one real quote per brand, a release date for the 96" wide 39', and a scale weight.

@@ -25,9 +25,11 @@ Brief: [[15 - Real-Time Calls to HubSpot]] · Page: [Calls to HubSpot](https://c
 | 1 | How contacts get created | Automatically when clearly a buyer, quick look when unclear |
 | 2 | Who does the quick looks | Allie while testing. About 5 a month |
 | 3 | Reminder timing | Rep after 1 business day, Brian Anderson after 3 more |
-| 4 | Lead status after a real conversation with a buyer | Connected \| Qualified. Voicemails go in as New |
+| 4 | Lead status after a real conversation with a buyer | **Decided Dec 29:** set to Connected \| Qualified automatically. Voicemails go in as New |
 | 5 | Can caller emails become marketing contacts automatically | No, only after the caller agrees. See Email and ads |
 | 6 | Go to stage 2, which needs the accounts below | After marking the review file |
+| 7 | Where it runs | **Decided Dec 29:** company accounts and Cloudflare. Nothing depends on Allie's Mac |
+| 8 | Weekly report | **Decided Dec 29:** yes. Suggested for Fridays at 8am, to Brian Anderson and Allie |
 
 ## Path from call to lead
 
@@ -51,7 +53,7 @@ Brief: [[15 - Real-Time Calls to HubSpot]] · Page: [Calls to HubSpot](https://c
 | Setup | Speed | Added monthly cost | Upkeep | Verdict |
 |---|---|---|---|---|
 | **Small custom service** | About 7 minutes | About $15 | Allie publishes it on Cloudflare. Claude fixes it | **Recommended** |
-| Scheduled job on the Mac | Up to an hour or more | About $10 | Mac has to be on and online | Good backup plan |
+| Scheduled job on the Mac | Up to an hour or more | About $10 | Mac has to be on and online | Ruled out. It can't depend on a Mac |
 | Zapier or Make | About 7 minutes | Make from $12, Zapier from $29.99, plus Deepgram and Claude | Harder to join transferred calls and check for duplicates | Not worth it |
 | CallRail's own tools | About the same | Unknown. Needs a plan change | Lowest | Transcripts and summaries only |
 | HubSpot's own tools | Not possible | None | None | Can't read these recordings |
@@ -109,6 +111,7 @@ Based on Nov 1 to Dec 22: about 250 real calls and 780 minutes a month.
 - Fills blanks only. The one exception is the caller ID name on a blank CallRail contact with no owner.
 - If the call and HubSpot disagree, the difference goes in the task.
 - An existing owner and lead status stay as they are.
+- When it sets a status, the call summary says the status was set automatically from that call, with the date. A later audit can see why.
 
 ### Who gets it
 
@@ -126,6 +129,25 @@ Based on Nov 1 to Dec 22: about 250 real calls and 780 minutes a month.
 - No task if the owner took the call. A repeat call within 5 days adds to the open task.
 - Rep's task is due the next business day. If it is still open 3 business days later, Brian Anderson gets an alert.
 - Alerts read as "this caller still needs a call back".
+
+### Weekly report
+One list of callers still waiting on a call back, so nobody has to go looking.
+
+| Part | Plan |
+|---|---|
+| When | Fridays at 8am, an hour before the reps' weekly "Update HubSpot" calendar reminder |
+| Who gets it | Brian Anderson and Allie, in a Google Chat space with only the two of them |
+| At the top | Buyer calls that week, how many are handled, how many are still waiting |
+| The list | Callers with an open follow-up task, grouped by rep, newest first |
+| Each line | Name, company, what they want, call date, days waiting, HubSpot link |
+| At the bottom | Quick looks not done, and callers with no owner |
+| Nothing waiting | One line that says so |
+
+- **Wording:** "Callers still waiting on a call back". No scores and no ranking of reps.
+- **How a caller comes off the list:** the rep completes the task. Calls from a personal phone don't show in HubSpot, so an open task can mean the call back wasn't logged.
+- **Not on the list:** callers whose own rep took the call, because those don't get a task.
+- **During the watch-only weeks:** no tasks exist yet, so Allie gets a practice copy listing that week's buyer calls.
+- **Added cost:** none expected. It uses the same Cloudflare service.
 
 ### HubSpot workflows to watch
 - "Assign NE leads to Bob" (1621084687) starts when a state is filled in and can set the status back to New. Northeast rentals and used callers need a test first.
@@ -183,10 +205,12 @@ Based on 141 buyer calls from Nov 2 to Dec 22.
 | 2. Watch only | Runs on real calls for two weeks and writes a list. HubSpot isn't touched | Accounts below |
 | 3. Callers with no owner | Fills in or creates the contact, summary, owner and task. **This stops the most leads getting lost** | Allie's yes, and a HubSpot key that can write |
 | 4. Everyone else | Adds summaries to contacts a rep already owns | Two clean weeks of stage 3 |
-| 5. Reminders | Rep first, then Brian Anderson | Brian's OK on timing |
+| 5. Reminders and weekly report | Rep first, then Brian Anderson. The Friday list goes to Brian and Allie | Brian's OK on timing |
 | 6. Email and ads | Quote form link and audiences | Permission decisions |
 
 ## Setup list
+- Every account below belongs to MTM Trailers, not to one person, with a second person who can get in.
+- The hourly check, daily message and weekly report all run on Cloudflare. Matching looks in HubSpot directly, not in the nightly backup on the Mac.
 
 | Item | Who |
 |---|---|
@@ -196,11 +220,12 @@ Based on 141 buyer calls from Nov 2 to Dec 22.
 | Deepgram key (account exists) | Allie |
 | Claude API account with billing, separate from the Team plan | Allie, MJ if it needs spending approval |
 | HubSpot Service Key. New private apps ended Oct 26, 2026, and Service Keys are in beta. Confirm it can write notes and tasks | Allie |
-| Google Chat alert link | Allie |
-| Service build, tests and instructions | Claude |
+| Google Chat alert link, plus a space for the weekly report | Allie |
+| Pick the second person with access | Allie. Daniel may be the fit |
+| Service build, tests, instructions and a written SOP | Claude |
 
 ## Paragraph for MJ
-> We can make sure no caller gets lost. A few minutes after someone calls about a trailer, their real name, company, what they want and a short summary would be in HubSpot, with the right salesperson assigned and a follow-up task. If nobody has called them back after a few days, Brian gets a heads-up. It costs about $15 a month on top of what we already pay CallRail. In testing on 130 past calls, it caught all 106 buyers. What we need from you: approval for the small monthly cost, and support for asking every caller for an email.
+> We can make sure no caller gets lost. A few minutes after someone calls about a trailer, their real name, company, what they want and a short summary would be in HubSpot, with the right salesperson assigned and a follow-up task. If nobody has called them back after a few days, Brian gets a heads-up, and every Friday he gets one list of callers still waiting. It runs on company accounts, not on one person's computer. It costs about $15 a month on top of what we already pay CallRail. In testing on 130 past calls, it caught all 106 buyers. What we need from you: approval for the small monthly cost, and support for asking every caller for an email.
 
 ## Test version
 - Folder: `~/mtm-calls-to-hubspot/` with a README

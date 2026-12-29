@@ -77,7 +77,7 @@ Built 2026-10-22 from: Copy Voice & Standards.md · 03 - Resources/Copy Library/
 - Primary competitor; 901 units YTD vs. MTM 278; scale drives lower material costs via volume purchasing. [src: 02 - Areas/.../2026-10-19 Sales Team Weekly Meeting.md L97-98 | Hulk report, Aug]
 - HQ Alliance, OH; Akron address is "their liquid division." [src: 2026-10-16 Marketing Managment-transcript.md L534-538; Michigan Train Acquisition Screen.md L22]
 - Private consolidator that buys brands (Bullet aluminum dump, Sunnyside WA, Apr 2022); builds Michigan Trains. [src: Michigan Train Acquisition Screen.md L60-69, L37]
-- Mac warranty "three year" per sales. [src: 2026-06-15 Sales Team Weekly Meeting-transcript.md L2480]
+- Mac warranty depends on the model. Standard frame, frameless and flatbed trailers: 5 years, prorated 100/80/60/40/20. MACsimizer and Western Lightweight: 3 years at 100%. [src: MAC Trailer warranty documents, effective 2019 and 2020, linked in [[2026-12-29 Aluminum Price and Value - East, Mac, Trailstar]] | checked 2026-12-29]
 - Known for polished aluminum: "brand new Mac aluminum trailer … like a mirror … he never did anything. He just picked it up." [src: 2026-06-15 Sales Team Weekly Meeting-transcript.md L2072-2080]
 - Has a "Western spec" (narrow box, wider track) and sells lead-and-pup; has an Odessa, TX dealer (Kraft Tank). [src: 2026-04-20 Sales Team Weekly Meeting-transcript.md L1617-1625; Odessa Permian Market Brief.md L40, L50]
 - "they buy Mac trailers in Iowa." [src: 2026-05-18 Sales Team Weekly Meeting-transcript.md L1478]
@@ -87,7 +87,8 @@ Built 2026-10-22 from: Copy Voice & Standards.md · 03 - Resources/Copy Library/
 - Tied with MTM at #4 in end-dump registrations last month; MTM moved back ahead this month. [src: 2026-10-19 Sales Team Weekly Meeting-transcript.md L2009; filed note L95]
 - Owned by Fultra (Mexico; also owns Fruehauf) since Aug 2023; explicit "Michigan Series" line; builds both aluminum (Genesis) and steel. [src: Michigan Train Acquisition Screen.md L49-54, L113]
 - "yeast still maintains a lower pricing than we've seen out there." [src: 2026-08-31 Sales Team Weekly Meeting-transcript.md L159]
-- East warranty "one year" per sales ("I have a hard time believing … but I guess they do"). [src: 2026-06-15 Sales Team Weekly Meeting-transcript.md L2480]
+- East warranty: aluminum dumps 5 years, prorated 100/80/60/40/20. Steel dump bodies and frames 1 year. [src: East dump trailer warranty, 2020, linked in [[2026-12-29 Aluminum Price and Value - East, Mac, Trailstar]] | checked 2026-12-29]
+- Trailstar warranty: 5 years, prorated 100/80/60/40/20. [src: Trailstar Five Year Limited Warranty, revised Feb 2024, linked in [[2026-12-29 Aluminum Price and Value - East, Mac, Trailstar]] | checked 2026-12-29]
 - Allie: "I think they actually have a larger product line than us." [src: 2026-04-23 Nate Tower-transcript.md L164]
 - East "Frame Dump" (Genesis) = aluminum benchmark in the Permian. [src: Odessa Permian Market Brief.md L45]
 
@@ -116,7 +117,7 @@ Built 2026-10-22 from: Copy Voice & Standards.md · 03 - Resources/Copy Library/
 - Spelling in vault is inconsistent (Mac / MAC / Mack; East / "yeast" in transcripts); Word Bank uses "Mac and East." [src: P1 Review Record.md L111; Word & Phrase Bank.md L193]
 
 ## ⚠ CONFLICT
-- Competitor warranty terms: "Mac has three year … [East] one year" [src: 2026-06-15 Sales Team Weekly Meeting-transcript.md L2480] vs. "Seven times our competitors (vs. typical 1–2 yr coverage)" [src: Uptime Club — MJ Messaging & Voice.md L60, L125 | 2026-05-27]. No authoritative source for either competitor's current term.
+- **Settled 2026-12-29.** Competitor warranty terms: East, Trailstar and standard Mac aluminum dumps are 5-year prorated from year 2. "Mac is three year" is true only of some models, "East is one year" is true only of steel, and "typical 1–2 years" and "seven times our competitors" don't hold for aluminum against these brands. What holds: MTM Trailers 2027 models pay 100% for 3 years and run 7 years. [src: manufacturer warranty documents, linked in [[2026-12-29 Aluminum Price and Value - East, Mac, Trailstar]]]
 - Competitor pricing posture: "we've seen max prices go up so Mac hasn't been as aggressive on their price points but yeast still maintains a lower pricing" [src: 2026-08-31 Sales Team Weekly Meeting-transcript.md L159] vs. "Mac is determined to not let us win in these territories. They just … dropping their prices" [src: 2026-10-16 Marketing Managment-transcript.md L470]. Dates differ; treat as time-shifted, not resolved.
 - Coras product: Allie's firsthand correction says Coras does build Michigan trains [src: memory coras-trailer-context.md | 2026-08-24] vs. acquisition screen "no explicit 'Michigan Train' marketing … fit unverified" [src: Michigan Train Acquisition Screen.md L38, L134].
 - National rank: #5 (data two months behind) [src: 2026-07-24 Allie _ Brian-transcript.md L699] vs. tied #4 / ahead of East [src: 2026-10-19 Sales Team Weekly Meeting-transcript.md L2009]. Different report months.

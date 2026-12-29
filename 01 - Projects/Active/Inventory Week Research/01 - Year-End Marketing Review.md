@@ -80,18 +80,21 @@ Follow the artifact rules in `00 - Start Here.md`.
 - The January refresh list is written
 
 ## Result
-**Where it stands (December 28, 2026):** draft written. The private page is not built yet, because August to December spend is missing.
+**Where it stands (December 29, 2026):** report and private page are finished with data to date. The January refresh is left.
 
-- Draft for MJ: [[2026-12-28 Year-End Marketing Review 2026 (DRAFT)]]
+- Report for MJ: [[2026-12-28 Year-End Marketing Review 2026 (DRAFT)]]
 - Rep results, separate for Allie: [[2026-12-28 Sales by Rep and Lead Source 2026 (Allie only)]]
+- Private page: https://claude.ai/artifact/45BmPrbuBCt6DCp89YJdcn
+- Page file for the January update: `02 - Areas/Reporting/Artifacts/2026 marketing results.html`
+
+### Decided by Allie (December 29)
+- Rep results stay out of MJ's version
+- All Tracey Road trailers count as Meta
+- Ad spend only: no trade shows, print, swag or agencies
 
 ### Needed from Allie
-- Sign in to https://mtmpaidmedia.com/app in Chrome on the Mac
-- Tracey Road's first touch: Bing, Meta or referral
-- Spend outside the tracker, if any
+- OK on the 2027 suggestions, mainly Google Search as the one channel that gets more
 
 ### Next steps
-1. Pull July to December spend from the tracker
-2. Finish cost per SQL for Q3 and Q4, then recheck the 2027 suggestions
-3. Build the private page
-4. Refresh after December 31 from the list in the draft
+1. Refresh after December 31 from the list in the report
+2. Update the same page, so the link stays the same

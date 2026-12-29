@@ -1,6 +1,6 @@
 ---
 type: project
-status: ready
+status: waiting on Allie
 created: 2026-12-23
 outcome: A weekly reminder to reps about potential SQLs that need updating in HubSpot, and an alert to Brian Anderson when a reminder gets no action
 deadline: 2027-01-08
@@ -157,3 +157,11 @@ Follow the artifact rules in `00 - Start Here.md`.
 - Every name in the test weeks has been checked, and the wrong-name rate is stated
 - The weekly steps are written, with the time and cost of each
 - It is clear what changes once project 15 is running
+
+## Result
+- **Answer:** it works and can go out January 8. A normal week is about 4 names, and someone needs to check the list first.
+- **Note:** [[2026-12-29 Weekly HubSpot Update Report]]
+- **How to run it:** [[03 - Resources/Workflows/Weekly HubSpot Update Report|Weekly HubSpot Update Report]]
+- **Page:** [Weekly HubSpot update report](https://claude.ai/artifact/ANPb7onnDtdTPGC5TPrkmg) (private)
+- **Tool:** `~/mtm-weekly-hubspot-report/`
+- **Waiting on:** the seven decisions at the top of the note. Nothing has been sent or changed.

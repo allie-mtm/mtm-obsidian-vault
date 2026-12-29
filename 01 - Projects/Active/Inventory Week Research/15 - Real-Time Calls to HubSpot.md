@@ -169,4 +169,5 @@ Follow the artifact rules in `00 - Start Here.md`.
 - **Note:** [[2026-12-28 Real-Time Calls to HubSpot]]
 - **Page:** [Calls to HubSpot](https://claude.ai/artifact/CV2tj9pRtSMt6ivHNXpW9t) (private)
 - **Review file:** `~/mtm-calls-to-hubspot/output/Review - Calls to HubSpot.xlsx`
-- **Waiting on:** Allie's marks in the review file and the six decisions at the top of the note. Nothing is live.
+- **Decided Dec 29:** Connected | Qualified is set automatically, it runs on company accounts and not Allie's Mac, and a weekly report is part of the design.
+- **Waiting on:** Allie's marks in the review file and the open decisions at the top of the note. Nothing is live.

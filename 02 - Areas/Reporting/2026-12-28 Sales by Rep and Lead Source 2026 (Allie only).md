@@ -25,7 +25,7 @@ New trailers, closed orders through December 28, 2026. First-touch source from t
 
 | First-touch source | Bryan | Eduardo | Bob | Carl | Other | Total |
 |---|---|---|---|---|---|---|
-| Meta (paid) | 28 | 18 | 37 | 20 | 0 | 103 |
+| Meta (paid) | 28 | 18 | 40 | 20 | 0 | 106 |
 | TruckPaper | 85 | 0 | 0 | 4 | 0 | 89 |
 | Existing customer | 40 | 36 | 2 | 3 | 7 | 88 |
 | Google (paid) | 42 | 34 | 5 | 6 | 0 | 87 |
@@ -36,7 +36,7 @@ New trailers, closed orders through December 28, 2026. First-touch source from t
 | Other | 7 | 1 | 1 | 0 | 5 | 14 |
 | Rep visit | 0 | 2 | 2 | 5 | 0 | 9 |
 | Website | 5 | 1 | 1 | 0 | 0 | 7 |
-| Bing (paid) | 2 | 2 | 3 | 0 | 0 | 7 |
+| Bing (paid) | 2 | 2 | 0 | 0 | 0 | 4 |
 | Email | 0 | 0 | 2 | 0 | 2 | 4 |
 | Meta (organic) | 0 | 0 | 0 | 3 | 0 | 3 |
 | Procurement | 0 | 0 | 0 | 0 | 3 | 3 |
@@ -44,7 +44,7 @@ New trailers, closed orders through December 28, 2026. First-touch source from t
 | No source recorded | 0 | 0 | 0 | 0 | 1 | 1 |
 
 - 60 of Bryan's 85 TruckPaper trailers are Platinum Trailer Solutions.
-- 20 of Bob's 63 trailers are Tracey Road: 17 recorded as Meta, 3 as Bing.
+- 20 of Bob's 63 trailers are Tracey Road, all counted as Meta. The sheet still lists the first 3 as Bing.
 - Match rate: 539 of 540 trailers have a recorded source.
 
 ## Related

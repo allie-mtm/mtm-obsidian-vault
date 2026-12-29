@@ -2,13 +2,14 @@
 type: report
 status: draft
 created: 2026-12-28
+updated: 2026-12-29
 area: Leadership & Strategy
 tags: [reporting, year-end, paid-media, cost-per-sql]
 ---
 
 # Year-End Marketing Review 2026 (DRAFT)
 
-**Data through December 28, 2026. Q4 and December are partial. August to December ad spend is still missing, so cost per SQL is complete only for January to June.**
+**Leads, SQLs and ad spend through December 29, 2026. Sales through December 28. December and Q4 are partial.**
 
 ## Summary
 
@@ -16,77 +17,118 @@ tags: [reporting, year-end, paid-media, cost-per-sql]
 |---|---|---|---|
 | New trailer sales | $27.14M | $31.41M | +16% |
 | New trailers sold | 505 | 540 | +7% |
-| New contacts | 3,448 | 3,980 | +15% |
-| SQLs | 1,537 | 2,003 | +30% |
+| New contacts | 3,448 | 3,982 | +15% |
+| SQLs | 1,537 | 2,007 | +31% |
+| Ad spend | $157,626 | $239,320 | +52% |
+| Cost per paid SQL, same age | $231 to $242 | $254 | +5% to +10% |
 
-- **Meta had the lowest cost per SQL of the paid channels:** $125 in January to June, vs. $268 for Google.
-- **Meta and Google sold the most after repeat customers and TruckPaper are set aside:** 190 trailers and $12.8M between them.
-- **Google became cheaper per SQL:** $268 in January to June 2026, vs. $371 in the same months of 2025.
-- **Bing produced more than its reputation:** 7 trailers and $484K, all recorded as new customers, on $11,203 of January to June spend.
-- **LinkedIn produced no SQLs** on $6,335.
-- **Three accounts drive a large share of the source totals:** Platinum Trailer Solutions (60 trailers), 915 Haulers (20) and Tracey Road (20).
+- **Meta and Google cost about the same per new customer:** $1,524 for Meta and $1,613 for Google.
+- **They get there differently.** Meta's SQLs cost less ($138 vs. $336). Google's close at about twice the rate (21% vs. 9%).
+- **Neither one got more expensive than 2025 at the same age.** Meta is flat. Google is 6% to 12% lower.
+- **Bing, TikTok and LinkedIn cost $39,878** and produced 65 SQLs, 6 trailers and 4 new customers. All three are already paused.
+- **TruckPaper sold 89 trailers, and 60 of them went to Platinum Trailer Solutions.**
+- **Paid cost per SQL rose during the year,** from $193 in Q1 to $288 in Q3.
 
-## Cost per SQL by paid channel
+## Cost by paid channel, 2026
 
-### January to June 2026 (complete)
-
-| Channel | Spend | Leads | Cost per lead | SQLs | Cost per SQL | Same months 2025 |
-|---|---|---|---|---|---|---|
-| Meta | $42,515 | 890 | $48 | 341 | **$125** | $112 |
-| Google | $35,415 | 334 | $106 | 132 | **$268** | $371 |
-| Bing | $11,203 | 67 | $167 | 33 | **$339** | No spend |
-| TikTok | $8,786 | 44 | $200 | 25 | **$351** | No spend |
-| TruckPaper | $23,060 | 20 | $1,153 | 17 | **$1,356** | $906 |
-| LinkedIn | $6,335 | 1 | $6,335 | 0 | No SQLs | No spend |
-| **Total paid** | **$127,315** | **1,356** | **$94** | **548** | **$232** | **$224** |
+| Channel | Spend | Leads | Cost per lead | SQLs | Cost per SQL | New customers | Spend per new customer |
+|---|---|---|---|---|---|---|---|
+| Meta | $88,363 | 1,410 | $63 | 642 | **$138** | 58 | $1,524 |
+| Google | $70,979 | 513 | $138 | 211 | **$336** | 44 | $1,613 |
+| TruckPaper | $40,100 | 27 | $1,485 | 23 | **$1,743** | 12 | $3,342 |
+| Bing | $17,475 | 84 | $208 | 40 | **$437** | 3 | $5,825 |
+| TikTok | $15,068 | 44 | $342 | 25 | **$603** | 1 | $15,068 |
+| LinkedIn | $7,335 | 1 | $7,335 | 0 | No SQLs | 0 | None |
+| **Total paid** | **$239,320** | **2,079** | **$115** | **941** | **$254** | **118** | **$2,028** |
 
 - TruckPaper is a listing site. Most of its buyers call a rep, so judge it on sales, not on cost per SQL.
+- New customers are buyers marked new in the Sales Performance sheet, by first-touch source.
 
-### By quarter
+### Cost per SQL by quarter
 
-| Channel | Q1 | Q2 | Q3 | Q4 |
+| Channel | Q1 | Q2 | Q3 | Q4 (partial) |
 |---|---|---|---|---|
-| Meta | $110 | $141 | $142 | Spend needed |
-| Google | $271 | $266 | $416 | Spend needed |
-| Bing | $277 | $405 | Spend needed | Spend needed |
-| TikTok | $195 | $2,156 (2 SQLs) | Spend needed | Spend needed |
-| TruckPaper | $693 | $2,305 | Spend needed | Spend needed |
+| Meta | $110 | $142 | $142 | $163 |
+| Google | $271 | $266 | $416 | $489 |
+| Bing | $277 | $405 | $828 | $1,067 (2 SQLs) |
+| TikTok | $195 | $2,156 (2 SQLs) | No SQLs | No SQLs |
+| TruckPaper | $693 | $2,305 | $3,765 | $1,915 |
+| **Total paid** | **$193** | **$277** | **$288** | **$281** |
 
-- Q3 Meta ($22,683) and Google ($17,472) spend come from the October ad account pulls.
+- Q4 will come down as recent leads qualify.
+
+### Cost per lead by quarter
+
+| Channel | Q1 | Q2 | Q3 | Q4 (partial) |
+|---|---|---|---|---|
+| Meta | $41 | $56 | $86 | $90 |
+| Google | $95 | $118 | $199 | $199 |
+| Bing | $135 | $203 | $296 | $711 |
+| TikTok | $118 | $718 | No leads | No leads |
+| TruckPaper | $630 | $1,793 | $2,824 | $1,915 |
+
+### Spend by quarter
+
+| Channel | Q1 | Q2 | Q3 | Q4 (partial) |
+|---|---|---|---|---|
+| Meta | $19,663 | $22,967 | $22,683 | $23,050 |
+| Google | $16,249 | $19,166 | $17,472 | $18,092 |
+| TruckPaper | $6,925 | $16,135 | $11,295 | $5,745 |
+| Bing | $4,717 | $6,486 | $4,138 | $2,134 |
+| TikTok | $4,475 | $4,311 | $3,789 | $2,493 |
+| LinkedIn | $3,704 | $2,631 | $1,000 | $0 |
+| **Total** | **$55,733** | **$71,696** | **$60,377** | **$51,514** |
+
+- December spend so far: Google $7,170 and Meta $8,358.
+
+### Against 2025
+
+| Channel | 2025 spend | 2025 cost per SQL, full year | 2025 cost per SQL, same age | 2026 |
+|---|---|---|---|---|
+| Meta | $61,509 | $121 | $136 to $141 | $138 |
+| Google | $67,080 | $318 | $357 to $383 | $336 |
+| TruckPaper | $23,842 | $883 | $993 | $1,743 |
+| Bing | $2,232 | $279 | $319 | $437 |
+| TikTok | $2,223 | $222 | $222 to $247 | $603 |
+| LinkedIn | $739 | No SQLs | No SQLs | No SQLs |
+| **Total paid** | **$157,626** | **$206** | **$231 to $242** | **$254** |
+
+- Same age counts only 2025 SQLs marked by December 29, 2025. That is the fair comparison, because leads keep qualifying for months. The range covers 2025 SQLs with no date.
+- Bing and TikTok only ran in late 2025, so their 2025 figures rest on 8 and 10 SQLs.
 
 ## Leads and SQLs by source
 
 | Source | 2025 leads | 2026 leads | 2025 SQLs | 2026 SQLs |
 |---|---|---|---|---|
 | No source recorded | 1,463 | 1,710 | 591 | 935 |
-| Meta (paid) | 1,049 | 1,409 | 508 | 639 |
-| Google (paid) | 530 | 513 | 211 | 210 |
-| Google (organic) | 151 | 132 | 74 | 78 |
+| Meta (paid) | 1,049 | 1,410 | 508 | 642 |
+| Google (paid) | 530 | 513 | 211 | 211 |
+| Google (organic) | 151 | 133 | 74 | 78 |
 | Bing (paid) | 31 | 84 | 8 | 40 |
 | TikTok (paid) | 38 | 44 | 10 | 25 |
 | TruckPaper | 31 | 27 | 27 | 23 |
 | All others | 155 | 61 | 108 | 53 |
-| **Total** | **3,448** | **3,980** | **1,537** | **2,003** |
+| **Total** | **3,448** | **3,982** | **1,537** | **2,007** |
 
 ### SQLs by quarter
 
 | | Q1 | Q2 | Q3 | Q4 |
 |---|---|---|---|---|
 | 2025 | 326 | 360 | 442 | 409 |
-| 2026 | 544 | 565 | 493 | 401 (partial) |
+| 2026 | 544 | 565 | 493 | 405 (partial) |
 
 - **47% of 2026 SQLs have no marketing source.** Most are contacts a rep added by hand. Some first came from an ad, so paid channels are undercounted.
-- That group is 344 of the 466 added SQLs. Paid channels added 173.
-- At the same age (SQLs marked by December 28 of each year), 2025 had 1,318 to 1,381. That makes the 2026 gain +45% to +52%.
+- That group is 344 of the 470 added SQLs. Paid channels added 177.
+- At the same age, 2025 had 1,329 to 1,393 SQLs. That makes the 2026 gain +44% to +51%.
 - Part of the gain is better record keeping: the automatic Lead Status workflow (October 21) and the missed-lead checks both add SQLs that 2025 did not get.
 
 ## Sales by lead source, 2026
 
-First-touch source as recorded in the Sales Performance sheet. New trailers, closed orders.
+First-touch source as recorded in the Sales Performance sheet, with all of Tracey Road counted as Meta. New trailers, closed orders.
 
 | First-touch source | Trailers | Sales | New-customer trailers |
 |---|---|---|---|
-| Meta (paid) | 103 | $7,281,756 | 68 |
+| Meta (paid) | 106 | $7,532,615 | 71 |
 | Google (paid) | 87 | $5,516,983 | 53 |
 | TruckPaper | 89 | $4,725,909 | 23 |
 | Existing customer | 88 | $4,446,709 | 2 |
@@ -96,9 +138,9 @@ First-touch source as recorded in the Sales Performance sheet. New trailers, clo
 | Call in | 18 | $881,644 | 12 |
 | Other | 14 | $677,509 | 2 |
 | Rep visit | 9 | $633,770 | 8 |
-| Bing (paid) | 7 | $484,119 | 7 |
 | Website | 7 | $424,521 | 5 |
 | Meta (organic) | 3 | $315,957 | 3 |
+| Bing (paid) | 4 | $233,260 | 4 |
 | Email | 4 | $225,896 | 4 |
 | TikTok (paid) | 2 | $121,152 | 1 |
 | Procurement | 3 | $95,645 | 0 |
@@ -106,32 +148,24 @@ First-touch source as recorded in the Sales Performance sheet. New trailers, clo
 | **Total** | **540** | **$31,410,702** | **241** |
 
 - **Match rate:** 539 of 540 trailers have a recorded source (99.8%).
+- **Tracey Road came from Meta.** The customers it sells to may have come from somewhere else, and that is not recorded. The sheet still lists its first 3 trailers ($250,859) as Bing.
 
 ### Without the three largest accounts
 
-| Source | All trailers | Large account | Trailers left | Sales left |
-|---|---|---|---|---|
-| Meta | 103 | Tracey Road, 17 | 86 | $5,726,290 |
-| Google | 87 | 915 Haulers, 20 | 67 | $4,131,336 |
-| TruckPaper | 89 | Platinum Trailer Solutions, 60 | 29 | $1,594,909 |
-| Bing | 7 | Tracey Road, 3 | 4 | $233,260 |
-
-### Tracey Road's source is unsettled
-- Sheet: the first 3 trailers say Bing. The next 17 say Meta.
-- HubSpot: the April 21 quote form came from a Bing search.
-- September 11 meeting: a customer in Scranton told the dealer to look at MTM Trailers.
-- If all 20 count as Bing, Bing becomes 24 trailers and $2.04M, and Meta becomes 86 trailers and $5.73M.
+| Source | All trailers | Large account | Trailers left | Sales left | Sales per ad dollar left |
+|---|---|---|---|---|---|
+| Meta | 106 | Tracey Road, 20 | 86 | $5,726,290 | $65 |
+| Google | 87 | 915 Haulers, 20 | 67 | $4,131,336 | $58 |
+| TruckPaper | 89 | Platinum Trailer Solutions, 60 | 29 | $1,594,909 | $40 |
 
 ### Close ratio (rough)
 New customers who bought in 2026, divided by 2026 SQLs from the same source. Some buyers became SQLs before 2026.
 
 | Source | New customers | SQLs | Ratio |
 |---|---|---|---|
-| Google (paid) | 44 | 210 | 21% |
-| Bing (paid) | 4 | 40 | 10% |
-| Meta (paid) | 57 | 639 | 9% |
-
-- Google costs about twice as much per SQL as Meta, and its SQLs became customers at about twice the rate.
+| Google (paid) | 44 | 211 | 21% |
+| Meta (paid) | 58 | 642 | 9% |
+| Bing (paid) | 3 | 40 | 8% |
 
 ## Promos
 
@@ -149,37 +183,42 @@ New customers who bought in 2026, divided by 2026 SQLs from the same source. Som
 - **Christmas Came Early, first 7 days:** leads 108 to 54 (-50%), SQLs 31 to 22 (-29%), SQL rate 34% to 41%.
 - **July (Uptime Club launch):** Meta leads 92 to 46 vs. July 2025, at the same age.
 
-## 4D and used
+## 4D, used and rentals
 - **4D:** 28 trailers, $852,981. Included in the totals above. Main sources: existing customer (8), Google organic (5), other (5).
 - **Used equipment:** 64 units, $2,529,684, vs. 56 units and $1,869,418 in 2025. Meta led with 30 units. Not included above.
-- **Rentals:** not in the Sales Performance sheet. Not found yet.
+- **Rentals:** about $450K projected for 2026, vs. a $500K target for 2027 (December 22 rentals meeting). Lead source is not recorded for rentals. Not included above.
 
-## 2027 suggestions by channel (provisional until full-year spend is in)
+## 2027 suggestions by channel
 
-| Channel | Suggestion | Number behind it |
-|---|---|---|
-| Meta | Same, or more in steps | Lowest cost per SQL ($125), but it rose from $110 to $142 by Q3 |
-| Google | Same, with more of it in Search | 21% close ratio. Performance Max reached 25% of Q3 spend with 1 conversion |
-| Bing | Reconsider the cut; test a small budget | 4 customers and 7 trailers, before Tracey Road is settled |
-| TruckPaper | Same through the February restart, then judge on new customers | 29 trailers outside Platinum |
-| TikTok | Less paid | 2 SQLs in Q2 on $4,311 |
-| LinkedIn | None beyond the $500 credit | 0 SQLs on $6,335 |
+| Channel | Suggestion | Why | What argues against it |
+|---|---|---|---|
+| Google | More, in steps, Search only | 21% close ratio. Spend rose 18% from Q1 to Q2 and cost per SQL held ($271 to $266) | Cost per SQL was $416 in Q3, when Performance Max reached 25% of spend with 1 conversion. Performance Max improved after the November territory cleanup |
+| Meta | Same | Lowest cost per SQL ($138) and $1,524 per new customer | Spend rose 17% from Q1 to Q2 and SQLs fell from 179 to 162, so more money did not bring more SQLs |
+| TruckPaper | Same through the February restart, then judge on new customers | 29 trailers outside Platinum, 12 new customers | $3,342 per new customer, about twice Meta and Google |
+| Bing | None | $437 per SQL and 3 new customers on $17,475 | Q1 was close to Google ($277 vs. $271). Some Bing leads were recorded as Google before November 20 |
+| TikTok | None (paid) | No leads after June on $6,282 | Q1 cost per SQL was $195 |
+| LinkedIn | None beyond the $500 credit | No SQLs on $7,335 | None found |
+
+- **Money available:** Bing, TikTok and LinkedIn used $39,878 in 2026.
+- **Suggested stop point for added Google Search money:** cost per SQL above $336, this year's average, once leads are 60 days old.
 
 ## Limits of these numbers
+- Spend is ad platforms and TruckPaper only. Trade shows, print, swag, agencies and other marketing costs are left out on purpose.
+- Before November 20, some Bing leads were recorded as Google. Bing may be slightly low and Google slightly high.
 - 2025 sales used one source field until December 2025. 2026 uses first touch and last touch. Source-by-source sales growth is not a fair comparison.
 - The Sales Performance sheet's rep table adds up to $31.69M. Its order rows add up to $31.41M, which matches its product table in all four quarters. This report uses the order rows.
 - 8 open Q4 orders ($576,538) are not counted as closed.
 - 2025 contacts exclude only the 4D imports of November 4 (3,653) and December 1 (990).
-- Spend outside the ad platforms and TruckPaper (trade shows, print, direct mail, swag, agencies, HubSpot) is not included.
 
 ## January refresh list
-- [ ] Paid Media Tracker: spend by channel by month, July to December 2026
-- [ ] Check the tracker's sync dates for any month that looks low
-- [ ] HubSpot: 2026 contacts by Marketing Lead Source and month, all and `hs_lead_status = CONNECTED`, through December 31
+- [ ] Paid Media Tracker: spend by channel, October 1 to December 31, 2026
+- [ ] HubSpot: 2026 contacts by Marketing Lead Source and quarter, all and `hs_lead_status = CONNECTED`, through December 31
 - [ ] HubSpot: 2025 SQLs with `hs_v2_date_entered_salesqualifiedlead` on or before the 2025 date that matches the refresh date
-- [ ] Sales Performance 2026: Q1 to Q4 and Used tabs, CLOSED = Y, skipping the rows with no customer name at the bottom of Q4
+- [ ] Sales Performance 2026: Q1 to Q4 and Used tabs, CLOSED = Y, skipping the rows with no customer name at the bottom of Q4. Count all Tracey Road trailers as Meta
 - [ ] Christmas Came Early: full promo leads and SQLs vs. 468 and 163 in 2025
+- [ ] Rentals: 2026 closing total
 
 ## Related
 - [[01 - Projects/Active/Inventory Week Research/01 - Year-End Marketing Review|Project brief]]
 - [[2026-12-28 Sales by Rep and Lead Source 2026 (Allie only)]]
+- Private page: https://claude.ai/artifact/45BmPrbuBCt6DCp89YJdcn

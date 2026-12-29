@@ -152,3 +152,7 @@ scrubbed_removed: 5
 - **Explore floor plan financing options for Tracy Road** (Brian A)
 
   Northland and other lenders being considered; Tracy Road referenced Hitachi (90-day free) as benchmark.
+
+## Lead Source
+- Tracey Road came from Meta: count all of its trailers as Meta in reports.
+- The customers it sells to may have come from somewhere else. That is unknown unless it is recorded.
