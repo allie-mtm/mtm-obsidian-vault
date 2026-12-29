@@ -261,12 +261,13 @@ Weights in Jim's June-July 2026 BOM files that differ from R07:
 | Who | Questions | Sign-offs |
 |---|---|---|
 | Jim | 50 | 4 steel sheets |
-| Joel | 57, plus the aluminum weight table | 4 aluminum sheets |
+| Joel | 60, plus the aluminum weight table | 4 aluminum sheets |
 
 - One thing per row, grouped by spec sheet, so partial answers can be used (Allie, 2026-12-29)
 - Being in the configurator or Jim's R07 file is enough for a size or option to go on a sheet. Nothing goes on the website that is in neither (Allie, 2026-12-29)
 - Nick has no questions: R07 lists the 30' aluminum frameless
-- [ ] Allie: 30' aluminum frameless with 54", 66" and 72" walls is only on Joel's drawing (R07 has 60" only). Keep or take off
+- 30' aluminum frameless with 54", 66" and 72" walls stays on the draft (Allie, 2026-12-29). Joel's drawing lists them without a tub part number, and R07 has 60" only
+- [ ] Joel: mark whether each of the three is in 2027 plans
 
 ## Hybrid models
 **On hold** (Allie, 2026-12-29)
