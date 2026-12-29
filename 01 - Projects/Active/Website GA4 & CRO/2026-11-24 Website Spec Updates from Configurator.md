@@ -81,7 +81,7 @@ related:
 - Quarter-Frame Steel Yoast meta description still says "23 to 28 feet".
 
 ## Downloadable spec sheet PDFs
-Likely outdated too. On the MTM Marketing Request Desk as #25, due 2027-01-31.
+Checked 2026-12-29 and outdated. Details: [[Spec Sheet & One Pager Update]]. On the MTM Marketing Request Desk as #25, due 2027-01-31.
 
 ## Pages to check with sales (configurator alone doesn't settle these). On hold: Allie said to ignore these for now (2026-11-24)
 - **Michigan Series:** "Tri and quad axles … full-frame and quarter-frame." The configurator has no quad on quarter frame, and quarter-frame tri only at 40'–45'.
