@@ -103,15 +103,15 @@ Weights in Jim's June-July 2026 BOM files that differ from R07:
 | 30' sloped, single point 50K | 16,035 | 15,778 |
 
 - [ ] Jim: R07 or BOM weights
-- [ ] Jim or Nick: 28' quad weights and axle dimensions
-- [ ] Nick: overall height after the kingpin drop (R07 still shows 118.45"-119.45")
-- [ ] Nick: 30' tri suspension, 50K or 60K (R07 shows 50K sloped, 60K straight)
-- [ ] Nick or Joel: does the steel full frame tub have a doghouse
+- [ ] Jim: 28' quad weights and axle dimensions
+- [ ] Jim: overall height after the kingpin drop (R07 still shows 118.45"-119.45")
+- [ ] Jim: 30' tri suspension, 50K or 60K (R07 shows 50K sloped, 60K straight)
+- [ ] Jim: does the steel full frame tub have a doghouse
 
 ## Full Frame Long spec sheet
 **Draft:** `~/Desktop/MTM Full Frame Long Spec Sheet - DRAFT 2026-12-29/`
 **Build script:** `~/mtm-spec-sheets/full-frame-long/build_long.py`
-**Engineering form:** `MTM Spec Sheets - Engineering Questions.xlsx` in `~/Desktop/MTM Spec Sheets for Engineering 2026-12-29/`
+**Engineering form:** [Google Sheet](https://docs.google.com/spreadsheets/d/1oZ8-HhzFQjNMRPzq9zQYPXx-S5gOmaSzRROJxdcqcRA/edit)
 
 | Item | Old sheet | Draft | Source |
 |---|---|---|---|
@@ -132,11 +132,11 @@ Weights in Jim's June-July 2026 BOM files that differ from R07:
 - All 32'-36' quad weights use a 1,284 lb frame difference taken from the 30' quad
 - [ ] Jim: 34' x 72" weights
 - [ ] Jim: quad weight estimate OK to print
-- [ ] Nick: mechanical suspension at 32'-36'
+- [ ] Jim: mechanical suspension at 32'-36'
 
 ## Quarter Frame spec sheet
 **Draft:** `~/Desktop/MTM Quarter Frame Spec Sheet - DRAFT 2026-12-29/`
-**Engineering form:** `MTM Spec Sheets - Engineering Questions.xlsx` in `~/Desktop/MTM Spec Sheets for Engineering 2026-12-29/`
+**Engineering form:** [Google Sheet](https://docs.google.com/spreadsheets/d/1oZ8-HhzFQjNMRPzq9zQYPXx-S5gOmaSzRROJxdcqcRA/edit)
 **Build script:** `~/mtm-spec-sheets/quarter-frame/build_qf.py`
 **Base file:** ST-QF-V2 (November 2025), not Cultivate's December 2024 print file. High-res copy: `MTM_ST_QF_V3.pdf` in Dealers & Resellers > Geis Dealer Group
 
@@ -150,11 +150,11 @@ Weights in Jim's June-July 2026 BOM files that differ from R07:
 - "As light as 11,400 lbs" depends on the straight back answer
 - Configurator also has half-round Quarter Frame at 28', 30' and 40'-45'. Sheet has a "ask your salesperson" line, no columns
 - [ ] Jim: weights above
-- [ ] Nick: doghouse, 23' flat-bottom top rail (sheet 0.250", R07 0.188")
+- [ ] Jim: doghouse, 23' flat-bottom top rail (sheet 0.250", R07 0.188")
 
 ## Frameless spec sheet
 **Draft:** `~/Desktop/MTM Frameless Spec Sheet - DRAFT 2026-12-29/`
-**Engineering form:** `MTM Spec Sheets - Engineering Questions.xlsx` in `~/Desktop/MTM Spec Sheets for Engineering 2026-12-29/`
+**Engineering form:** [Google Sheet](https://docs.google.com/spreadsheets/d/1oZ8-HhzFQjNMRPzq9zQYPXx-S5gOmaSzRROJxdcqcRA/edit)
 **Build script:** `~/mtm-spec-sheets/frameless/build_fl.py`
 
 | Item | Old sheet | Draft |
@@ -173,11 +173,11 @@ Weights in Jim's June-July 2026 BOM files that differ from R07:
 - 3mm walls stay and 1/4" walls and floors are left off, per R07
 - 42' and 45', 100" walls and flat-bottom are in the configurator, not in R07. Sheet has an "ask your salesperson" line
 - [ ] Jim: weights
-- [ ] Nick: steel grade, doghouse, coal chute, missing sizes
+- [ ] Jim: steel grade, doghouse, coal chute
 
 ## Aluminum Frameless spec sheet
 **Draft:** `~/Desktop/MTM Aluminum Frameless Spec Sheet - DRAFT 2026-12-29/`
-**Engineering form:** `MTM Spec Sheets - Engineering Questions.xlsx` in `~/Desktop/MTM Spec Sheets for Engineering 2026-12-29/`
+**Engineering form:** [Google Sheet](https://docs.google.com/spreadsheets/d/1oZ8-HhzFQjNMRPzq9zQYPXx-S5gOmaSzRROJxdcqcRA/edit)
 **Build script:** `~/mtm-spec-sheets/aluminum-frameless/build_al.py`
 
 - One sheet for all lengths: 24', 30', 36' and 39'
@@ -198,15 +198,14 @@ Weights in Jim's June-July 2026 BOM files that differ from R07:
 | Weight, 39' x 66" | 11,564 lbs | None | TBD |
 
 - Weights print as TBD: Joel's rule is no weight on a sheet until a real unit is weighed
-- 30' was released for production 2026-12-14. Not in the configurator or on the website, so it is yellow
+- 30' was released for production 2026-12-14 and is in R07 with 60" walls
 - 39' spread: the drawing's table says 50.50" spacing, the model is 10'-2" (122")
 - [x] Cover photo: 24' frameless with the flagpole (S314). Sky extended upward so the title clears the flag; trailer and flag unchanged
 - [ ] Joel: weights, volumes, dimensions
-- [ ] Nick: is the 30' released to sell, 36' with 78" walls
 
 ## Aluminum Full Frame spec sheets
 **Draft:** `~/Desktop/MTM Aluminum Full Frame Spec Sheets - DRAFT 2026-12-29/`
-**Engineering form:** `MTM Spec Sheets - Engineering Questions.xlsx` in `~/Desktop/MTM Spec Sheets for Engineering 2026-12-29/`
+**Engineering form:** [Google Sheet](https://docs.google.com/spreadsheets/d/1oZ8-HhzFQjNMRPzq9zQYPXx-S5gOmaSzRROJxdcqcRA/edit)
 **Build script:** `~/mtm-spec-sheets/aluminum-full-frame/build_aff.py`
 
 - Two sheets: Short (24' to 30') and Long (32' to 38')
@@ -231,7 +230,7 @@ Weights in Jim's June-July 2026 BOM files that differ from R07:
 
 ## Aluminum Quarter Frame spec sheet
 **Draft:** `~/Desktop/MTM Aluminum Quarter Frame Spec Sheet - DRAFT 2026-12-29/`
-**Engineering form:** `MTM Spec Sheets - Engineering Questions.xlsx` in `~/Desktop/MTM Spec Sheets for Engineering 2026-12-29/`
+**Engineering form:** [Google Sheet](https://docs.google.com/spreadsheets/d/1oZ8-HhzFQjNMRPzq9zQYPXx-S5gOmaSzRROJxdcqcRA/edit)
 **Build script:** `~/mtm-spec-sheets/aluminum-quarter-frame/build_aqf.py`
 
 - One sheet, 24' to 30', tandem only
@@ -252,17 +251,22 @@ Weights in Jim's June-July 2026 BOM files that differ from R07:
 - [ ] Engineering: fill in the form
 
 ## Engineering form
-**File:** `MTM Spec Sheets - Engineering Questions.xlsx` in `~/Desktop/MTM Spec Sheets for Engineering 2026-12-29/`
-**Build script:** `~/mtm-spec-sheets/engineering-form/build_form.py`
+**Google Sheet:** [MTM Spec Sheets - Questions for Engineering](https://docs.google.com/spreadsheets/d/1oZ8-HhzFQjNMRPzq9zQYPXx-S5gOmaSzRROJxdcqcRA/edit)
+**Drive folder with the 8 draft PDFs:** [Spec Sheets - Engineering Review](https://drive.google.com/drive/folders/18pmd8elclCgjYJ5NtIcX2xQnoX0xlpfa) (Sales & Marketing > MTM Marketing)
+**Build script:** `~/mtm-spec-sheets/engineering-form/build_gsheet.py`
 
 - One form, one tab, all trailers. It replaces the six separate forms
 - Not sent yet
 
-| Who | What |
-|---|---|
-| Nick | 18 questions |
-| Jim | 14 questions (steel weights) |
-| Joel | 17 questions, plus the aluminum weight table |
+| Who | Questions | Sign-offs |
+|---|---|---|
+| Jim | 50 | 4 steel sheets |
+| Joel | 57, plus the aluminum weight table | 4 aluminum sheets |
+
+- One thing per row, grouped by spec sheet, so partial answers can be used (Allie, 2026-12-29)
+- Being in the configurator or Jim's R07 file is enough for a size or option to go on a sheet. Nothing goes on the website that is in neither (Allie, 2026-12-29)
+- Nick has no questions: R07 lists the 30' aluminum frameless
+- [ ] Allie: 30' aluminum frameless with 54", 66" and 72" walls is only on Joel's drawing (R07 has 60" only). Keep or take off
 
 ## Hybrid models
 **On hold** (Allie, 2026-12-29)
@@ -300,6 +304,6 @@ Weights in Jim's June-July 2026 BOM files that differ from R07:
 - [ ] Allie: red phone number is hard to read on the full-frame photo. Keep red or change to white
 
 ## Open questions
-- [ ] Nick: HARDOX 450 or 500 on the other sheets
+- [ ] Jim: HARDOX 450 or 500 on the other sheets
 - [ ] Barn door = side hinge
 - [ ] Which sheets cover 40'-45' full and quarter frame, half round full frame, and aluminum
