@@ -11,7 +11,7 @@ related:
 
 # Spec Sheet & One Pager Update
 
-**Status:** steel one pager drafted 2026-12-29, waiting on Allie's review. Full Frame Short, Full Frame Long, Quarter Frame and Frameless spec sheets drafted 2026-12-29, waiting on Engineering. Aluminum Frameless, Full Frame Short, Full Frame Long and Quarter Frame spec sheets drafted 2026-12-29, waiting on Allie's review and Engineering. Aluminum one pager not started (desk #25, due 2027-01-31). Hybrid sheet not started.
+**Status:** steel one pager drafted 2026-12-29, waiting on Allie's review. Full Frame Short, Full Frame Long, Quarter Frame and Frameless spec sheets drafted 2026-12-29, waiting on Engineering. Aluminum Frameless, Full Frame Short, Full Frame Long and Quarter Frame spec sheets drafted 2026-12-29, waiting on Allie's review and Engineering. Aluminum one pager not started (desk #25, due 2027-01-31). Hybrid sheet on hold.
 **Files:** Shared drive > Sales & Marketing > Spec Sheets & Brochure - Digital
 **Out of scope:** dump bodies, MTM brochure
 
@@ -111,7 +111,7 @@ Weights in Jim's June-July 2026 BOM files that differ from R07:
 ## Full Frame Long spec sheet
 **Draft:** `~/Desktop/MTM Full Frame Long Spec Sheet - DRAFT 2026-12-29/`
 **Build script:** `~/mtm-spec-sheets/full-frame-long/build_long.py`
-**Engineering fill-in form (Short and Long):** `~/Desktop/MTM Spec Sheets for Engineering 2026-12-29/`
+**Engineering form:** `MTM Spec Sheets - Engineering Questions.xlsx` in `~/Desktop/MTM Spec Sheets for Engineering 2026-12-29/`
 
 | Item | Old sheet | Draft | Source |
 |---|---|---|---|
@@ -136,7 +136,7 @@ Weights in Jim's June-July 2026 BOM files that differ from R07:
 
 ## Quarter Frame spec sheet
 **Draft:** `~/Desktop/MTM Quarter Frame Spec Sheet - DRAFT 2026-12-29/`
-**Engineering form:** `Quarter Frame Spec Sheet - Engineering Fill-In.xlsx` in `~/Desktop/MTM Spec Sheets for Engineering 2026-12-29/`
+**Engineering form:** `MTM Spec Sheets - Engineering Questions.xlsx` in `~/Desktop/MTM Spec Sheets for Engineering 2026-12-29/`
 **Build script:** `~/mtm-spec-sheets/quarter-frame/build_qf.py`
 **Base file:** ST-QF-V2 (November 2025), not Cultivate's December 2024 print file. High-res copy: `MTM_ST_QF_V3.pdf` in Dealers & Resellers > Geis Dealer Group
 
@@ -154,7 +154,7 @@ Weights in Jim's June-July 2026 BOM files that differ from R07:
 
 ## Frameless spec sheet
 **Draft:** `~/Desktop/MTM Frameless Spec Sheet - DRAFT 2026-12-29/`
-**Engineering form:** `Frameless Spec Sheet - Engineering Fill-In.xlsx` in `~/Desktop/MTM Spec Sheets for Engineering 2026-12-29/`
+**Engineering form:** `MTM Spec Sheets - Engineering Questions.xlsx` in `~/Desktop/MTM Spec Sheets for Engineering 2026-12-29/`
 **Build script:** `~/mtm-spec-sheets/frameless/build_fl.py`
 
 | Item | Old sheet | Draft |
@@ -177,7 +177,7 @@ Weights in Jim's June-July 2026 BOM files that differ from R07:
 
 ## Aluminum Frameless spec sheet
 **Draft:** `~/Desktop/MTM Aluminum Frameless Spec Sheet - DRAFT 2026-12-29/`
-**Engineering form:** `Aluminum Frameless Spec Sheet - Engineering Fill-In.xlsx` in `~/Desktop/MTM Spec Sheets for Engineering 2026-12-29/`
+**Engineering form:** `MTM Spec Sheets - Engineering Questions.xlsx` in `~/Desktop/MTM Spec Sheets for Engineering 2026-12-29/`
 **Build script:** `~/mtm-spec-sheets/aluminum-frameless/build_al.py`
 
 - One sheet for all lengths: 24', 30', 36' and 39'
@@ -206,7 +206,7 @@ Weights in Jim's June-July 2026 BOM files that differ from R07:
 
 ## Aluminum Full Frame spec sheets
 **Draft:** `~/Desktop/MTM Aluminum Full Frame Spec Sheets - DRAFT 2026-12-29/`
-**Engineering form:** `Aluminum Full Frame Spec Sheets - Engineering Fill-In.xlsx` in `~/Desktop/MTM Spec Sheets for Engineering 2026-12-29/`
+**Engineering form:** `MTM Spec Sheets - Engineering Questions.xlsx` in `~/Desktop/MTM Spec Sheets for Engineering 2026-12-29/`
 **Build script:** `~/mtm-spec-sheets/aluminum-full-frame/build_aff.py`
 
 - Two sheets: Short (24' to 30') and Long (32' to 38')
@@ -231,7 +231,7 @@ Weights in Jim's June-July 2026 BOM files that differ from R07:
 
 ## Aluminum Quarter Frame spec sheet
 **Draft:** `~/Desktop/MTM Aluminum Quarter Frame Spec Sheet - DRAFT 2026-12-29/`
-**Engineering form:** `Aluminum Quarter Frame Spec Sheet - Engineering Fill-In.xlsx` in `~/Desktop/MTM Spec Sheets for Engineering 2026-12-29/`
+**Engineering form:** `MTM Spec Sheets - Engineering Questions.xlsx` in `~/Desktop/MTM Spec Sheets for Engineering 2026-12-29/`
 **Build script:** `~/mtm-spec-sheets/aluminum-quarter-frame/build_aqf.py`
 
 - One sheet, 24' to 30', tandem only
@@ -251,7 +251,22 @@ Weights in Jim's June-July 2026 BOM files that differ from R07:
 - [ ] Allie: pick a cover photo (28' T463)
 - [ ] Engineering: fill in the form
 
+## Engineering form
+**File:** `MTM Spec Sheets - Engineering Questions.xlsx` in `~/Desktop/MTM Spec Sheets for Engineering 2026-12-29/`
+**Build script:** `~/mtm-spec-sheets/engineering-form/build_form.py`
+
+- One form, one tab, all trailers. It replaces the six separate forms
+- Not sent yet
+
+| Who | What |
+|---|---|
+| Nick | 18 questions |
+| Jim | 14 questions (steel weights) |
+| Joel | 17 questions, plus the aluminum weight table |
+
 ## Hybrid models
+**On hold** (Allie, 2026-12-29)
+
 | Hybrid | Lengths in the configurator | Walls |
 |---|---|---|
 | Aluminum tub on steel quarter frame | 24', 26', 28', 30' | 54/60", 60/66" |
