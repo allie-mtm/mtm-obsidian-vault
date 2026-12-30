@@ -38,4 +38,4 @@ updated: 2026-12-21
 ## Planned changes
 - **Nevada → Eduardo Benitez.** The plan is to move NV into Eduardo's territory. When it's official, move NV from Bryan's Territory to Eduardo's Territory in step 4.
 
-Related: [[HubSpot — Lead Assignment (Rental & Used) Workflow]]
+Related: [[HubSpot — Lead Assignment (Rental & Used) Workflow]], [[Build a Trailer Lead Routing (Xait to HubSpot)]]
