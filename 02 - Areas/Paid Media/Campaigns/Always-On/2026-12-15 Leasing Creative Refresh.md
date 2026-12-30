@@ -332,3 +332,9 @@ Subject to credit approval.
 - All in 1:1, 4:5 and 9:16 on the Desktop: `Leasing Creatives - FINAL Evergreen 2027`
 - All earlier round folders moved to the Trash 12-17
 - Next: Meta copy, shared Drive upload, Social Copy rows, Yeddah brief
+
+## Handoff to media buyers (2026-12-30)
+
+- Trello card "Refresh leasing ad creatives" in Campaigns - All, Merve + Yeddah on it: https://trello.com/c/kmHPTeN6
+- Assets: shared Drive folder https://drive.google.com/drive/folders/1aPIpBO1ncO61jilUbqrNnw9TO4QlNcGH
+- Brief kept simple on purpose: buyers place the creatives as they see fit
