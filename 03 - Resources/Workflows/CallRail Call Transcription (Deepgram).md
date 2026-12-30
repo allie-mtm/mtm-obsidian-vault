@@ -31,7 +31,7 @@ tags: [callrail, transcripts, deepgram, voice-of-customer, geo, aeo]
 | Transcription script | `~/mtm-call-transcripts/transcribe.py` |
 | Monthly file builder (free, local) | `~/mtm-call-transcripts/build_monthly.py` |
 | Deepgram key | `~/.deepgram_key` (chmod 600, no billing scope) |
-| 50-call test output | `~/Desktop/Call Transcript Test/` |
+| 50-call test output | `~/Desktop/Guides & Reference/Call Transcript Test/` |
 | Full output | `~/Desktop/CallRail Transcripts/` (txt, json/, summary.csv) |
 | Monthly files | `CallRail Transcripts YYYY-MM.md` (19 Dialpad-style files) |
 | Call log used by the builder | `_CallRail call log - MTM Trailers 2025-04 to 2026-10.csv` |

@@ -39,7 +39,7 @@ Show MJ what 2026 marketing spend produced and what to change in 2027.
 | Leads and SQLs | HubSpot portal 44009009, `query_crm_data` only |
 | Closed sales and revenue | Sales Performance sheet `1SU21MplVlyjcyVQPKwZWTn31hwSD8-PO6IFHkVSferU` (column W = new customer) |
 | Prior comparisons | `01 - Projects/Active/Website GA4 & CRO/`: the four October 2026 YoY and Q3 notes |
-| Bing leads filed under the wrong source | `~/Desktop/HubSpot Bing Attribution Audit 2026-11-19.csv` |
+| Bing leads filed under the wrong source | `~/Desktop/Reports & Lists/HubSpot Bing Attribution Audit 2026-11-19.csv` |
 | 2027 goals | `02 - Areas/Leadership & Strategy/Strategic Planning/2027/2026-09-22 MJ Strategic Planning Initiatives (Verbatim + Suggestions).md` |
 
 ## How to run it

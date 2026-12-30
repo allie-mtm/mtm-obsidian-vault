@@ -12,7 +12,7 @@ updated: 2026-11-23
 
 **Where things live**
 - Figma: file "MTM (Copy)", page **November 2025**, section **"CCE 2026 – Proofs (1:1)"**, below last year's set. The Starter plan blocks new pages, so the proofs sit on this page. 2025 originals untouched.
-- PNGs + side-by-side sheet: `~/Desktop/CCE 2026 Ad Proofs (1x1) - review/` (R5 + N3 are low-res previews; export from Figma)
+- PNGs + side-by-side sheet: `~/Desktop/Christmas & Year-End 2026/CCE 2026 Ad Proofs (1x1) - review/` (R5 + N3 are low-res previews; export from Figma)
 - Last year's set: Sales & Marketing › MTM Marketing › Ad Campaigns › 2025 › Christmas Came Early - Nov Dec 2025
 
 **Copy rules applied:** headline "Christmas Comes Early" (2025 said "Came"), offer "FREE TARP OR 3.99% APR", "Choose Your Gift". No Section 179 on creatives (Allie, 11-23). No dates, no tarp value.

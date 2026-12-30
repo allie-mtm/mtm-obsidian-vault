@@ -87,7 +87,7 @@ The Ohio note argues that work there is shifting to belly dumps. It covers one s
 - `02 - Areas/Business Units/Sales/Market Research/2026-12-16 Polk Registration Report - October 2026.md`
 
 **Data on hand**
-- `~/Desktop/MTM_Polk_October_2026_Report.xlsx` (Raw Data, State Summary, Make Share, Forecast tabs) and `~/Desktop/MTM_Polk_September_2026_Report.xlsx`
+- `~/Desktop/Reports & Lists/MTM_Polk_October_2026_Report.xlsx` (Raw Data, State Summary, Make Share, Forecast tabs) and `~/Desktop/Reports & Lists/MTM_Polk_September_2026_Report.xlsx`
 - Older Polk files: search Gmail for Arantxa Ibarra's reports, then Downloads and Drive
 - Gmail: "Monthly Market Reports" from Truck Paper; BofA and Sandhills 4Q26 truck dealer survey; "Belly Dump Product Briefing" from Nick (Sept 22)
 - `~/Desktop/CallRail Transcripts/`: what callers haul and which trailer types they ask for

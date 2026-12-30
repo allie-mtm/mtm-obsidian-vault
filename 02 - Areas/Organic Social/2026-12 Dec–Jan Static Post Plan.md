@@ -12,7 +12,7 @@ created: 2026-12-11
 
 **Goal:** more organic activity on Meta to balance struggling paid media. Static photo posts only, using photos we already have.
 
-**Files:** `~/Desktop/Static Posts Dec 14 - Jan 8/` has the spreadsheet (captions + notes) and every picked photo, named by post number.
+**Files:** `~/Desktop/Social & Creative/Static Posts Dec 14 - Jan 8/` has the spreadsheet (captions + notes) and every picked photo, named by post number.
 
 ## Competitor check (Dec 11)
 
@@ -81,7 +81,7 @@ created: 2026-12-11
 
 ## Dec 25: Merry Christmas post
 
-- **Creative:** approved by Allie Dec 16. `~/Desktop/Merry Christmas Creative/B v4 - Larger MTM Sign-off 4x5.png`
+- **Creative:** approved by Allie Dec 16. `~/Desktop/Social & Creative/Merry Christmas Creative/B v4 - Larger MTM Sign-off 4x5.png`
 - **Photo used:** 20240606-8003-MTM-Trailer9P8A6528.jpg (Trailer Images folder in Drive). The trailers are from the photo. The snow, garland and background are AI.
 - **Caption:** waiting on Allie's pick. All three end with #MTMBuilt #LetsPullTogether #MerryChristmas
 
@@ -99,7 +99,7 @@ One of our favorite things about building trailers in Kewanee is getting to see 
 
 ## Jan 1: Happy New Year post
 
-- **Creative:** approved by Allie Dec 16. `~/Desktop/New Years Creative/New Years 2027 - FINAL 1x1.png` (square, 2160 x 2160)
+- **Creative:** approved by Allie Dec 16. `~/Desktop/Social & Creative/New Years Creative/New Years 2027 - FINAL 1x1.png` (square, 2160 x 2160)
 - **Photo used:** Peterbilt and black end dump from Quarry Action Shots. The truck and trailer are from the photo. The red studio, floor and glow are AI.
 - **Plate, DOT and VIN:** removed or blurred
 - **Caption:** waiting on Allie's pick
@@ -133,7 +133,7 @@ We wish you steady work and plenty of success in 2027!
 
 - **Page:** Drake Stevens MTM Parts & Service
 - **Phone:** 773-337-8559 (Drake's direct number)
-- **Format:** five-photo post (Facebook shows it as a grid). Files are in `~/Desktop/Drake Parts & Service Post/`
+- **Format:** five-photo post (Facebook shows it as a grid). Files are in `~/Desktop/Social & Creative/Drake Parts & Service Post/`
 
 | # | Photo | Source |
 |---|---|---|

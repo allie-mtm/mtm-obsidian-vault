@@ -133,7 +133,7 @@ Subject to credit approval.
 - Headline: Lease a new end dump for little to nothing down
 - Support: Low monthly payments and the option to own at term end
 - Photo: the retouched quarry photo from Round 5
-- File: `~/Desktop/Leasing Creative - CURRENT`
+- File: `~/Desktop/Leasing, Rentals & 4D/Leasing Creative - CURRENT`
 - "Lease Is Up, Your Call" is rejected, do not reuse
 
 ## Round 7: ten ads designed in ChatGPT (in review)

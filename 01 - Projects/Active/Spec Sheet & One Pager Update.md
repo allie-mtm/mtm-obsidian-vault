@@ -68,7 +68,7 @@ related:
 Quarter Frame and Frameless weights match R05 within rounding (100 lbs), but the Quarter Frame straight back and 30' numbers come from incomplete BOMs (see Quarter Frame spec sheet).
 
 ## Full Frame Short spec sheet
-**Draft:** `~/Desktop/MTM Full Frame Short Spec Sheet - DRAFT 2026-12-29/`. Yellow cells are waiting on Engineering
+**Draft:** `~/Desktop/Spec Sheets & One Pagers/MTM Full Frame Short Spec Sheet - DRAFT 2026-12-29/`. Yellow cells are waiting on Engineering
 **Build script:** `~/mtm-spec-sheets/full-frame-short/build.py` (reads the table from R07)
 **Weights:** R07 rounded to the nearest 100 lbs, same as the old sheet. 15 of 26 changed
 **Spread axle:** in the "ask your salesperson" line, 28' and up (Allie, 2026-12-29)
@@ -109,7 +109,7 @@ Weights in Jim's June-July 2026 BOM files that differ from R07:
 - [ ] Jim: does the steel full frame tub have a doghouse
 
 ## Full Frame Long spec sheet
-**Draft:** `~/Desktop/MTM Full Frame Long Spec Sheet - DRAFT 2026-12-29/`
+**Draft:** `~/Desktop/Spec Sheets & One Pagers/MTM Full Frame Long Spec Sheet - DRAFT 2026-12-29/`
 **Build script:** `~/mtm-spec-sheets/full-frame-long/build_long.py`
 **Engineering form:** [Google Sheet](https://docs.google.com/spreadsheets/d/1oZ8-HhzFQjNMRPzq9zQYPXx-S5gOmaSzRROJxdcqcRA/edit)
 
@@ -135,7 +135,7 @@ Weights in Jim's June-July 2026 BOM files that differ from R07:
 - [ ] Jim: mechanical suspension at 32'-36'
 
 ## Quarter Frame spec sheet
-**Draft:** `~/Desktop/MTM Quarter Frame Spec Sheet - DRAFT 2026-12-29/`
+**Draft:** `~/Desktop/Spec Sheets & One Pagers/MTM Quarter Frame Spec Sheet - DRAFT 2026-12-29/`
 **Engineering form:** [Google Sheet](https://docs.google.com/spreadsheets/d/1oZ8-HhzFQjNMRPzq9zQYPXx-S5gOmaSzRROJxdcqcRA/edit)
 **Build script:** `~/mtm-spec-sheets/quarter-frame/build_qf.py`
 **Base file:** ST-QF-V2 (November 2025), not Cultivate's December 2024 print file. High-res copy: `MTM_ST_QF_V3.pdf` in Dealers & Resellers > Geis Dealer Group
@@ -153,7 +153,7 @@ Weights in Jim's June-July 2026 BOM files that differ from R07:
 - [ ] Jim: doghouse, 23' flat-bottom top rail (sheet 0.250", R07 0.188")
 
 ## Frameless spec sheet
-**Draft:** `~/Desktop/MTM Frameless Spec Sheet - DRAFT 2026-12-29/`
+**Draft:** `~/Desktop/Spec Sheets & One Pagers/MTM Frameless Spec Sheet - DRAFT 2026-12-29/`
 **Engineering form:** [Google Sheet](https://docs.google.com/spreadsheets/d/1oZ8-HhzFQjNMRPzq9zQYPXx-S5gOmaSzRROJxdcqcRA/edit)
 **Build script:** `~/mtm-spec-sheets/frameless/build_fl.py`
 
@@ -176,7 +176,7 @@ Weights in Jim's June-July 2026 BOM files that differ from R07:
 - [ ] Jim: steel grade, doghouse, coal chute
 
 ## Aluminum Frameless spec sheet
-**Draft:** `~/Desktop/MTM Aluminum Frameless Spec Sheet - DRAFT 2026-12-29/`
+**Draft:** `~/Desktop/Spec Sheets & One Pagers/MTM Aluminum Frameless Spec Sheet - DRAFT 2026-12-29/`
 **Engineering form:** [Google Sheet](https://docs.google.com/spreadsheets/d/1oZ8-HhzFQjNMRPzq9zQYPXx-S5gOmaSzRROJxdcqcRA/edit)
 **Build script:** `~/mtm-spec-sheets/aluminum-frameless/build_al.py`
 
@@ -204,7 +204,7 @@ Weights in Jim's June-July 2026 BOM files that differ from R07:
 - [ ] Joel: weights, volumes, dimensions
 
 ## Aluminum Full Frame spec sheets
-**Draft:** `~/Desktop/MTM Aluminum Full Frame Spec Sheets - DRAFT 2026-12-29/`
+**Draft:** `~/Desktop/Spec Sheets & One Pagers/MTM Aluminum Full Frame Spec Sheets - DRAFT 2026-12-29/`
 **Engineering form:** [Google Sheet](https://docs.google.com/spreadsheets/d/1oZ8-HhzFQjNMRPzq9zQYPXx-S5gOmaSzRROJxdcqcRA/edit)
 **Build script:** `~/mtm-spec-sheets/aluminum-full-frame/build_aff.py`
 
@@ -229,7 +229,7 @@ Weights in Jim's June-July 2026 BOM files that differ from R07:
 - [ ] Engineering: fill in the form
 
 ## Aluminum Quarter Frame spec sheet
-**Draft:** `~/Desktop/MTM Aluminum Quarter Frame Spec Sheet - DRAFT 2026-12-29/`
+**Draft:** `~/Desktop/Spec Sheets & One Pagers/MTM Aluminum Quarter Frame Spec Sheet - DRAFT 2026-12-29/`
 **Engineering form:** [Google Sheet](https://docs.google.com/spreadsheets/d/1oZ8-HhzFQjNMRPzq9zQYPXx-S5gOmaSzRROJxdcqcRA/edit)
 **Build script:** `~/mtm-spec-sheets/aluminum-quarter-frame/build_aqf.py`
 
@@ -288,7 +288,7 @@ Weights in Jim's June-July 2026 BOM files that differ from R07:
 - [ ] Allie: OK the plan for the hybrid sheet and its name
 
 ## Steel one pager
-- Files: `~/Desktop/MTM Steel One Pager - Updated 2026-12-29/` (Full-Frame Hero and Quarter-Frame Hero, each PRINT and DIGITAL). Shared drive copy not replaced yet
+- Files: `~/Desktop/Spec Sheets & One Pagers/MTM Steel One Pager - Updated 2026-12-29/` (Full-Frame Hero and Quarter-Frame Hero, each PRINT and DIGITAL). Shared drive copy not replaced yet
 - Page 1 heroes: Cultivate's full-frame and quarter-frame versions, from `mtm-one-sheeter-all-final.ai` (print) and `Frame Types Digital/` (digital)
 - Crop marks and page 2: Cultivate's `mtm-one-sheeter-bleed-final.pdf`
 - Print spec from B&B Printing prepress: cut marks and at least 1/8" bleed on anything that prints to the edge

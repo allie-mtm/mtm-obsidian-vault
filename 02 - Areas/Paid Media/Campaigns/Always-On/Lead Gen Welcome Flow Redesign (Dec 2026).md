@@ -50,4 +50,4 @@ Not sending in the last 90 days, so not rebuilt:
 
 - The Step 3 preheader is still "Our 5-Year Structural Warranty sets the standard." The body leads with the 7-year warranty on 2027 models.
 
-Source: ~/Desktop/Welcome-Flow-Redesign-2026-12/ and Email/Code (2026-12-14 files).
+Source: ~/Desktop/Guides & Reference/Welcome-Flow-Redesign-2026-12/ and Email/Code (2026-12-14 files).

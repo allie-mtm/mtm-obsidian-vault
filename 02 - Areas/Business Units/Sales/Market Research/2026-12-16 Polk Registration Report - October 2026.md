@@ -7,7 +7,7 @@ tags: [market-research, polk, registrations]
 
 # Polk Registration Report - October 2026
 
-File: `~/Desktop/MTM_Polk_October_2026_Report.xlsx`
+File: `~/Desktop/Reports & Lists/MTM_Polk_October_2026_Report.xlsx`
 
 ## October vs September
 

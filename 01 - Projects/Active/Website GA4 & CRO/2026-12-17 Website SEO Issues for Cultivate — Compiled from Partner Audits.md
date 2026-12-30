@@ -242,7 +242,7 @@ related:
 - Trimmed to core technical SEO in 3 groups (crawler access; indexing: http/https, sitemap, filter + sold-listing rules; site setup: schema, hreflang, 4D canonicals, steel H1s), Claude's 403 test with Ray IDs, a plan + timing ask, and an ask to watch Search Console on retainer
 - Final version added: mobile speed (site setup) and a "Coming up in Q1" section (titles/descriptions check + overlapping pages, to work through with the GEO partner); Cloudflare asked for before the holidays
 - Left out on purpose: company name, hub pages → MTM / GEO partner; alt text, heading order, icon label, mobile # links, terms pages, expired promo, blog author → too minor for this email
-- Screenshots with partner names cropped out: `~/Desktop/Cultivate Email Screenshots/` (3 PNGs, embedded inline)
+- Screenshots with partner names cropped out: `~/Desktop/Guides & Reference/Cultivate Email Screenshots/` (3 PNGs, embedded inline)
 
 ## Crawler block: what Cultivate found (12-17 to 12-18)
 

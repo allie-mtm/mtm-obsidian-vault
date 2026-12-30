@@ -27,7 +27,7 @@ tags: [4d, hubspot, sales-template, landing-page, form, carl-puetz]
 | Subject | Have You Seen Our Hydraulic Heavy Equipment Trailers? |
 | First-name token fallback | there |
 | CTA link | https://crm.mtmtrailers.com/4d-request-a-demo |
-| Local copy | `~/Desktop/4D-demo-landing/carl-4d-template-body.html` |
+| Local copy | `~/Desktop/Leasing, Rentals & 4D/4D-demo-landing/carl-4d-template-body.html` |
 
 ### Body
 
@@ -80,7 +80,7 @@ tags: [4d, hubspot, sales-template, landing-page, form, carl-puetz]
 | Indexing | noindex |
 | Custom template ID | 226486560150 |
 | Template path | `custom/content-mcp/pages/4d-request-a-demo.html` |
-| Source | `~/Desktop/4D-demo-landing/4D-demo-landing-source.html` |
+| Source | `~/Desktop/Leasing, Rentals & 4D/4D-demo-landing/4D-demo-landing-source.html` |
 
 ### Copy
 

@@ -58,7 +58,7 @@ All other part numbers, payloads, GVWRs, trailer weights, axle ratings, hitch lo
 | Track package name | **EZ-Track Package** |
 | Standard paint | Black, Red, Dark Gray on all Lift-a-Load and Lo Riser models |
 
-- Final print files: `~/Desktop/4D Spec Sheets - PRINT READY/` (all 18, renamed e.g. `Lift-a-Load EPT4-316 Spec Sheet.pdf`). Originals in Downloads untouched.
+- Final print files: `~/Desktop/Spec Sheets & One Pagers/4D Spec Sheets - PRINT READY/` (all 18, renamed e.g. `Lift-a-Load EPT4-316 Spec Sheet.pdf`). Originals in Downloads untouched.
 - 41 text edits made: all items above, plus the IPG6-1120 winch "(5443 kg)" → "(5,443 kg)".
 - InDesign (.indd) source files NOT updated. The same changes need to go into them before the next export.
 - Still open: builder lists only Black as standard paint on IPG gooseneck models (Red/Dark Gray as $0 options).
@@ -73,11 +73,11 @@ All other part numbers, payloads, GVWRs, trailer weights, axle ratings, hitch lo
 | Gray areas in photos | Black ink only. Can't shift tan on press. |
 | RGB near-black (phone icon, 3-axle table lines) | Switched to 100% K |
 | RGB remaining | None |
-| Bleed | Added 2026-12-21 per B&B Printing (prepress: 1/8" minimum bleed + crop marks on anything printing to the edge). Files in `~/Desktop/4D Spec Sheets - PRINT READY (bleed + crop marks)/`: 9.75×12.25 page, 8.5×11 trim, 1/8" bleed made by extending the edge colors/photos outward, crop marks in registration, TrimBox/BleedBox set. |
+| Bleed | Added 2026-12-21 per B&B Printing (prepress: 1/8" minimum bleed + crop marks on anything printing to the edge). Files in `~/Desktop/Spec Sheets & One Pagers/4D Spec Sheets - PRINT READY (bleed + crop marks)/`: 9.75×12.25 page, 8.5×11 trim, 1/8" bleed made by extending the edge colors/photos outward, crop marks in registration, TrimBox/BleedBox set. |
 
 ## HubSpot Documents Updated (2026-12-14)
 
-Folder: Documents → 4 Degree. Uploaded the web versions (corrected text, original RGB photos, 1.3–2.7 MB each) from `~/Desktop/4D Spec Sheets - DIGITAL (HubSpot)/`. The print files are CMYK and too heavy for screens.
+Folder: Documents → 4 Degree. Uploaded the web versions (corrected text, original RGB photos, 1.3–2.7 MB each) from `~/Desktop/Spec Sheets & One Pagers/4D Spec Sheets - DIGITAL (HubSpot)/`. The print files are CMYK and too heavy for screens.
 
 | Folder | Action | Files |
 |---|---|---|
