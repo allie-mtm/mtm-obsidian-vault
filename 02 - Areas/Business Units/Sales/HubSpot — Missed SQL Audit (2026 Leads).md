@@ -1,7 +1,7 @@
 ---
 type: system
 area: Sales / HubSpot
-updated: 2026-12-23
+updated: 2026-12-30
 status: awaiting review
 tags: [hubspot, sql, lead-status, audit]
 ---
@@ -21,6 +21,7 @@ tags: [hubspot, sql, lead-status, audit]
 | 2026-12-21 | Same scope through 12/21, about 1,850 contacts. Focused on activity since 12/7 | 3 clear misses, 2 judgment calls, 5 duplicates. Allie updated 4 leads to Connected \| Qualified the same day. |
 | 2026-12-22 | Contacts created in 2026 only: 1,823 not Qualified, plus 139 Unqualified. Sales, rentals, parts/service and 4D | 10 rep-owned or Unqualified leads to fix, 95 unowned callers with real conversations, 40 weaker callers. 9 set to Connected \| Qualified the same day. |
 | 2026-12-23 | All 2026-created contacts, about 1,955 not Qualified, including Unqualified. November and December call transcripts now included | 21 rows on the **Dec 23 2026 Audit** tab: 1 rep-owned miss, 12 unowned callers, 3 weaker callers, 5 to confirm with the rep. Nothing applied yet. |
+| 2026-12-30 | All 2026-created contacts, 1,979 not Qualified. Only activity, deals or new contacts since 12/23 (45 contacts) | 1 clear miss, 3 calls to confirm, 4 duplicates of Qualified records. Nothing applied yet. |
 
 ## 2026-12-08 findings
 
@@ -164,6 +165,30 @@ Every 2026 caller with a real new trailer inquiry, whether or not anyone is work
 | Sublett Zach | 12/11 | 7m02 |
 | Coffel Don | 12/21 | 2m22 |
 
+## 2026-12-30 findings
+
+Source: HubSpot backup of 12/30, 2:43 AM. No sheet tab this time; the list is short.
+
+| Group | Contact | Evidence |
+|---|---|---|
+| Clear miss | [Grant Edenfield](https://app.hubspot.com/contacts/44009009/record/0-1/272751040786) (Carl, blank, created 12/28) | Emailed 12/27 "I'm ready for a trailer." Carl talked with his dad on 12/28 and sent an in-stock quote. No name on the HubSpot record, email only. His dad, [Mark Edenfield](https://app.hubspot.com/contacts/44009009/record/0-1/217788016682), is already Qualified. |
+| Confirm (call) | [Ron Brummel](https://app.hubspot.com/contacts/44009009/record/0-1/272090785942) (Eduardo, blank, form 12/23) | Inbound calls of 4 min and 4.5 min on 12/23, more calls with Eduardo 12/29. |
+| Confirm (call) | [Jeffery Kinser](https://app.hubspot.com/contacts/44009009/record/0-1/272696332817) (no owner, 12/28) | 5.4 min answered call 12/28. |
+| Confirm (call) | [Quesado Ezequel](https://app.hubspot.com/contacts/44009009/record/0-1/243715035757) (Bob, Unable to Contact) | Answered calls of 69 and 35 sec on 12/23 on the East Coast Paid line. Bob's 12/28 and 12/29 emails read as if he never reached him. |
+
+- **Calls have no transcripts yet.** The CallRail transcripts stop at 12/22. HubSpot has recordings for all three calls.
+
+**Duplicates of a record that is already Qualified (not misses)**
+
+| New record | Qualified record |
+|---|---|
+| [Rayder Trucking](https://app.hubspot.com/contacts/44009009/record/0-1/271880388024) (Angel) | [Chad Skeen](https://app.hubspot.com/contacts/44009009/record/0-1/219542431765) |
+| [doncoffel20@gmail.com](https://app.hubspot.com/contacts/44009009/record/0-1/271299069000) (Angel) | [Coffel Don](https://app.hubspot.com/contacts/44009009/record/0-1/271778294320) |
+| [John Hirschfeld](https://app.hubspot.com/contacts/44009009/record/0-1/193129921798) (Eduardo, 2026) | [John Hirschfeld](https://app.hubspot.com/contacts/44009009/record/0-1/46186469388) (Bryan Byers, 2024) |
+| [Jose Jara](https://app.hubspot.com/contacts/44009009/record/0-1/271992926526) (Eduardo) | [Jose, Green Day Pro Landscaping](https://app.hubspot.com/contacts/44009009/record/0-1/60673) (same phone) |
+
+- **Left out:** lenders and insurance (Northland, First Financial, Adrian Bank, Appomattox Insurance), vendors (EBizCharge, a loan-team cold email), MTM staff records, voicemail-only or no-answer leads, and calls under 45 seconds.
+
 ## 2026-12-23 findings
 
 Review it in the [Dec 23 2026 Audit tab](https://docs.google.com/spreadsheets/d/1BXBPIzwYLSASNRDk8SsAbYGeUDuGvUawWy2FhzZKcsI/edit#gid=9120806). Only rows that are not on the Dec 22 tab.
@@ -196,7 +221,7 @@ The evidence rules are the same as on 10/29 (see the memory note *hubspot-missed
 - **Counts as contact:** a lead's email reply, a rep note describing a conversation, a connected call of 60 seconds or more, or clustered quotes.
 - **Excluded:** unidentified callers (city/state or "N/A" names, which Allie rejected in October), lenders, vendors and partners, Steve Swearingen's and Angel Ward's service, parts and finance contacts, and any row already reviewed in October.
 
-**Scripts:** `~/mtm-missed-connected/dec2026/` (`score2.py`, `build_rows.py`; the raw HubSpot pulls are in `raw/`).
+**Scripts:** 12/30 run in `~/mtm-missed-connected/dec30/` (`build.py`, `new.py`, `chk.py`). Earlier: `~/mtm-missed-connected/dec2026/` (`score2.py`, `build_rows.py`; the raw HubSpot pulls are in `raw/`).
 
 ## 2026-12-22 call-back list for Brian Anderson
 
